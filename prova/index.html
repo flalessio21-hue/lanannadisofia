@@ -1,0 +1,947 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120509">
+<meta name="apple-mobile-web-app-title" content="Prova">
+<link rel="icon" href="icona.png">
+<link rel="apple-touch-icon" href="icona.png">
+<title>PROVA · Fiabe della buonanotte</title>
+<style>
+@font-face {
+  font-family: 'Chelsea Market';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font/f0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Chelsea Market';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font/f1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(font/f2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(font/f3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(font/f2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(font/f3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(font/f2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(font/f3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+:root{color-scheme:dark;--deep:#120509;--gold:#ffd970;--oro:#e9b64c;--ink:#ffeccb;--vino:#5b0f1e;--rosso:linear-gradient(#a3182f,#7c0f26);--tit:"Chelsea Market","Trebuchet MS",system-ui,cursive;--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--h:1vh}
+@supports (height:1dvh){:root{--h:1dvh}}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--ink);font:700 17px/1.5 Nunito,"Trebuchet MS",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:var(--tit);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* --- pezzi del teatrino --- */
+.targa{background:var(--rosso);border:4px solid var(--oro);border-radius:18px;box-shadow:0 8px 16px #0007,inset 0 0 0 2px #5a0a1a;color:var(--ink)}
+.oro{border:0;font-family:var(--tit);font-size:clamp(18px,calc(var(--h)*2.9),24px);line-height:1.1;color:var(--vino);background:linear-gradient(#ffe39a,#eeb23f);border-radius:99px;min-height:48px;padding:8px 26px;box-shadow:0 5px #a96d15,0 12px 18px #0008;transition:transform .12s,box-shadow .12s;white-space:nowrap}
+.oro:hover{filter:brightness(1.06)}.oro:active{transform:translateY(4px);box-shadow:0 1px #a96d15,0 5px 9px #0008}
+.tondo{width:clamp(48px,calc(var(--h)*7.2),60px);height:clamp(48px,calc(var(--h)*7.2),60px);min-height:0;padding:0;display:grid;place-items:center;flex:none}
+.tondo svg{width:26px;height:26px;display:block}
+.bottone{border:3px solid var(--oro);border-radius:16px;min-height:48px;padding:6px 18px;font-weight:800;font-size:16px;line-height:1.15;background:var(--rosso);color:var(--ink);box-shadow:0 6px 12px #0007}
+.bottone:hover{filter:brightness(1.15)}
+.scr{position:fixed;inset:0;overflow:hidden}
+#palco{position:fixed;inset:0;background:#0f3f48}#palco img{width:100%;height:100%;display:block}
+/* --- sipario --- */
+#sipario{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+#sipario i{position:absolute;top:0;height:100%;width:50.2%;background:#7c0f26 url(img/m/sipario.webp) 0 0/200% 100%;transition:transform 1.5s cubic-bezier(.6,.05,.3,1);transform-origin:0 0}
+#sipario i:first-child{left:0}#sipario i:last-child{right:0;background-position:100% 0;transform-origin:100% 0}
+#sipario.aperto i{transform:translateX(-101%) scaleX(.6)}#sipario.aperto i:last-child{transform:translateX(101%) scaleX(.6)}
+/* --- scelta della principessa --- */
+#home .insegna{position:absolute;left:50%;top:calc(var(--h)*1.7 + var(--st));transform:translateX(-50%);padding:calc(var(--h)*1.3) clamp(18px,3vw,34px);font-size:clamp(23px,calc(var(--h)*4.4),40px);white-space:nowrap;text-align:center}
+#voceb{position:absolute;z-index:3;right:calc(max(2.4vw,12px) + var(--sr));top:calc(var(--h)*2.4 + var(--st))}
+#attrici{position:absolute;inset:0;touch-action:pan-y}
+#attrici img{position:absolute;bottom:17.5%;left:50%;height:calc(var(--h)*69);width:auto;aspect-ratio:4/5;transform:translateX(-50%);-webkit-mask:linear-gradient(#000 90%,#0000);mask:linear-gradient(#000 90%,#0000);user-select:none;-webkit-user-drag:none}
+#attrici .c{z-index:2;filter:drop-shadow(0 0 30px #ffe9b066);animation:entra .45s cubic-bezier(.2,.9,.3,1.25)}
+#attrici .l,#attrici .r{height:calc(var(--h)*48);filter:brightness(.42) saturate(.8);cursor:pointer;-webkit-mask:none;mask:none}
+#attrici .l{left:calc(50% - var(--h)*33)}#attrici .r{left:calc(50% + var(--h)*33)}
+@keyframes entra{from{transform:translateX(-50%) translateY(5%) scale(.9);opacity:.2}}
+#via{flex:none}
+#home .freccia{position:absolute;z-index:3;top:50%}
+#pr{left:calc(50% - max(var(--h)*47,120px));transform:translateX(-50%)}#su{left:calc(50% + max(var(--h)*47,120px));transform:translateX(-50%)}
+#pr:active,#su:active{transform:translateX(-50%) translateY(4px)}
+#nome{position:absolute;z-index:3;left:50%;bottom:18%;transform:translateX(-50%);padding:calc(var(--h)*.9) 20px calc(var(--h)*1.1);text-align:center;width:max-content;max-width:min(86vw,350px);min-width:210px}
+#nome h2{font-size:clamp(22px,calc(var(--h)*4.4),38px)}#nome p{margin:3px 0 0;font-size:clamp(12.5px,calc(var(--h)*1.9),15px);line-height:1.25;text-wrap:balance}
+.ribalta{position:absolute;z-index:3;left:calc(max(2vw,12px) + var(--sl));right:calc(max(2vw,12px) + var(--sr));bottom:calc(var(--h)*3 + var(--sb));display:flex;align-items:center;justify-content:space-between;gap:16px}
+#kid{width:clamp(130px,17vw,210px);min-height:48px;text-align:center;font:800 16px Nunito,sans-serif;color:var(--gold);padding:0 12px;border-width:3px;flex:none}
+#kid::placeholder{color:#ffeccbcc;opacity:1}
+#tondi{display:flex;align-items:center;gap:clamp(4px,.8vw,11px);overflow-x:auto;scrollbar-width:none;padding:8px 6px;scroll-behavior:smooth}
+#tondi::-webkit-scrollbar{display:none}
+.tondino{flex:none;width:clamp(40px,min(calc(var(--h)*6.4),4.4vw),56px);aspect-ratio:1;border-radius:50%;padding:0;border:4px solid var(--oro);overflow:hidden;box-shadow:0 4px 8px #0008;background:#134e57;transition:width .2s}
+.tondino img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+.tondino[aria-pressed=true]{width:clamp(50px,min(calc(var(--h)*9),6vw),74px);border-color:#fff3c4;box-shadow:0 0 20px #ffe08a}
+#opts.sei{left:36%;right:11.500%;grid-template-columns:repeat(3,auto);gap:calc(var(--h)*4.5) clamp(10px,2vw,30px)}#opts.sei .opt{width:clamp(110px,min(calc(var(--h)*27),15.500vw),290px)}#opts.sei .opt:nth-child(3)::before{height:calc(var(--h)*14)}#opts.sei .opt:nth-child(5) .tk{transform:rotate(1.3deg)}.opt:nth-child(5){animation-delay:.28s}.opt:nth-child(6){animation-delay:.35s}
+/* --- chi racconta --- */
+#chi{gap:calc(var(--h)*3.4)}
+#chi .cartello{padding-block:calc(var(--h)*1.6)}#chi .cartello p{font-size:clamp(14px,calc(var(--h)*2.2),18px);margin-top:4px}
+#voci{display:flex;justify-content:center;gap:clamp(12px,2.6vw,34px);width:100%;max-width:960px}
+.voce{flex:1 1 0;max-width:270px;padding:clamp(10px,calc(var(--h)*2),18px) 12px;display:flex;flex-direction:column;align-items:center;gap:6px;font:inherit;line-height:1.25;transition:transform .2s,box-shadow .2s}
+.voce:hover{filter:brightness(1.08)}
+.voce img{width:min(100%,calc(var(--h)*25));aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 12%;border:5px solid var(--oro);display:block}
+.voce b{font:400 clamp(20px,calc(var(--h)*3.5),28px)/1.1 var(--tit)}.voce small{font-size:clamp(13px,calc(var(--h)*1.9),15px);color:#f7cdb6;text-wrap:balance}
+.voce .es{display:flex;align-items:center;gap:6px;margin-top:auto;padding:7px 14px;border-radius:99px;background:#4d0818;color:var(--gold);font-size:15px;white-space:nowrap}.voce .es svg{width:20px;height:20px;flex:none}
+.voce[aria-pressed=true]{transform:scale(1.05);border-color:#fff3c4;box-shadow:0 0 34px #ffe08a,inset 0 0 0 2px #5a0a1a}
+#voceb{background:none;border:0;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;font:700 14px/1 inherit;font-family:inherit;color:#fff1cf;transition:transform .15s}#voceb:active{transform:translateY(2px)}#voceb img{box-sizing:border-box;width:clamp(56px,calc(var(--h)*9.5),80px);height:clamp(56px,calc(var(--h)*9.5),80px);border-radius:50%;border:4px solid var(--oro);object-fit:cover;object-position:50% 12%;display:block;box-shadow:0 4px 10px #0007}#voceb span{margin-top:-9px;padding:6px 10px;border-radius:99px;background:#8a1027;border:2px solid var(--oro);white-space:nowrap;position:relative}
+@media (max-aspect-ratio:9/10){#voci{flex-direction:column;align-items:center;gap:calc(var(--h)*2.2)}.voce{flex:none;width:min(100%,430px);max-width:none;display:grid;grid-template-columns:auto 1fr;gap:2px 16px;text-align:left;justify-items:start;padding:calc(var(--h)*1.3) 14px}.voce img{grid-row:1/4;width:calc(var(--h)*14.500)}.voce b{align-self:end}.voce .es{margin-top:3px;padding:5px 12px}.voce[aria-pressed=true]{transform:scale(1.02)}}
+@media (max-aspect-ratio:9/10) and (max-height:600px){#chi .cartello p{display:none}}
+@media (max-height:480px) and (min-aspect-ratio:9/10){#chi{gap:8px;padding:8px 16px}.voce small,#chi .cartello p{display:none}.voce img{width:calc(var(--h)*27)}.voce{gap:4px;padding:7px 10px}.voce .es{padding:4px 12px}.voce[aria-pressed=true]{transform:none}#chi .cartello{padding-block:6px}}
+/* --- domande --- */
+#q{position:absolute;z-index:4;left:50%;top:calc(var(--h)*1.7 + var(--st));transform:translateX(-50%);width:max-content;max-width:min(92vw,760px);padding:calc(var(--h)*1.4) clamp(18px,3vw,40px);font:400 clamp(21px,calc(var(--h)*4.5),38px)/1.1 var(--tit);text-align:center;text-wrap:balance}
+#askp img{position:absolute;left:calc(27% - var(--h)*24);bottom:-1px;height:calc(var(--h)*60);width:auto;aspect-ratio:4/5}
+#opts{position:absolute;isolation:isolate;left:37.500%;right:14%;top:18.500%;bottom:15%;display:grid;grid-template-columns:repeat(2,auto);grid-template-rows:repeat(2,minmax(0,1fr));gap:calc(var(--h)*4.5) clamp(14px,4vw,56px);justify-content:center}
+.opt{position:relative;border:0;padding:0;background:none;width:clamp(150px,min(calc(var(--h)*30),22vw),340px);height:100%;animation:scende .5s cubic-bezier(.2,.9,.3,1.15) backwards}
+.opt:nth-child(2){animation-delay:.07s}.opt:nth-child(3){animation-delay:.14s}.opt:nth-child(4){animation-delay:.21s}
+@keyframes scende{from{transform:translateY(-60vh)}}
+.opt::before{content:"";position:absolute;left:50%;bottom:calc(100% - 6px);height:calc(var(--h)*6);width:2px;background:#e8d9b0aa;z-index:-1}
+.opt:nth-child(-n+2)::before{height:calc(var(--h)*14)}
+.opt:nth-child(3):last-child{grid-column:1/-1;justify-self:center}.opt:nth-child(3):last-child::before{display:none}
+.opt span.tk{position:relative;display:flex;flex-direction:column;height:100%;background:#fdf0d0;color:var(--vino);border-radius:14px;padding:9px 9px 0;box-shadow:0 12px 18px #0008;transform:rotate(-1.4deg);transition:transform .15s,box-shadow .15s}
+.opt:nth-child(2) span.tk{transform:rotate(1deg)}.opt:nth-child(4) span.tk{transform:rotate(-1deg)}.opt:nth-child(3) span.tk{transform:rotate(1.2deg)}
+.opt:hover span.tk,.opt:focus-visible span.tk,.opt.scelta span.tk{transform:scale(1.04);box-shadow:0 0 0 5px var(--gold),0 0 40px #ffe08a}
+.opt b{flex:none;font:400 clamp(14px,calc(var(--h)*2.3),20px)/1.1 var(--tit);min-height:2.3em;display:grid;place-items:center;text-align:center;text-wrap:balance;padding:3px 0}
+.ico{position:relative;display:grid;place-items:center;flex:1;min-height:0;border-radius:8px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#2f8f97,#0f3f48 78%)}
+.ico img{position:absolute;left:7%;top:6%;width:86%;height:88%;object-fit:contain}.ico.full img{left:0;top:0;width:100%;height:100%;object-fit:cover}
+.ico svg{position:absolute;inset:4%;width:92%;height:92%}
+#steps{position:absolute;left:50%;bottom:calc(var(--h)*3.2 + var(--sb));transform:translateX(-50%);display:flex;gap:9px;padding:6px 14px;border-radius:99px;background:#3b0a12e6;box-shadow:0 5px 10px #0006}
+#steps svg{width:clamp(25px,calc(var(--h)*4.6),38px);aspect-ratio:1;color:#7a3540;display:block}#steps svg.on{color:var(--gold);filter:drop-shadow(0 0 8px #ffe08a)}
+#backbtn{position:absolute;z-index:3;right:calc(max(2.4vw,12px) + var(--sr));bottom:calc(var(--h)*3.4 + var(--sb))}
+/* --- davanti al sipario chiuso: attesa e fine --- */
+.davanti{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--h)*3);padding:20px;text-align:center;animation:fadein .9s ease .5s backwards}
+.davanti .cartello{padding:calc(var(--h)*2.4) clamp(20px,4vw,44px);max-width:min(92vw,620px)}
+.davanti h2{font-size:clamp(24px,calc(var(--h)*5),42px)}.davanti p{margin:8px 0 0;font-size:18px}
+.medaglia{width:min(calc(var(--h)*36),64vw);aspect-ratio:1;border-radius:50%;overflow:hidden;border:7px solid var(--oro);box-shadow:0 0 0 4px #5a0a1a,0 0 50px #ffe08a55,0 16px 28px #0009}
+.medaglia img{width:100%;height:100%;object-fit:cover;object-position:50% 16%;display:block}
+#barra{height:14px;border-radius:9px;background:#4d0818;margin-top:16px;overflow:hidden}#barra i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(#ffe39a,#eeb23f);transition:width .3s}
+.davanti .fila{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center}
+/* --- storia --- */
+.panel{position:absolute;left:calc(max(2vw,8px) + var(--sl));right:calc(max(2vw,8px) + var(--sr));bottom:calc(max(var(--h)*1.8,8px) + var(--sb));padding:calc(var(--h)*1.8) clamp(14px,2.4vw,30px);display:grid;gap:calc(var(--h)*1.6)}
+.txt{font-size:clamp(17px,min(2.1vw,calc(var(--h)*2.9)),23px);line-height:1.45;max-height:calc(var(--h)*30);overflow-y:auto}
+.txt span{transition:color .3s,background .3s;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.txt span.now{color:#fff;background:#ffd97033;box-shadow:0 0 0 3px #ffd97033}
+.txt span.done{color:#f0c9b4}
+.ctrl{display:flex;gap:14px;align-items:center;padding-bottom:5px}
+.ctrl .big{display:inline-flex;align-items:center;gap:8px;padding:8px 22px}.ctrl .big svg{width:24px;height:24px}
+.ctrl button:disabled{opacity:.45;cursor:default}
+#pg{margin-left:auto;font-weight:800;font-size:15px;white-space:nowrap}
+.top{position:absolute;z-index:3;top:calc(10px + var(--st));left:calc(max(2vw,12px) + var(--sl));right:calc(max(2vw,12px) + var(--sr));display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.top h2{font-size:clamp(19px,3vw,30px);text-shadow:0 2px 8px #000c;padding-top:8px}
+.top button{flex:none;white-space:nowrap}
+#sets{position:absolute;z-index:4;top:calc(68px + var(--st));right:calc(max(2vw,12px) + var(--sr));width:min(330px,calc(100vw - 24px));max-height:calc(var(--h)*100 - 80px);overflow-y:auto;padding:16px 20px;display:grid;gap:14px}
+#sets label{display:grid;gap:4px;font-weight:800;font-size:16px}
+#sets small{font-size:12.5px;line-height:1.35;color:#f3cdb8;font-weight:700}
+#sets select{width:100%;min-height:44px;font:700 16px Nunito,sans-serif;background:#4d0818;color:var(--ink);border:2px solid var(--oro);border-radius:12px;padding:0 8px}
+#sets input{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(90deg,var(--gold) var(--v,50%),#4d0818 0) 50%/100% 12px no-repeat;border-radius:9px;cursor:pointer}
+#sets input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m12 1 3.200 7 7.600.8-5.700 5.200 1.600 7.500L12 17.700 5.300 21.500l1.600-7.500L1.200 8.800 8.800 8z' fill='%23ffe9a8' stroke='%23a96d15' stroke-width='1.200'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 2px 2px #0008)}
+#sets input::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m12 1 3.200 7 7.600.8-5.700 5.200 1.600 7.500L12 17.700 5.300 21.500l1.600-7.500L1.200 8.800 8.800 8z' fill='%23ffe9a8' stroke='%23a96d15' stroke-width='1.200'/%3E%3C/svg%3E") center/contain no-repeat}
+#sets input::-moz-range-track{background:none}
+/* --- schermo in verticale --- */
+@media (max-aspect-ratio:9/10){
+#home .insegna{white-space:normal;width:min(72vw,430px);font-size:clamp(23px,min(6.8vw,calc(var(--h)*3.8)),44px);padding:calc(var(--h)*1.1) 10px}
+#voceb{top:auto;bottom:calc(50% + var(--h)*15);right:calc(12px + var(--sr))}
+#attrici img{height:min(calc(var(--h)*57),118vw);bottom:23%}#attrici .l,#attrici .r{display:none}
+#home .freccia{top:48%}#pr{left:calc(12px + var(--sl));transform:none}#su{left:auto;right:calc(12px + var(--sr));transform:none}#pr:active,#su:active{transform:translateY(4px)}
+#nome{bottom:calc(max(var(--h)*21.500,var(--h)*9 + 88px) + var(--sb))}
+.ribalta{flex-wrap:wrap;gap:calc(var(--h)*.8) 12px;justify-content:center;bottom:calc(var(--h)*2 + var(--sb));left:0;right:0}
+#tondi{order:-1;width:100%;padding:8px 14px;gap:9px}#tondi::before,#tondi::after{content:"";margin:auto}
+.tondino{width:clamp(46px,calc(var(--h)*7),70px)}.tondino[aria-pressed=true]{width:clamp(56px,calc(var(--h)*8.6),86px)}
+#kid{width:min(42vw,240px)}#via{padding-inline:18px;max-width:50vw}
+#q{width:min(88vw,620px);font-size:clamp(21px,min(7vw,calc(var(--h)*3.9)),42px);padding-inline:12px}
+#opts.sei{left:10px;right:10px;bottom:24%;grid-template-columns:repeat(2,auto);grid-template-rows:repeat(3,minmax(0,1fr));gap:calc(var(--h)*2) 14px}#opts.sei .opt{width:min(43vw,calc(var(--h)*30))}
+#opts{left:12px;right:12px;top:calc(var(--h)*18 + var(--st));bottom:33%;gap:calc(var(--h)*3) 14px}
+.opt{width:min(43vw,calc(var(--h)*30))}.opt::before{height:calc(var(--h)*4)}
+#askp img{left:-6vw;height:calc(var(--h)*34)}
+#steps{left:auto;right:16px;transform:none;bottom:calc(var(--h)*12.500 + var(--sb));gap:6px}
+.top h2{font-size:21px;padding-top:5px}.txt{max-height:calc(var(--h)*29)}.ctrl{gap:10px}.ctrl .big{padding-inline:16px;flex:none}#newst{padding-inline:10px;font-size:14px;margin-left:auto}#pg{position:absolute;right:16px;top:-15px;font-size:13px;line-height:1;padding:7px 12px;border-radius:99px;background:linear-gradient(#ffe39a,#eeb23f);color:var(--vino)}
+}
+@media (max-height:480px) and (min-aspect-ratio:9/10){.txt{max-height:calc(var(--h)*27)}#nome p{display:none}.opt b{min-height:1.7em}.tondo{width:44px;height:44px}.oro,.bottone,#kid{min-height:44px}#askp img{left:8%}#backbtn{bottom:auto;top:calc(8px + var(--st))}}
+.hero3d{position:absolute;max-width:none;width:auto;left:3%;bottom:16%;height:80%;filter:drop-shadow(0 0 30px #0b082499);-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}
+.lay .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:lento 24s ease-in-out infinite alternate}
+@keyframes lento{from{transform:scale(1)}to{transform:scale(1.07)}}
+.friend{position:absolute;right:9%;bottom:23%;height:43%;filter:drop-shadow(0 16px 12px #0008) brightness(.93)}
+.thing{position:absolute;left:50%;top:22%;width:21vh;height:21vh;display:grid;place-items:center;background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 60%,transparent),transparent)}
+.thing img{width:72%;filter:drop-shadow(0 0 14px var(--c))}
+.thing.magic{width:46vh;height:46vh;left:39%;top:9%}.thing.magic img{width:40%}
+.thing.prop{width:40vh;height:40vh;left:43%;top:14%}.thing.prop img{width:88%;max-height:100%;object-fit:contain}.thing.p-gigante{width:60vh;height:62vh;top:4%;left:40%;background:none}.thing.p-festoni{width:96vh;height:30vh;top:7%;left:36%;background:none}.thing.terra{width:44vh;height:46vh;top:27%;left:44%;background:none}:is(.p-gigante,.terra) img.bob{animation:none}
+.thing.p-treno,.thing.p-cavallo,.thing.p-balenottero,.thing.p-albero{width:54vh;height:52vh;left:40%;top:21%}
+.buio{position:absolute;inset:0;background:#06041a80}
+.hero3d.zz{filter:brightness(.72) saturate(.85)}
+@media (max-aspect-ratio:9/10){#scene .hero3d{left:-9%;bottom:41%;height:47%}#scene .bg,#scene .lay>svg{height:66%}#scene .bg{-webkit-mask:linear-gradient(#000 75%,#0000);mask:linear-gradient(#000 75%,#0000)}.friend{right:-2%;bottom:45%;height:21%}.thing{left:auto;right:9%;top:12%;width:34vw;height:34vw}.thing.magic{left:auto;right:-6%;top:5%;width:66vw;height:66vw}.thing.prop{left:auto;right:3%;top:11%;width:46vw;height:46vw}.thing.p-gigante{right:-4%;top:9%;width:62vw;height:62vw}.thing.p-festoni{right:-6%;left:auto;top:11%;width:78vw;height:30vw}.thing.terra{left:auto;right:16%;top:16%;width:46vw;height:48vw}}
+#story{position:fixed;inset:0;background:#0b0824}
+#scene{position:absolute;inset:0;width:100%;height:100%}
+#scene .lay{position:absolute;inset:0}
+.lay{position:relative;width:100%;height:100%}.lay svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fade{animation:fadein 1.2s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media (min-aspect-ratio:62/100) and (max-aspect-ratio:9/10){#scene .bg,#scene .lay>svg{height:86%}#scene .hero3d{bottom:24%;height:54%}.friend{bottom:27%}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.bob{animation:bob 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fall{animation:fall 9s linear infinite}
+@keyframes fall{from{transform:translateY(-60px)}to{transform:translateY(760px)}}
+.ffly{animation:ffly 5s ease-in-out infinite}
+@keyframes ffly{0%,100%{transform:translate(0,0);opacity:.3}50%{transform:translate(14px,-18px);opacity:1}}
+.shoot{animation:shoot 6s linear infinite}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}6%{opacity:1}18%{transform:translate(-260px,140px);opacity:0}100%{opacity:0;transform:translate(-260px,140px)}}
+@media (prefers-reduced-motion:reduce){.tw,.bob,.fall,.ffly,.shoot,.fade,.bg,.opt,#attrici .c,.davanti{animation:none}#sipario i{transition-duration:.01s}}
+</style>
+
+<picture id="palco"><source media="(max-aspect-ratio:9/10)" srcset="img/m/palco_t.webp"><img src="img/m/palco.webp" alt=""></picture>
+<div id="sipario"><i></i><i></i></div>
+
+<section id="chi" class="davanti">
+  <div class="targa cartello"><h2>Chi racconta stasera?</h2><p>Tocca una voce per ascoltare un esempio.</p></div>
+  <div id="voci"></div>
+  <button class="oro" id="entra" type="button">Apri il sipario</button>
+</section>
+
+<section id="home" class="scr" hidden>
+  <h1 class="targa insegna">Fiabe della buonanotte</h1>
+  <button id="voceb" type="button" aria-label="Cambia chi racconta"></button>
+  <div id="attrici"></div>
+  <button id="pr" class="oro tondo freccia" type="button" aria-label="Principessa precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button id="su" class="oro tondo freccia" type="button" aria-label="Principessa successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <div class="targa" id="nome" aria-live="polite"></div>
+  <form class="ribalta" id="nameform">
+    <input class="targa" id="kid" name="kid" autocomplete="off" maxlength="20" placeholder="Il tuo nome" aria-label="Come ti chiami?">
+    <div id="tondi"></div>
+    <button class="oro" id="via" type="submit">Si comincia!</button>
+  </form>
+</section>
+
+<section id="ask" class="scr" hidden>
+  <div class="targa" id="q"></div>
+  <div id="askp"></div>
+  <div id="opts"></div>
+  <div id="steps" role="img"></div>
+  <button class="bottone" id="backbtn" type="button">Cambia principessa</button>
+</section>
+
+<section id="wait" class="davanti" hidden>
+  <div class="medaglia" id="waitart"></div>
+  <div class="targa cartello"><h2>Tra poco si apre il sipario</h2><p id="waitp" aria-live="polite">Mettiti comodo sotto le coperte.</p><div id="barra"><i></i></div></div>
+</section>
+
+<section id="story" hidden>
+  <div id="scene"></div>
+  <div class="top"><h2 id="stitle"></h2><button id="setbtn" class="bottone" type="button" aria-expanded="false">Voce e musica</button></div>
+  <div id="sets" class="targa" hidden>
+    <label>Voce narrante<select id="voice"></select></label>
+    <label>Velocità della voce<input id="rate" type="range" min="0.76" max="0.96" step="0.02" value="0.86"></label>
+    <label>Volume della musica<input id="mvol" type="range" min="0" max="1" step="0.05" value="0.5"></label>
+    <small>Principesse, storie e immagini sono originali, create al computer. La voce narrante è sintetica e registrata apposta per queste fiabe.</small>
+  </div>
+  <div class="panel targa">
+    <div class="txt" id="txt" aria-live="polite"></div>
+    <div class="ctrl">
+      <button id="prev" class="oro tondo" type="button" aria-label="Pagina precedente"><svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button id="play" class="oro big" type="button"><svg viewBox="0 0 24 24" id="playico"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><span id="playlbl">Ascolta</span></button>
+      <button id="next" class="oro tondo" type="button" aria-label="Pagina successiva"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button id="newst" class="bottone" type="button">Nuova fiaba</button>
+      <span class="pg" id="pg"></span>
+    </div>
+  </div>
+</section>
+
+<section class="davanti" id="end" hidden>
+  <div class="medaglia" id="endart"></div>
+  <div class="targa cartello"><h2>Sogni d'oro</h2><p id="endtxt"></p></div>
+  <div class="fila"><button class="oro" id="again" type="button">Un'altra fiaba</button><button class="bottone" id="reread" type="button">Rileggi</button></div>
+</section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let uid = 0;
+const U = p => p + (++uid);
+function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const P = [
+  { id: 'selene', name: 'Chiara', dress: '#2c3570', home: 'nuvole', intro: 'contava le stelle dal davanzale della sua finestra' },
+  { id: 'brunilde', name: 'Martina', dress: '#6b2430', home: 'montagne', intro: 'riportava il suo cavallo nella stalla, dopo una lunga passeggiata' },
+  { id: 'zahira', name: 'Sara', dress: '#a8501f', home: 'deserto', intro: 'studiava le costellazioni con il suo vecchio cannocchiale' },
+  { id: 'nerina', name: 'Giulia', dress: '#14606c', home: 'mare', intro: 'raccoglieva conchiglie lungo la riva addormentata' },
+  { id: 'amara', name: 'Emma', dress: '#b8860f', home: 'isola', intro: 'suonava piano il suo tamburo per salutare il tramonto' },
+  { id: 'fiammetta', name: 'Camilla', dress: '#8a4320', home: 'castello', intro: 'spegneva una a una le candele della grande biblioteca' },
+  { id: 'mei', name: 'Marta', dress: '#5f8a6c', home: 'giardino', intro: 'annaffiava i fiori che si aprono soltanto di notte' },
+  { id: 'ofelia', name: 'Beatrice', dress: '#5c7a3c', home: 'bosco', intro: 'preparava una tisana di erbe profumate nella sua casetta di legno' },
+  { id: 'inti', name: 'Gaia', dress: '#8f2455', home: 'highlands', intro: 'tesseva una coperta con tutti i colori della sera' },
+  { id: 'livia', name: 'Laura', dress: '#8a7a62', home: 'torre', intro: 'scriveva una lettera alla luna, seduta accanto alla finestra' },
+  { id: 'padma', name: 'Nina', dress: '#5a2a86', home: 'palude', intro: 'ascoltava le rane cantare tra le ninfee' },
+  { id: 'neve', name: 'Greta', dress: '#5c86a8', home: 'ghiaccio', intro: 'pattinava leggera sul lago ghiacciato' },
+];
+const PLACES = {
+  castello: { name: 'il castello', in: 'al castello', det: 'le torri del castello', land: 'la grande fontana del cortile', sky: ['#1b1650', '#5b3f9e'], amb: 'crickets' },
+  bosco: { name: 'il bosco incantato', in: 'nel bosco incantato', det: 'gli alberi del bosco', land: 'un vecchio albero gentile', sky: ['#121a44', '#3f5b8f'], amb: 'crickets' },
+  mare: { name: 'il fondo del mare', in: 'in fondo al mare', det: 'le alghe danzanti', land: 'uno scoglio di corallo', sky: ['#0c2350', '#1f6f9a'], amb: 'sea' },
+  deserto: { name: 'il palazzo nel deserto', in: 'nel palazzo del deserto', det: 'le dune dorate', land: 'una palma sotto la luna', sky: ['#1c1446', '#7a4a8a'], amb: 'wind' },
+  montagne: { name: 'le montagne della nebbia', in: 'tra le montagne della nebbia', det: 'i ciliegi in fiore', land: 'una piccola pagoda', sky: ['#171842', '#5a4f8f'], amb: 'wind' },
+  palude: { name: 'la palude delle lucciole', in: 'nella palude delle lucciole', det: 'le foglie di ninfea', land: 'un grande cipresso', sky: ['#10203e', '#2f5d6a'], amb: 'crickets' },
+  torre: { name: 'la torre delle stelle', in: 'nella torre delle stelle', det: 'le finestre della torre', land: 'la porta della torre', sky: ['#1a1446', '#6a4a8f'], amb: 'crickets' },
+  highlands: { name: 'le verdi colline', in: 'sulle verdi colline', det: 'le pietre antiche', land: 'un cerchio di pietre antiche', sky: ['#121a3e', '#3f5f7f'], amb: 'wind' },
+  isola: { name: "l'isola delle palme", in: "sull'isola delle palme", det: 'le palme', land: 'una barchetta sulla spiaggia', sky: ['#0f1f4c', '#3f7aa8'], amb: 'sea' },
+  ghiaccio: { name: 'il regno di ghiaccio', in: 'nel regno di ghiaccio', det: 'i cristalli di neve', land: 'un piccolo albero di neve', sky: ['#101a46', '#4f7fb8'], amb: 'wind' },
+  nuvole: { name: 'il paese delle nuvole', in: 'nel paese delle nuvole', det: 'le nuvole morbide', land: 'una nuvola a forma di cuscino', sky: ['#1d1a5a', '#8a6ac8'], amb: 'wind' },
+  giardino: { name: 'il giardino della luna', in: 'nel giardino della luna', det: 'i fiori addormentati', land: 'una fontana d\'argento', sky: ['#18154a', '#5f4a9e'], amb: 'crickets' },
+  foresta: { name: 'la foresta sul fiume', in: 'nella foresta sul fiume', det: 'le foglie che danzavano col vento', land: 'un salice sulla riva', sky: ['#111c40', '#3d5f7a'], amb: 'crickets' },
+  regno: { name: 'il regno dei draghi', in: 'nel regno dei draghi', det: 'i ponti di pietra', land: 'una statua di drago gentile', sky: ['#18143e', '#6a3f6a'], amb: 'wind' },
+};
+const PLACE_KEYS = Object.keys(PLACES);
+
+const FRIENDS = [
+  { k: 'gattino', art: 'gattino', c: '#f2a65a', ind: 'un gattino arancione', def: 'il gattino', desc: 'aveva il pelo morbido come una nuvola e faceva le fusa piano piano', name: 'Gattino' },
+  { k: 'coniglietto', art: 'coniglietto', c: '#f4efe8', ind: 'un coniglietto bianco', def: 'il coniglietto', desc: 'muoveva il nasino e saltellava leggero sull\'erba', name: 'Coniglietto' },
+  { k: 'gufo', art: 'gufo', c: '#8a6a4a', ind: 'un gufo saggio', def: 'il gufo', desc: 'conosceva il nome di tutte le stelle del cielo', name: 'Gufo' },
+  { k: 'unicorno', art: 'unicorno', c: '#fff3fb', ind: 'un piccolo unicorno', def: "l'unicorno", desc: 'aveva la criniera color arcobaleno e il corno che brillava', name: 'Unicorno' },
+  { k: 'draghetto', art: 'draghetto', c: '#6fc59a', ind: 'un draghetto gentile', def: 'il draghetto', desc: 'invece del fuoco soffiava bolle di luce tiepida', name: 'Draghetto' },
+  { k: 'cagnolino', art: 'cagnolino', c: '#d9a86a', ind: 'un cagnolino scodinzolante', def: 'il cagnolino', desc: 'scodinzolava così forte che le foglie volavano', name: 'Cagnolino' },
+  { k: 'volpe', art: 'volpe', fem: true, c: '#e8743a', ind: 'una volpe curiosa', def: 'la volpe', desc: 'aveva una coda soffice e gli occhi pieni di stelle', name: 'Volpe' },
+  { k: 'tartaruga', art: 'tartaruga', fem: true, c: '#3f8f7a', ind: 'una tartaruga saggia', def: 'la tartaruga', desc: 'camminava piano, perché diceva che le cose belle vanno guardate con calma', name: 'Tartaruga' },
+  { k: 'orsetto', art: 'orsetto', c: '#a8744a', ind: 'un orsetto assonnato', def: "l'orsetto", desc: 'sbadigliava ogni tre passi e abbracciava tutti', name: 'Orsetto' },
+];
+const OBJECTS = [
+  { k: 'stella', art: 'stella', ind: 'una stellina caduta dal cielo', def: 'la stellina', name: 'Stellina', use: 'sollevò la stellina verso il cielo' },
+  { k: 'chiave', art: 'chiave', ind: 'una chiave dorata', def: 'la chiave dorata', name: 'Chiave dorata', use: 'girò la chiave dorata nell\'aria, come per aprire una porta invisibile' },
+  { k: 'conchiglia', art: 'conchiglia', ind: 'una conchiglia rosa', def: 'la conchiglia', name: 'Conchiglia', use: 'avvicinò la conchiglia all\'orecchio e ascoltò la sua canzone' },
+  { k: 'lanterna', art: 'lanterna', ind: 'una lanterna di carta', def: 'la lanterna', name: 'Lanterna', use: 'accese la lanterna, che si riempì di una luce dolce' },
+  { k: 'piuma', art: 'piuma', ind: 'una piuma lilla', def: 'la piuma', name: 'Piuma magica', use: 'fece volteggiare la piuma, che lasciava una scia di brillantini' },
+  { k: 'carillon', art: 'carillon', ind: 'un piccolo carillon', def: 'il carillon', name: 'Carillon', use: 'aprì il carillon, che cominciò a suonare una melodia leggera' },
+  { k: 'libro', art: 'libro', ind: 'un libro di fiabe', def: 'il libro', name: 'Libro di fiabe', use: 'aprì il libro, e le parole si alzarono come farfalle luminose' },
+  { k: 'cristallo', art: 'cristallo', ind: 'un cristallo luminoso', def: 'il cristallo', name: 'Cristallo', use: 'sollevò il cristallo, che si accese di mille riflessi' },
+  { k: 'fiore', art: 'fiore', ind: 'un fiore che brillava', def: 'il fiore', name: 'Fiore magico', use: 'soffiò piano sul fiore, e i suoi petali si illuminarono' },
+];
+const COLORS = [
+  { k: 'oro', name: 'Oro', hex: '#ffd36e', adj: 'dorato', f: 'dorata' }, { k: 'rosa', name: 'Rosa', hex: '#ff9fc8', adj: 'rosa', f: 'rosa' },
+  { k: 'azzurro', name: 'Azzurro', hex: '#8fd6ff', adj: 'azzurro', f: 'azzurra' }, { k: 'viola', name: 'Viola', hex: '#c3a4ff', adj: 'viola', f: 'viola' },
+  { k: 'menta', name: 'Verde menta', hex: '#9df0c8', adj: 'verde menta', f: 'verde menta' }, { k: 'argento', name: 'Argento', hex: '#e6ecf5', adj: "d'argento", f: "d'argento" },
+];
+const PROBLEMS = [
+  { k: 'luna', art: 'lunaNascosta', name: 'La luna si è nascosta', txt: 'la luna si era nascosta dietro una nuvola grigia e non voleva più uscire. Senza la sua luce nessuno riusciva ad addormentarsi.', sol: 'la nuvola si fece piccola piccola, si scostò con un sorriso, e la luna tornò a splendere tonda e luminosa.' },
+  { k: 'cucciolo', art: 'cucciolo', name: 'Un cucciolo si è perso', txt: 'dal buio arrivava un pianto sottile: un cucciolo di passero si era perso e non trovava più il suo nido.', sol: 'la luce indicò un sentiero sicuro, e il cucciolo ritrovò il suo nido, dove la sua mamma lo aspettava con un abbraccio di piume.' },
+  { k: 'stelle', art: 'stelleSveglie', name: 'Le stelle non vogliono dormire', txt: 'le stelle erano così emozionate che continuavano a saltellare e a ridere, e nessuna voleva andare a dormire.', sol: 'le stelle, una dopo l\'altra, si sistemarono al loro posto nel cielo e cominciarono a brillare piano, come se canticchiassero.' },
+  { k: 'canzone', art: 'canzone', name: 'Il vento ha perso la sua canzone', txt: 'il vento soffiava triste: aveva perso la canzone che ogni sera cantava per far addormentare il mondo.', sol: 'il vento ritrovò le sue note e ricominciò a cantare la sua ninna nanna, leggera come un sospiro.' },
+  { k: 'fiore', art: 'boccio', name: 'Un fiore non vuole sbocciare', txt: 'il fiore più speciale del luogo era chiuso e timido, e senza di lui la notte non profumava.', sol: 'il fiore aprì piano piano i suoi petali e la notte si riempì di un profumo dolce di vaniglia e miele.' },
+  { k: 'nuvolina', art: 'nuvolina', name: 'Una nuvolina è rimasta sola', txt: 'una nuvola piccolina piangeva piano, perché le altre nuvole erano partite senza di lei.', sol: 'le altre nuvole tornarono indietro di corsa, la presero per mano e si addormentarono tutte abbracciate.' },
+  { k: 'eco', art: 'eco', name: "L'eco ha perso la voce", txt: "l'eco era rimasta senza voce, e nessuno rispondeva più ai saluti della sera.", sol: "l'eco si schiarì la gola e rispose: buonanotte, notte, notte, sempre più piano." },
+  { k: 'orologio', art: 'orologio', name: "L'orologio della notte è fermo", txt: "l'orologio della notte si era fermato, e le ore non sapevano più quando passare.", sol: "l'orologio fece tic, poi tac, e le ore ricominciarono a camminare in punta di piedi." },
+];
+const SNACKS = [
+  { k: 'biscotti', art: 'biscotti', name: 'Biscotti', txt: 'biscotti al burro ancora tiepidi' },
+  { k: 'latte', art: 'latte', name: 'Latte e miele', txt: 'una tazza di latte caldo con un cucchiaino di miele' },
+  { k: 'fragole', art: 'fragole', name: 'Fragole', txt: 'fragoline rosse e dolcissime' },
+  { k: 'torta', art: 'torta', name: 'Torta', txt: 'una fetta di torta soffice alla crema' },
+  { k: 'mela', art: 'mela', name: 'Mela dorata', txt: 'una mela dorata che sapeva di estate' },
+  { k: 'marshmallow', art: 'marshmallow', name: 'Marshmallow', txt: 'marshmallow morbidi come nuvolette' },
+];
+const SKIES = [
+  { k: 'cadenti', art: 'cadenti', name: 'Stelle cadenti', txt: 'stelle cadenti che disegnavano scie luminose', look: 'le stelle cadenti li salutavano dall\'alto' },
+  { k: 'aurora', art: 'aurora', name: 'Aurora colorata', txt: 'nastri di luce colorata che danzavano lenti', look: 'i nastri dell\'aurora danzavano sopra di loro' },
+  { k: 'lucciole', art: 'lucciole', name: 'Lucciole', txt: 'lucciole che si accendevano e si spegnevano come piccole lanterne', look: 'le lucciole facevano loro un girotondo di luce' },
+  { k: 'neve', art: 'neve', name: 'Fiocchi di neve', txt: 'fiocchi di neve che scendevano senza fare rumore', look: 'i fiocchi di neve si posavano leggeri sui loro capelli' },
+  { k: 'arcobaleno', art: 'arcobaleno', name: 'Arcobaleno di luna', txt: 'un arcobaleno di luna, pallido e gentile', look: 'l\'arcobaleno di luna li abbracciava con i suoi colori' },
+  { k: 'bolle', art: 'bolle', name: 'Bolle di sapone', txt: 'bolle di sapone che salivano verso le stelle', look: 'le bolle di sapone volavano intorno a loro' },
+];
+const GIFTS = [
+  { k: 'ninna', art: 'ninna', name: 'Una ninna nanna', txt: 'una ninna nanna tutta nuova, da cantare ogni sera' },
+  { k: 'coperta', art: 'coperta', name: 'Una coperta di stelle', txt: 'una coperta ricamata di stelle, calda e leggera' },
+  { k: 'abbraccio', art: 'abbraccio', name: 'Un grande abbraccio', txt: 'un abbraccio grande grande, di quelli che scaldano il cuore' },
+  { k: 'cuscino', art: 'cuscino', name: 'Un cuscino di nuvola', txt: 'un cuscino fatto di nuvola, morbido come un sogno' },
+  { k: 'piumaSogni', art: 'piumaSogni', name: 'Una piuma dei sogni', txt: 'una piuma dorata che porta sempre sogni belli' },
+];
+
+// episodi legati al luogo scelto (due frasi ciascuno)
+const LUOGHI = {
+  castello: ['Nel cortile le armature giocavano a nascondino, e quella più alta si nascondeva sempre dietro la stessa colonna.', 'Dalle cucine arrivava un profumo di pane caldo, e le candele facevano ombre lunghe e gentili.'],
+  bosco: ['Gli alberi si chinarono un poco per guardarla meglio, e uno le fece un inchino con un rametto, come un vero cavaliere.', 'Per terra i funghi si accendevano a ogni passo, uno dopo l\'altro, come una stradina di lampadine.'],
+  mare: ['Un polpo gentile salutava con tutte le braccia insieme, e i pesciolini facevano la fila per vedere la principessa.', 'Le bollicine salivano piano, e ognuna, scoppiando, diceva una parola piccolissima.'],
+  deserto: ['La sabbia era ancora tiepida di sole, e un cammello con gli occhiali leggeva le stelle come fossero un giornale.', 'Ogni duna aveva un colore diverso, e il vento le pettinava una per una prima di dormire.'],
+  montagne: ['La nebbia giocava a cucù tra le montagne: adesso ci sono, adesso non ci sono più.', 'Una capretta faceva la guardia al sentiero, ma aveva così sonno che salutava a occhi chiusi.'],
+  palude: ['Le rane provavano un concerto, e la più piccola arrivava sempre un attimo dopo le altre.', 'L\'acqua era ferma e lucida, e sembrava che ci fossero due cieli, uno sopra e uno sotto.'],
+  torre: ['La scala girava, girava, girava, e a ogni gradino si sentiva una nota, come su un pianoforte.', 'In cima c\'era un cannocchiale così lungo che bastava allungare un dito per fare il solletico alla luna.'],
+  highlands: ['L\'erba si muoveva come le onde, e le pecore sembravano nuvole scese a fare merenda.', 'Da lontano arrivava il suono di una cornamusa, che piano piano imparava una ninna nanna.'],
+  isola: ['Le palme si dondolavano come se avessero un\'amaca tutta loro, e un granchio camminava di lato per non svegliare nessuno.', 'Le onde arrivavano fino ai suoi piedi, dicevano ciao, e tornavano indietro.'],
+  ghiaccio: ['Un pinguino con la sciarpa le offrì il braccio, e insieme scivolarono sul ghiaccio senza cadere, o quasi.', 'La neve scricchiolava come biscotti, e ogni respiro diventava una nuvoletta bianca.'],
+  nuvole: ['A ogni passo i piedi affondavano nel morbido, e bastava un saltino per volare fino alla nuvola accanto.', 'Una nuvola faceva il pane, un\'altra faceva il caffè, e una non faceva proprio niente, ed era bravissima.'],
+  giardino: ['I fiori dormivano con i petali chiusi, e una margherita russava pianissimo.', 'Un giardiniere d\'argento annaffiava le stelle cadute, perché ricrescessero prima del mattino.'],
+  foresta: ['Il fiume raccontava una storia lunghissima, e i sassi, che la sapevano a memoria, facevano sì con la testa.', 'Un castoro stava sistemando il suo lettino di rametti, e provò il cuscino almeno sette volte.'],
+  regno: ['I draghi più vecchi russavano piano, e dalle loro narici uscivano anelli di fumo profumati di cannella.', 'Un draghetto portiere controllava i biglietti, ma accettava anche i sorrisi.'],
+};
+const AIUTI = { // cosa sa fare ogni amico, e come va a dormire
+  gattino: ['Il gattino fece le fusa così forte che anche l\'aria diventò più tiepida.', 'Il gattino si acciambellò in fondo al suo letto, e dopo un attimo dormiva già.'],
+  coniglietto: ['Il coniglietto drizzò le orecchie, ascoltò la notte, e sorrise: «Va tutto bene».', 'Il coniglietto ripiegò le orecchie come due copertine, e si addormentò con il nasino all\'insù.'],
+  gufo: ['Il gufo aprì le ali come una coperta e raccontò la storia della stella più vecchia del cielo.', 'Il gufo, che di notte non dorme mai, quella volta chiuse un occhio solo.'],
+  unicorno: ['L\'unicorno abbassò la testa, e dal suo corno cadde una polverina che faceva il solletico.', 'L\'unicorno abbassò la luce del suo corno, come si fa con una lampada, e chiuse gli occhi.'],
+  draghetto: ['Il draghetto gonfiò le guance e soffiò una fila di bolle luminose, una più buffa dell\'altra.', 'Il draghetto soffiò un\'ultima bolla tiepida, ci appoggiò la testa e si addormentò.'],
+  cagnolino: ['Il cagnolino fece tre giri su se stesso, poi si sedette, serissimo, come una guardia del re.', 'Il cagnolino girò tre volte sulla sua copertina, sospirò, e cominciò a sognare con le zampe.'],
+  volpe: ['La volpe fece un occhiolino e disegnò con la coda un cuore nell\'aria.', 'La volpe si avvolse nella sua coda, come in una sciarpa, e non si mosse più.'],
+  tartaruga: ['La tartaruga disse: «Un passo, un respiro. Un passo, un respiro». E la fretta se ne andò.', 'La tartaruga tirò dentro la testa, spense la luce, e disse buonanotte da lì.'],
+  orsetto: ['L\'orsetto aprì le braccia e disse: «Prima un abbraccio, poi si pensa meglio».', 'L\'orsetto dormiva già da un pezzo, con un sorriso grande come una fetta di luna.'],
+};
+// ------------------------------------------------------------------ le trame: ogni scelta porta a una fiaba diversa
+const FRASI = {
+  festa: ['«Stanotte c\'è una festa segreta, e mancavi soltanto tu!»', 'La principessa batté le mani per la gioia. «Una festa? E che cosa possiamo preparare?»', 'Appesero festoni di luce dappertutto, e a ogni nodo sussurrarono un desiderio.', 'Poi arrivarono gli invitati: due topolini con il papillon, una lumaca con il cappello, e perfino un riccio con la tromba.', 'Il riccio soffiò nella tromba, ma uscì soltanto un piccolo pluf. Risero tutti, e il riccio più degli altri.', 'Ballarono un valzer lento, un giro dopo l\'altro, finché la musica diventò piccola come un respiro.', 'Uno alla volta gli invitati salutarono con un inchino, e la lumaca, che era la più lenta, si addormentò già per strada.'],
+  tesoro: ['«Guarda che cosa ho trovato: è una mappa, e qui c\'è disegnata una piccola croce d\'oro!»', 'La principessa la aprì sulle ginocchia. La mappa profumava di mare e di biscotti.', '«Primo indizio: cammina in punta di piedi, finché senti il silenzio.»', 'Contarono dieci passi piccoli e tre passi da gigante, e poi si fermarono ad ascoltare.', '«Secondo indizio: il tesoro brilla soltanto per chi sa aspettare.»', 'Allora si sedettero e aspettarono. Un minuto, due minuti, tre. E il buio, piano piano, diventò un amico.', 'Lì sotto c\'era un bigliettino, scritto con una calligrafia gentile.', '«Il vero tesoro», diceva, «è chi ha cercato insieme a te.»', 'La principessa lo lesse due volte, poi lo piegò e lo mise vicino al cuore.'],
+  desiderio: ['Proprio allora una scia di luce attraversò il cielo e si posò davanti a loro, leggera come una piuma.', '«Buonasera», disse una vocina d\'argento. «Posso esaudire un desiderio, uno soltanto.»', 'La principessa ci pensò su. Un castello di cioccolato? Un letto che vola? Un elefante piccolo come un gatto?', '«C\'è tempo», rise la vocina. «I desideri belli non hanno fretta.»', 'Poi la principessa guardò chi le stava accanto, e capì che non le mancava niente.', '«Desidero che stanotte tutti i bambini facciano un bel sogno», disse.', 'La vocina fece una capriola di gioia, salì in alto e si divise in mille scintille.', 'Ogni scintilla volò verso una finestra, e dietro ogni finestra un bambino sorrise nel sonno.', 'Una, la più piccola, si è fermata proprio qui, vicino al tuo cuscino.'],
+  buio: ['«Posso dirti un segreto?», chiese la vocina, piccola piccola. «Ho un po\' paura del buio.»', 'La principessa si sedette lì accanto. «Sai, qualche volta succede anche a me.»', '«E allora come fai?» «Faccio un gioco: do un nome a tutti i rumori.»', 'Cric, crac. «Questo è un rametto che si stiracchia.» Fuuu. «Questo è il vento che si soffia il naso.»', 'Plin, plin. «E questa è una goccia, che conta fino a dieci prima di dormire.»', 'Con quella luce le ombre cambiarono faccia: una sembrava un elefante buffo, un\'altra una teiera con il cappello.', '«Ma allora il buio è soltanto il giorno che ha chiuso gli occhi!»', '«Proprio così», disse la principessa. «E quando chiudi gli occhi anche tu, vi fate compagnia.»'],
+  viaggio: ['«Sali, la barchetta sta per partire!» Ma la barchetta non era sull\'acqua: galleggiava nell\'aria.', 'Aveva una vela fatta con un lenzuolo pulito, e un campanellino al posto del timone.', 'Din! E la barchetta salì, sopra i tetti, sopra le montagne, sopra i pensieri.', 'Da lassù il mondo sembrava un tappeto pieno di lucine.', 'Incontrarono una nuvola che faceva il bagnetto, e un\'oca che tornava a casa con la valigia.', '«Da che parte per i sogni?», chiese la principessa. «Sempre dritto, e poi a sinistra dopo la luna», rispose l\'oca.', 'Poi la barchetta scese piano, dondolando come una culla, e tornò proprio dove era partita.', '«Tieni il campanellino», disse la barchetta con la sua voce di legno. «Quando lo suoni nei sogni, io arrivo.»'],
+  gigante: ['Bum. Bum. Bum. La terra tremò un pochino, e da lontano spuntò un gigante in pigiama.', 'Era alto come dieci case, aveva le pantofole a righe e un\'aria molto, molto stanca.', '«Scusate il disturbo», disse sottovoce, per quanto un gigante possa parlare sottovoce. «Sono tre notti che non riesco a dormire.»', '«Hai provato a contare le pecore?», chiese la principessa. «Sì, ma poi si siedono sul letto e vogliono chiacchierare.»', 'Il gigante fece uno sbadiglio così grande che tre nuvole cambiarono strada.', 'Si sdraiò lungo lungo, con una collina per cuscino, e la principessa gli rimboccò un prato intero.', '«Grazie», mormorò il gigante. E cominciò a russare piano, come un treno molto lontano.', 'Da quella notte, quando senti un tuono gentile e lontano, forse è solo lui che dorme felice.'],
+  porta: ['Ai piedi di un sasso c\'era una porticina rossa, alta come un dito, con un campanello minuscolo.', 'La principessa bussò con l\'unghia del mignolo. Toc, toc.', '«Avanti, è aperto!», disse una voce. E in un soffio la principessa diventò piccola, piccola come una mandorla.', 'Dentro c\'era una casetta con le sedie fatte di tappi, le tende di petali e una lampada grande come una lenticchia.', 'Ci abitava un topolino sarto, che ogni notte cuciva i sogni con un filo di luna.', '«Stasera mi manca un colore», sospirò. «E senza quel colore il sogno di stanotte resta a metà.»', 'Il topolino infilò quella luce nell\'ago, fece tre punti e un nodino, e il sogno fu finito.', '«Lo vuoi provare?» Era leggero, tiepido, e le stava alla perfezione.', 'Poi un altro soffio, e la principessa tornò grande. La porticina c\'era ancora, ma adesso dormiva anche lei.'],
+  sera: ['Era una di quelle sere in cui il cielo sembra più vicino del solito.', 'Si sentiva soltanto il respiro della notte, lento e tranquillo.', 'Adesso senti come sono morbide le coperte. Anche i tuoi piedini hanno sonno.', 'Un respiro lungo, e un altro ancora. La notte ti tiene per mano.', 'Dormi bene, piccolo tesoro. Domani ci sarà un\'altra fiaba.'],
+};
+
+// ---- fiabe a tema e fiabe personali: otto frasi ciascuna
+Object.assign(FRASI, {
+  renna: ["Quella sera la neve cadeva sul villaggio di Natale, e tutte le finestre avevano una candela accesa.", "Etciù! Da dietro una slitta spuntò una piccola renna con la sciarpa e gli occhi lucidi.", "«Stanotte devo tirare la slitta», sospirò, «ma a ogni starnuto volano via tutti i pacchetti!»", "La principessa le preparò una tazza di tè al miele, e le fece tre giri di sciarpa intorno al collo.", "Poi soffiarono insieme sui fiocchi di neve, per farli scendere più piano, senza solleticare nessun naso.", "La renna annusò l'aria. Uno, due, tre... niente starnuto! E fece un salto di felicità.", "La slitta partì nel cielo, e i campanellini suonavano così piano che sembravano dire: dormi, dormi, dormi.", "Dall'alto cadde un pacchettino piccolo piccolo. Dentro c'era un biglietto: «Grazie, dalla tua renna guarita»."],
+  pupazzo: ["In mezzo alla piazza innevata c'era un pupazzo di neve, con il cappello storto e l'aria pensierosa.", "«Tutti hanno un nome», disse piano, «ma a me si sono dimenticati di darlo.»", "Provarono Ghiacciolo, ma gli faceva il solletico. Provarono Polpetta, e risero fino alle lacrime.", "Provarono Gran Duca del Freddo, ma era così lungo che a metà si addormentava.", "Allora la principessa lo guardò bene: era rotondo, gentile, e stava fermo ad ascoltare tutti.", "«Ti chiamerai Amico», disse. E il pupazzo diventò così felice che gli brillarono i bottoni.", "Per festeggiare, il villaggio accese tutte le luci, una per una, come stelline scese a vederlo.", "Da quella notte, chi passa e dice «buonanotte, Amico» sente una vocina fresca che risponde."],
+  albero: ["Nella grande sala c'era un albero di Natale che si nascondeva dietro la tenda.", "«Mi guarderanno tutti», sussurrò, «e io ho un ramo più corto dell'altro.»", "La principessa si sedette ai suoi piedi, dove il profumo di bosco è più buono.", "Proprio su quel ramo corto appesero la pallina più piccola, quella che nessuno sapeva dove mettere.", "«Guarda», disse lei, «stava aspettando proprio te.»", "L'albero arrossì fino alla punta, e la stella in cima si accese da sola.", "Uscì dalla tenda, piano piano, e la sala si riempì di luce dorata e di profumo di arance.", "Quella notte, sotto i suoi rami, dormirono tutti: i giocattoli, i nastri, e anche il ramo più corto."],
+  lettera: ["Una lettera bianca volava nel vento, e si posò proprio sulla mano della principessa.", "C'era scritto: «Per Babbo Natale, molto urgente», ma il vento aveva cancellato la strada.", "Seguirono l'odore dei biscotti alla cannella, perché si sa che porta sempre nel posto giusto.", "Arrivarono a un laboratorio pieno di giocattoli, dove gli elfi cucivano, incollavano e canticchiavano.", "Babbo Natale si mise gli occhiali e lesse ad alta voce: «Caro Babbo Natale, tu che regalo vorresti?»", "Nessuno glielo aveva mai chiesto. Si asciugò una lacrima con la punta della barba.", "«Vorrei», disse, «una fiaba della buonanotte.» E allora la principessa gliene raccontò una.", "Prima della fine Babbo Natale russava già, e gli elfi, in punta di piedi, spensero le luci."],
+  seme: ["Sotto la terra morbida di un prato, un semino faceva sempre la stessa domanda: «È già ora?»", "«Non ancora», rispondeva il lombrico. «Prima si dorme, poi si cresce.»", "La principessa appoggiò l'orecchio all'erba e lo sentì sbuffare, piccolo piccolo.", "Gli portò tre gocce di pioggia, un raggio di luna, e una ninna nanna cantata sottovoce.", "Il semino chiuse gli occhi. E mentre dormiva, senza accorgersene, gli spuntò una fogliolina.", "Poi un'altra, e un'altra ancora, finché fuori dalla terra si affacciò un girasole in miniatura.", "«Ma io stavo solo dormendo!», disse stupito. «Appunto», sorrise il lombrico.", "Anche tu, sai, cresci un pochino ogni notte. Basta chiudere gli occhi."],
+  tuono: ["Sopra le colline c'era un tuono piccolino, che non riusciva a fare paura a nessuno.", "I tuoni grandi facevano bum. Lui faceva soltanto blop.", "«Rifallo!», disse la principessa battendo le mani. «È il rumore più simpatico del cielo.»", "Blop, fece il tuono, e una rana rispose. Blop, e una lumaca uscì dal guscio per ballare.", "Presto tutto il prato suonava: le gocce, i grilli, le foglie e perfino i sassi.", "Anche i tuoni grandi si zittirono, perché quella musica era troppo bella per coprirla.", "Poi la pioggia diventò sottile, profumata di erba, e salutò con un ultimo blop.", "Se una notte senti piovere, ascolta bene: forse è la sua orchestra che suona per te."],
+  ape: ["Un'ape piccola e rotonda girava in tondo, con il secchiello del miele ancora pieno.", "«Ho assaggiato troppi fiori», confessò, «e adesso non so più da che parte è casa.»", "Chiesero alla margherita, che indicò a destra con un petalo. Chiesero al papavero, ma dormiva.", "Chiesero al vecchio albero, che ci pensò così a lungo che gli spuntò un fungo sul piede.", "«Quando ti perdi», disse l'albero alla fine, «fermati, e ascolta chi ti vuole bene.»", "L'ape si fermò. E da lontano arrivò un ronzio dolce: erano le sue sorelle, che cantavano per lei.", "Tornò a casa seguendo la canzone, e l'alveare profumava di cera e di estate.", "Per ringraziare lasciò una goccia di miele su un petalo, e il fiore la custodì tutta la notte."],
+  stagioni: ["Nella valle più verde del mondo, una sera, le quattro stagioni volevano arrivare tutte insieme.", "Da una parte nevicava, dall'altra maturavano le ciliegie, e un povero scoiattolo non sapeva come vestirsi.", "«Tocca a me!», diceva la Primavera. «No, a me!», sbuffava l'Inverno, e gli cadevano i ghiaccioli.", "La principessa propose un gioco: «Ognuno mostri la cosa più bella che sa fare».", "La Primavera fece sbocciare un prato. L'Estate accese le lucciole. L'Autunno fece piovere foglie d'oro.", "L'Inverno, per ultimo, non disse niente. Fece soltanto silenzio, un silenzio bianco e morbido.", "«È bellissimo», dissero gli altri. E decisero di andare in fila, tenendosi per mano.", "Per questo, ancora oggi, ogni stagione aspetta il suo turno, e intanto riposa."],
+  cuoco: ["In fondo a una stradina c'era una cucina sempre accesa, dove un cuoco con i baffi preparava i sogni.", "Nelle pentole bollivano risate, e dal forno usciva un profumo di torta e di vacanza.", "«Assaggia», disse alla principessa. «Che cosa manca?» Lei ci pensò. «Un pizzico di solletico!»", "Il cuoco ne mise troppo, e i cucchiai cominciarono a ridere, e non la smettevano più.", "Rideva la teiera, ridevano le uova, e una patata rotolò via tenendosi la pancia.", "Allora aggiunsero due cucchiai di calma, mescolando lentamente, sempre nello stesso verso.", "Il sogno diventò liscio e tiepido come una crema. «Perfetto», sussurrò il cuoco. «È pronto.»", "Stanotte il tuo lo ha preparato lui. Vedrai, sa di qualcosa che ti piace tanto."],
+  treno: ["Ciuf, ciuf, ciuf. In una stazione piccola come un salotto arrivò il treno dei pigiami.", "I sedili erano cuscini, i finestrini avevano le tendine, e il controllore portava le pantofole.", "«Biglietti, prego.» La principessa non lo aveva. «Va bene anche uno sbadiglio», disse il controllore.", "Prima fermata: Dentini Puliti. Salì uno spazzolino con la valigia, molto elegante.", "Seconda fermata: Coperta Rimboccata. Salirono sette pecore, già stanche di farsi contare.", "Terza fermata: Bacio della Buonanotte. E qui il treno si fermò un po' più a lungo.", "Poi il treno andò sempre più piano, sempre più piano, e nessuno voleva più scendere.", "Ultima fermata: Mondo dei Sogni. Si prega di chiudere gli occhi prima di scendere."],
+  mago: ["In una casetta con il tetto a punta viveva un mago che sbagliava tutte le magie, ma con molta eleganza.", "Voleva far apparire un coniglio, e apparve un ombrello. Voleva una rosa, e arrivò una zuppiera.", "«Sono un disastro», sospirò, e dal cappello gli uscì una fila di calzini.", "La principessa guardò meglio. L'ombrello riparava un nido dalla pioggia. La zuppiera era piena di minestra calda.", "«Non sono sbagliate», disse. «Sono magie che sanno già di che cosa c'è bisogno.»", "Il mago provò ancora, emozionato: abracadabra, bim, bum, pisolino!", "E apparve una poltrona enorme, morbidissima, con una coperta e due tazze fumanti.", "Si sedettero insieme a guardare la notte. Quella, finalmente, era la magia più riuscita di tutte."],
+  calzino: ["Quella notte, da un cassetto, si sentì una vocina: «Qualcuno ha visto mio fratello?»", "Era un calzino a righe, tutto solo, che cercava il suo gemello da martedì.", "Guardarono sotto il letto, e trovarono un bottone, una biglia, e una nuvola di polvere molto educata.", "Guardarono dietro l'armadio, dove tre ragni giocavano a carte e non avevano visto niente.", "Poi sentirono cantare. Il secondo calzino era sulla finestra, e ballava con la luna.", "«Non mi ero perso», spiegò. «Volevo solo vedere com'è il cielo quando tutti dormono.»", "«La prossima volta portami con te», disse il fratello. E si arrotolarono stretti stretti, come una pallina.", "Ecco dove vanno i calzini che spariscono: a guardare le stelle. Poi, quasi sempre, tornano."],
+  selene: ["Chiara contava le stelle ogni sera, e ogni sera erano mille. Ma quella notte ne contò novecentonovantanove.", "Ne mancava una, la più piccola, quella vicino alla coda dell'Orsa.", "La trovarono sul davanzale, seduta in un vaso di basilico, con i piedini a penzoloni.", "«Nessuno mi guarda mai», disse la stellina. «Sono troppo piccola.»", "«Ma io ti conto ogni notte», rispose Chiara. «Se manchi tu, il conto non torna.»", "La stellina brillò di gioia, così forte che il basilico fece un fiore.", "Chiara la soffiò in alto, come si fa con i soffioni, e ricominciò a contare.", "Novecentonovantotto, novecentonovantanove, mille. E adesso possono dormire tutti."],
+  brunilde: ["Il cavallo di Martina si chiamava Tempesta, ma aveva un segreto: gli faceva paura il galoppo.", "«Gli altri corrono come il vento», diceva. «Io preferisco guardare le farfalle.»", "Quella sera c'era la grande corsa della montagna, e tutti erano già sulla linea di partenza.", "Pronti, via! E Tempesta partì al passo, annusando un fiore ogni tre metri.", "Fu così che si accorse di un agnellino, rimasto indietro, che nessuno correndo aveva visto.", "Martina lo prese in braccio, e tornarono piano, sotto le prime stelle.", "Arrivarono ultimi, e la montagna intera applaudì, perché avevano portato a casa il più piccolo.", "Quella notte Tempesta sognò di galoppare. E nel sogno, finalmente, gli piaceva."],
+  zahira: ["Sul palazzo nel deserto c'era una terrazza, e da lì Sara disegnava la mappa del cielo.", "Quella notte un piccolo cammello salì tutte le scale, cento e due, e arrivò senza fiato.", "«La mia famiglia è partita verso sud», disse, «ma io non so dove sia, il sud.»", "Sara aprì la sua mappa e gli insegnò un trucco: «Guarda quella stella ferma. Tienila sempre dietro le orecchie».", "Camminarono insieme sulle dune fresche, e la sabbia sotto i piedi sembrava dire: piano, piano.", "Dopo l'ultima duna c'era un fuoco acceso, e intorno cammelli grandi e piccoli, che aspettavano.", "Sara gli regalò la mappa. «E tu come farai?» «Io ne disegno un'altra. Ho tutta la notte.»", "E nella mappa nuova aggiunse una costellazione, piccola e con due gobbe."],
+  nerina: ["Giulia trovò sulla riva una conchiglia che non cantava. Ci appoggiò l'orecchio: silenzio.", "Dall'acqua si affacciò un balenottero con gli occhi tondi. «Quella è mia. Dentro c'era la mia canzone, ma si è scaricata.»", "«E come si ricarica una canzone?», chiese Giulia. «Con i rumori belli», rispose il balenottero.", "Allora ci misero dentro il rumore dell'onda che torna, e quello dei piedi nudi sulla sabbia.", "Ci misero una risata, un granchio che applaude, e il silenzio di quando tramonta il sole.", "La conchiglia si scaldò, tremò un poco, e cominciò a cantare, più bella di prima.", "Il balenottero la ascoltò tutta, poi fece uno spruzzo alto alto, a forma di cuore.", "E se appoggi l'orecchio al cuscino, stanotte, forse senti anche tu il mare che respira."],
+  amara: ["Ogni sera Emma suonava il tamburo, e il sole, contento, scendeva a dormire nel mare.", "Ma quella sera il sole rimase lì, seduto sull'orizzonte. «Non ho sonno», disse. «Voglio vedere la notte.»", "«Se resti tu, la notte non può venire», spiegò Emma. «È timida.»", "Il sole ci rimase male. Allora Emma ebbe un'idea, e cominciò a suonargli la notte.", "Tum, tum: questi sono i gufi che si svegliano. Tin, tin, tin: queste sono le stelle che si accendono.", "Poi, pianissimo: questo è il respiro dei bambini che dormono.", "«È bellissima», sbadigliò il sole. E scivolò nell'acqua, arancione e felice.", "Così la notte arrivò in punta di piedi, e ballò un pochino al ritmo del tamburo."],
+  fiammetta: ["Nella grande biblioteca, quando Camilla spegneva l'ultima candela, i libri cominciavano a chiacchierare.", "Quella notte però piangeva un libro sottile, sullo scaffale più basso. Le sue pagine erano tutte bianche.", "«Nessuno mi ha scritto», disse. «Sono un libro di niente.»", "Camilla lo prese in braccio, si sedette per terra, e gli chiese: «Che storia ti piacerebbe essere?»", "«Una dove qualcuno piccolo fa una cosa grande», rispose il libro, arrossendo sulla copertina.", "Allora Camilla scrisse la prima riga, e gli altri libri, a turno, regalarono una parola ciascuno.", "Il dizionario ne regalò tre, perché era generoso. Il libro di cucina regalò: cannella.", "E sai come comincia quella storia? Comincia con il tuo nome."],
+  mei: ["Marta conosceva tutti i fiori della notte, ma uno non lo aveva mai visto aprirsi.", "Era un bocciolo blu, che diceva sempre: «Domani. Forse domani».", "Marta posò l'annaffiatoio e non insistette. Gli fece soltanto compagnia.", "Gli raccontò della pioggia, delle zanzare musiciste, e di quella volta che inciampò in una zucca.", "Il bocciolo rise, e ridendo, senza volerlo, si aprì.", "Dentro c'era una luce piccola, azzurra, come una finestra accesa in fondo a una strada.", "«Avevo paura di non essere abbastanza bello», disse. «Sei bello come sei», rispose Marta.", "E tutto il giardino, per una volta, restò sveglio un minuto in più per guardarlo."],
+  ofelia: ["Beatrice stava preparando la tisana, quando la teiera cominciò a ridere.", "«Scusate», disse. «Ho ingoiato un raggio di luna, e adesso mi fa il solletico.»", "Bussarono gli animali del bosco, uno dopo l'altro: «Che buon profumo! Si può assaggiare?»", "Il cinghiale ne bevve un sorso, e cominciò a parlare sottovoce. Non gli era mai successo.", "Il picchio ne bevve un sorso, e bussò al tavolo con dolcezza: toc, toc, toc.", "La marmotta non ne bevve affatto. Dormiva già, con il naso nella zuccheriera.", "Quando la teiera fu vuota, il raggio di luna uscì dal beccuccio, si stiracchiò, e tornò in cielo.", "Ma un pochino di quel profumo è rimasto nell'aria. Respira: lo senti?"],
+  inti: ["Gaia tesseva una coperta con i colori della sera, ma il gomitolo rosso era scappato.", "Rotolava giù per la collina, gridando: «Non mi prendete! Voglio vedere il mondo!»", "Passò tra le zampe di una pecora, fece il giro di un mulino, e attraversò un ruscello in tre salti.", "Ma più correva, più diventava piccolo, perché lasciava dietro di sé un lungo filo rosso.", "Quando fu grande come una ciliegia si fermò, spaventato. «E adesso come torno?»", "«Segui il filo», disse Gaia, che lo aveva seguito fin lì. «Porta sempre a casa.»", "Lo riavvolsero insieme, piano, con dentro un po' di mulino, un po' di ruscello e un po' di stelle.", "Per questo la coperta di Gaia è la più calda di tutte: dentro c'è un viaggio intero."],
+  livia: ["Laura aveva scritto una lettera alla luna, ma il francobollo per il cielo non esisteva.", "«Ci penso io», disse una civetta con la borsa a tracolla. «Faccio le consegne speciali.»", "Nella lettera c'era scritto: «Cara luna, tu che guardi tutti, chi è che guarda te?»", "La civetta volò su, su, su, e tornò con le piume piene d'argento e una busta rotonda.", "«Cara Laura», rispondeva la luna, «mi guardano i gatti, i marinai, e i bambini che non hanno ancora sonno.»", "«E quando qualcuno mi guarda, io divento un poco più luminosa.»", "Laura aprì la finestra e la salutò con la mano. E la luna, per un attimo, sembrò farle l'occhiolino.", "Prova anche tu, domani sera. Basta un saluto piccolo."],
+  padma: ["Nella palude di Nina c'era un coro di rane, ma quella sera nessuna voleva cantare.", "Il direttore, un ranocchio con la bacchetta, era disperato: «Litigano! Tutte vogliono fare la voce più forte!»", "Nina si sedette su una foglia di ninfea. «E se stasera provaste la voce più piccola?»", "Cantò la prima, leggera come una bolla. Cantò la seconda, ancora più leggera.", "Per sentirsi dovettero avvicinarsi, e avvicinandosi si accorsero che stavano bene insieme.", "Le lucciole abbassarono le luci. Un pesce applaudì con la coda, senza fare onde.", "Fu il concerto più silenzioso del mondo, e il ranocchio pianse di gioia dentro il fazzoletto.", "Adesso dormono tutte in fila, dalla più grande alla più piccola."],
+  neve: ["Greta pattinava sul lago ghiacciato, quando sentì bussare. Toc, toc. Ma da sotto!", "Era una piccola foca, con il naso contro il ghiaccio. «Posso pattinare anch'io?»", "Greta aprì una finestrella rotonda, e la foca saltò fuori. Fece un passo, e finì seduta.", "Fece due passi, e finì seduta. Ne fece tre, e finì seduta di nuovo, ma un po' più lontano.", "«Non si cade», disse Greta. «Si fa una pausa.» E si sedette accanto a lei.", "Poi la foca si mise sulla pancia, e scivolò via, veloce e felice, disegnando un grande otto.", "«Insegnami!», gridò Greta. E quella notte sul lago pattinarono in due, tutte e due sulla pancia.", "Domattina, sul ghiaccio, ci sarà ancora il loro disegno: sembra un sorriso."],
+  parti: ["«Dammi la mano e chiudi gli occhi», disse la vocina. E quando li riaprirono, erano già arrivati."],
+});
+const PERSONE = [ // chi passa a trovarci: due frasi ciascuno
+  { k: 'pirata', name: 'Un pirata gentile', f: ["In quel momento passò di lì un pirata gentile, con una benda a fiori e un pappagallo che diceva soltanto «per favore».", "«Cerco un tesoro da regalare», spiegò. «Tenerlo tutto per me mi annoia.» E lasciò a ognuno una moneta di cioccolato."] },
+  { k: 'fata', name: 'Una fata', f: ["Proprio allora arrivò una fata con gli stivali di gomma, perché quella sera le sue ali erano ad asciugare.", "Toccò l'aria con la bacchetta, e per un attimo tutti profumarono di torta alle mele."] },
+  { k: 'astronauta', name: "Un'astronauta", f: ["Dal cielo scese piano un'astronauta, con il casco sotto il braccio e una stella impigliata nello zaino.", "«Da lassù», disse, «si vedono tutte le case. E le più belle sono quelle dove qualcuno racconta una fiaba.»"] },
+  { k: 'cavaliere', name: 'Un cavaliere', f: ["Clang, clang. Arrivò un cavaliere con l'armatura lucida, che cercava la strada di casa da tre giorni.", "Si inchinò così profondamente che l'elmo rotolò via, e dentro c'era una famiglia di topolini che dormiva."] },
+  { k: 'ballerina', name: 'Una ballerina', f: ["Passò una ballerina in punta di piedi, così leggera che non lasciava nemmeno le impronte.", "Insegnò a tutti un passo segreto: su, giù, e un piccolo giro, come fanno le foglie."] },
+  { k: 'inventrice', name: "Un'inventrice", f: ["Da dietro l'angolo spuntò un'inventrice con i capelli pieni di matite.", "Mostrò la sua ultima invenzione: una macchina che fa le coccole. Per partire, però, aveva bisogno di un abbraccio."] },
+];
+
+// ------------------------------------------------------------------ racconto: frasi componibili (ognuna ha la sua registrazione)
+const up = s => s.charAt(0).toUpperCase() + s.slice(1);
+const LINES = {
+  greet: [['p'], c => `Hai scelto ${c.p.name}! Inventiamo insieme la sua fiaba.`],
+  intro: [['p'], c => `C'era una volta, in una notte tranquilla, ${c.p.name}, che ${c.p.intro}.`],
+  arrive: [['pl', 'away'], c => c.away ? `Quella sera sentì una voce leggera che la chiamava, e seguendola arrivò ${c.pl.in}.` : `Intorno a lei, ${c.pl.det} si preparavano a dormire.`],
+  sky: [['sky'], c => `Nel cielo ${c.sky.k === 'arcobaleno' ? "c'era" : "c'erano"} ${c.sky.txt}.`],
+  stars: [['C', 'v'], c => c.v ? `Le stelle brillavano di una luce ${c.C.f}, dolce dolce.` : `E le stelle, lassù, brillavano di un colore ${c.C.adj} dolcissimo.`],
+  meet: [['F', 'v'], c => c.v ? `All'improvviso, senza fare rumore, arrivò ${c.F.ind}.` : `All'improvviso, nella luce della luna, apparve ${c.F.ind}.`],
+  fdesc: [['F'], c => `${up(c.F.def)} ${c.F.desc}.`],
+  hello: [['p'], c => `«Ciao, ${c.p.name}», sussurrò. «Posso farti compagnia stanotte?»`],
+  yes: [['p', 'fem'], c => `${c.p.name} sorrise e rispose: «Ma certo, ${c.fem ? 'amica mia' : 'amico mio'}».`],
+  prob: [['problem'], c => `Ma proprio in quel momento, qualcosa non andava: ${c.problem.txt}`],
+  worry: [['F'], c => `${up(c.F.def)} la guardò con gli occhi grandi grandi. «Come possiamo aiutare?»`],
+  look: [['p'], c => `${c.p.name} si guardò intorno con calma, respirando piano piano.`],
+  found: [['pl'], c => `E lì, vicino a ${c.pl.land}, vide qualcosa che brillava.`],
+  was: [['O'], c => `Era ${c.O.ind}!`],
+  glow: [['C'], c => `Mandava una luce ${c.C.f} e tiepida, come se aspettasse proprio lei.`],
+  tryit: [['p'], c => `«Proviamo insieme», disse ${c.p.name}.`],
+  use: [['O'], c => `Prese un bel respiro e ${c.O.use}.`],
+  spread: [['C'], c => `Una luce ${c.C.f} si sparse tutto intorno, morbida come una carezza.`],
+  sol: [['problem'], c => `E allora ${c.problem.sol}`],
+  party: [['snack'], c => `Per festeggiare, si sedettero vicini vicini e mangiarono ${c.snack.txt}.`],
+  laugh: [['sky'], c => `Ridevano piano, per non svegliare nessuno, mentre ${c.sky.look}.`],
+  gift1: [['F'], c => `Prima di salutarsi, ${c.F.def} le porse un regalo.`],
+  gift2: [['gift'], c => `Era ${c.gift.txt}.`],
+  gift3: [[], () => `«Così ti ricorderai sempre di questa notte», disse.`],
+  yawn: [['p'], c => `${c.p.name} ringraziò con un sorriso, e le venne un grande, grande sbadiglio.`],
+  bed: [['p'], c => `${c.p.name} tornò nel suo lettino, si tirò su la coperta e chiuse gli occhi.`],
+  calm: [['C'], c => `Fuori, le stelle brillavano piano piano di luce ${c.C.f}, e tutto intorno era silenzioso e sereno.`],
+  you: [[], () => `E adesso anche tu, chiudi gli occhi.`],
+  breath: [[], () => `Respira piano, come le onde del mare, come il vento tra le foglie.`],
+  night: [[], () => `Buonanotte… e sogni d'oro.`],
+  nome: [['p'], c => `Principessa ${c.p.name}.`],
+  persona1: [['persona'], c => c.persona.f[0]],
+  persona2: [['persona'], c => c.persona.f[1]],
+  luogo1: [['pl'], c => LUOGHI[keyOf(c.pl)][0]],
+  luogo2: [['pl'], c => LUOGHI[keyOf(c.pl)][1]],
+  sa: [['F'], c => AIUTI[c.F.k][0]],
+  dorme: [['F'], c => AIUTI[c.F.k][1]],
+};
+const keyOf = pl => PLACE_KEYS.find(k => PLACES[k] === pl);
+for (const t in FRASI) FRASI[t].forEach((f, i) => { LINES[t + (i + 1)] = [[], () => f]; }); // festa1, festa2, ...
+const F1 = { princess: 1, friend: 1 };
+const APRE = v => ({ l: v ? ['sera1', 'intro', 'arrive', 'sky'] : ['intro', 'arrive', 'sky', 'stars'], s: { princess: 1 } });
+const INCONTRO = { l: ['meet', 'fdesc', 'hello', 'yes'], s: F1 };
+const LUOGO = { l: ['luogo1', 'luogo2'], s: F1 };
+const TROVA = { l: ['look', 'found', 'was', 'glow'], s: { ...F1, object: 1 } };
+const MERENDA = { l: ['party', 'laugh'], s: { ...F1, snack: 1 } };
+const REGALO = { l: ['gift1', 'gift2', 'gift3', 'yawn'], s: { ...F1, gift: 1 } };
+const NOTTE = v => ({ l: ['bed', 'dorme', ...[['calm', 'you', 'breath', 'night'], ['sera2', 'sera3', 'breath', 'night'], ['calm', 'sera4', 'you', 'sera5']][v]], s: { princess: 1, sleepy: 1, sleep: 1 } });
+const con = (prop, ...l) => ({ l, s: { ...F1, prop } });
+const MAGIA = (...l) => ({ l: ['tryit', 'use', 'spread', ...l], s: { ...F1, object: 1, magic: 1 } });
+const TRAME = [ // usa: le domande che contano davvero in quella fiaba
+  { k: 'aiuto', name: 'Qualcuno chiede aiuto', art: 't_aiuto', usa: ['problem', 'object', 'color', 'gift', 'snack', 'sky'], titolo: c => ({ luna: 'e la luna nascosta', cucciolo: 'e il passerotto smarrito', stelle: 'e le stelle sveglie', canzone: 'e la canzone del vento', fiore: 'e il fiore timido', nuvolina: 'e la nuvolina sola', eco: "e l'eco senza voce", orologio: "e l'orologio della notte" }[c.problem.k]),
+    pag: r => [INCONTRO, { l: ['prob', 'worry'], s: { ...F1, problem: 1 } }, { l: ['luogo' + (1 + r(2)), 'sa'], s: F1 }, { ...TROVA, s: { ...TROVA.s, problem: 1 } }, MAGIA('sol'), r(2) ? MERENDA : REGALO] },
+  { k: 'festa', name: 'Una festa a sorpresa', art: 't_festa', usa: ['snack', 'gift', 'persona', 'persona'], titolo: () => 'e la festa segreta',
+    pag: (r, ch) => [INCONTRO, con('festoni', 'festa1', 'festa2'), LUOGO, con('festoni', 'festa3', 'sa'), con('riccio', 'festa4', 'festa5'), ...(ch.persona ? [PERSONA(ch.persona)] : []), MERENDA, con('riccio', 'festa6', 'festa7'), REGALO] },
+  { k: 'tesoro', name: 'La caccia al tesoro', art: 't_tesoro', usa: ['object', 'color', 'snack', 'sky'], titolo: () => 'e la mappa del tesoro',
+    pag: () => [INCONTRO, con('mappa', 'tesoro1', 'tesoro2', 'tesoro3', 'tesoro4'), LUOGO, con('mappa', 'tesoro5', 'sa', 'tesoro6'), TROVA, { l: ['tesoro7', 'tesoro8', 'tesoro9'], s: { ...F1, object: 1 } }, MERENDA] },
+  { k: 'desiderio', name: 'Un desiderio da esprimere', art: 't_desiderio', usa: ['color', 'sky', 'gift', 'snack'], titolo: () => 'e il desiderio più bello',
+    pag: r => [INCONTRO, con('stella', 'desiderio1', 'desiderio2'), con('stella', 'desiderio3', 'desiderio4'), LUOGO, { l: ['sa', 'desiderio5', 'desiderio6'], s: F1 }, con('stella', 'desiderio7', 'spread', 'desiderio8', 'desiderio9'), r(2) ? MERENDA : REGALO] },
+  { k: 'buio', name: 'Chi ha paura del buio?', art: 't_buio', usa: ['object', 'color', 'gift', 'sky'], titolo: () => 'e il gioco del buio',
+    pag: () => [INCONTRO, { l: ['buio1', 'buio2', 'buio3'], s: F1 }, { l: ['buio4', 'buio5'], s: F1 }, LUOGO, TROVA, MAGIA(), { l: ['buio6', 'buio7', 'buio8'], s: { ...F1, object: 1 } }, REGALO] },
+  { k: 'viaggio', name: 'La barchetta che vola', art: 't_viaggio', usa: ['sky', 'snack', 'color', 'gift'], titolo: () => 'e la barchetta volante',
+    pag: () => [INCONTRO, con('barchetta', 'viaggio1', 'viaggio2'), con('barchetta', 'viaggio3', 'viaggio4', 'sa'), con('oca', 'viaggio5', 'viaggio6'), MERENDA, con('barchetta', 'viaggio7', 'viaggio8'), LUOGO] },
+  { k: 'gigante', name: 'Il gigante in pigiama', art: 't_gigante', usa: ['object', 'color', 'snack', 'sky'], titolo: () => 'e il gigante in pigiama',
+    pag: () => [INCONTRO, con('gigante', 'gigante1', 'gigante2'), con('gigante', 'gigante3', 'gigante4', 'sa'), LUOGO, TROVA, MAGIA('gigante5'), con('gigante', 'gigante6', 'gigante7', 'gigante8')] },
+  { k: 'porta', name: 'La porticina segreta', art: 't_porta', usa: ['object', 'color', 'gift', 'sky'], titolo: () => 'e la porticina segreta',
+    pag: () => [INCONTRO, LUOGO, con('porticina', 'porta1', 'porta2', 'porta3'), con('topolino', 'porta4', 'porta5', 'porta6'), TROVA, MAGIA(), con('topolino', 'porta7', 'porta8', 'porta9'), REGALO] },
+];
+const INTERNI = new Set(['salotto', 'laboratorio', 'cucina', 'studio', 'cameretta']);
+const PERSONA = c => ({ l: ['persona1', 'persona2'], s: { ...F1, prop: c.k } });
+// fiabe a tema e personali: scenario e oggetti propri
+const nuova = (k, name, tema, titolo, bg, a, b = a) => TRAME.push({ k, name, art: 't_' + k, tema, bg, usa: [], titolo: () => titolo,
+  pag: (r, ch) => { const f = (...n) => n.map(i => k + i), q = { prop: a }, z = { prop: b }, pg = (l, x) => ({ l, s: { ...F1, ...x } });
+    return [INCONTRO, pg([...(bg ? ['parti1'] : []), ...f(1, 2)], q), pg(f(3, 4), q), ...(ch.persona ? [PERSONA(ch.persona)] : []), pg(['sa', ...f(5)], z), pg(f(6), z), ...(ch.snack ? [MERENDA] : []), pg(f(7, 8), z), ...(ch.gift ? [REGALO] : [])]; } });
+nuova('renna', 'La renna raffreddata', 'natale', 'e la renna raffreddata', 'villaggio', 'renna');
+nuova('pupazzo', 'Il pupazzo senza nome', 'natale', 'e il pupazzo senza nome', 'villaggio', 'pupazzo');
+nuova('albero', "L'albero timido", 'natale', "e l'albero di Natale timido", 'salotto', 'albero');
+nuova('lettera', 'La lettera a Babbo Natale', 'natale', 'e la lettera a Babbo Natale', 'laboratorio', 'lettera', 'babbo');
+nuova('seme', 'Il semino che aveva fretta', 'natura', 'e il semino che aveva fretta', 'prato', 'seme', 'girasole');
+nuova('tuono', 'Il tuono piccolino', 'natura', 'e il tuono piccolino', 'prato', 'tuono');
+nuova('ape', "L'ape che si è persa", 'natura', "e l'ape che si è persa", 'prato', 'ape');
+nuova('stagioni', 'Le quattro stagioni', 'natura', 'e le quattro stagioni', 'valle', 'scoiattolo');
+nuova('cuoco', 'Il cuoco dei sogni', 'buffe', 'e il cuoco dei sogni', 'cucina', 'cuoco');
+nuova('treno', 'Il treno dei pigiami', 'buffe', 'e il treno dei pigiami', 'stazione', 'treno');
+nuova('mago', 'Il mago pasticcione', 'buffe', 'e il mago pasticcione', 'studio', 'mago');
+nuova('calzino', 'Il calzino scomparso', 'buffe', 'e il calzino scomparso', 'cameretta', 'calzino');
+const PROPRIE = { selene: ['e la stella numero mille', 'stellina'], brunilde: ['e il cavallo Tempesta', 'cavallo'], zahira: ['e il piccolo cammello', 'cammello'], nerina: ['e la canzone del balenottero', 'balenottero'], amara: ['e il sole che non aveva sonno', 'tamburo'], fiammetta: ['e il libro tutto bianco', 'librino'], mei: ['e il fiore blu', 'fioreblu'], ofelia: ['e la teiera che rideva', 'teiera'], inti: ['e il gomitolo in fuga', 'gomitolo'], livia: ['e la lettera alla luna', 'civetta'], padma: ['e il coro delle rane', 'ranocchio'], neve: ['e la piccola foca', 'foca'] };
+for (const id in PROPRIE) nuova(id, '', 'princ', PROPRIE[id][0], '', PROPRIE[id][1]);
+for (const [k, t] of Object.entries({ tesoro: 'avventura', viaggio: 'avventura', gigante: 'avventura', porta: 'avventura', aiuto: 'magia', festa: 'magia', desiderio: 'magia', buio: 'magia' })) TRAME.find(x => x.k === k).tema = t;
+const TEMI = [
+  { k: 'princ', name: p => `La fiaba di ${p.name}`, art: p => `<span class="ico full"><img src="${pic(p)}" alt="" style="object-position:50% 24%"></span>` },
+  { k: 'natale', name: () => 'Storie di Natale', art: () => icon('t_renna') },
+  { k: 'natura', name: () => 'Storie della natura', art: () => icon('t_ape') },
+  { k: 'avventura', name: () => 'Avventure', art: () => icon('t_viaggio') },
+  { k: 'magia', name: () => 'Magia e coccole', art: () => icon('t_desiderio') },
+  { k: 'buffe', name: () => 'Storie buffe', art: () => icon('t_treno') },
+];
+// una fiaba si propone solo se il narratore scelto l'ha registrata tutta
+const pronta = t => !FRASI[t.k] || FRASI[t.k].every(f => VOX[narr] && VOX[narr][hashT(f)]);
+const trameDi = (tema, p) => TRAME.filter(t => t.tema === tema && (tema !== 'princ' || t.k === p.id) && pronta(t));
+const QTEXT = {
+  tema: 'Che fiaba ascoltiamo stasera?', trama: 'E adesso scegli la tua storia!', persona: 'Chi passa a trovarci?',
+  place: 'Dove si svolge la storia?', friend: 'Chi incontra stanotte?', object: 'Quale oggetto magico trova?',
+  color: 'Di che colore brillano le stelle?', problem: 'Cosa succede questa notte?', snack: 'Cosa mangiano prima di dormire?',
+  sky: "Cosa c'è nel cielo?", gift: 'Che regalo arriva alla fine?',
+};
+const DOMAINS = () => ({ p: P, pl: Object.values(PLACES), F: FRIENDS, O: OBJECTS, C: COLORS, problem: PROBLEMS, snack: SNACKS, sky: SKIES, gift: GIFTS, persona: PERSONE, away: [true, false], v: [0, 1], fem: [true, false] });
+function hashT(s) { let h = 0x811c9dc5; for (const ch of s) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); }
+
+function shade(hex, k) {
+  const n = parseInt(hex.slice(1), 16);
+  let r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const f = v => Math.max(0, Math.min(255, Math.round(k < 0 ? v * (1 + k) : v + (255 - v) * k)));
+  return '#' + ((1 << 24) + (f(r) << 16) + (f(g) << 8) + f(b)).toString(16).slice(1);
+}
+
+
+// ------------------------------------------------------------------ principesse: ritratti e figure dipinte (disegni originali)
+const pic = (p, sleepy) => `img/p/${p.id}${sleepy ? '_s' : ''}.webp`; // ritratto con il suo sfondo
+const taglio = p => `img/c/${p.id}.webp`; // figura ritagliata
+const hero = (p, sleepy) => `<img class="hero3d${sleepy ? ' zz' : ''}" src="img/c/${p.id}${sleepy ? '_s' : ''}.webp" alt="">`;
+
+// ------------------------------------------------------------------ icone delle scelte
+const FULL = new Set(['t_renna', 't_pupazzo', 't_albero', 't_lettera', 't_seme', 't_tuono', 't_ape', 't_stagioni', 't_cuoco', 't_treno', 't_mago', 't_calzino', 't_aiuto', 't_festa', 't_tesoro', 't_desiderio', 't_buio', 't_viaggio', 't_gigante', 't_porta', 'nuvolina', 'eco', 'orologio', 'lunaNascosta', 'cucciolo', 'stelleSveglie', 'canzone', 'boccio', 'cadenti', 'aurora', 'lucciole', 'neve', 'arcobaleno', 'bolle']);
+const isFriend = k => FRIENDS.some(f => f.k === k);
+const art = k => `img/${isFriend(k) ? 'f' : 'i'}/${k}.webp`;
+const icon = k => `<span class="ico${FULL.has(k) ? ' full' : ''}"><img src="${art(k)}" alt=""></span>`;
+const star = hex => `<span class="ico"><svg viewBox="0 0 100 100"><defs><radialGradient id="st${hex.slice(1)}" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="${hex}"/><stop offset="1" stop-color="${hex}"/></radialGradient></defs><circle cx="50" cy="50" r="46" fill="${hex}" opacity=".16"/><circle cx="50" cy="50" r="36" fill="${hex}" opacity=".2"/><path d="M50 17 60 39 84 42 66 58 71 82 50 70 29 82 34 58 16 42 40 39Z" fill="url(#st${hex.slice(1)})" stroke="${hex}" stroke-width="7" stroke-linejoin="round"/></svg></span>`;
+const placeArt = k => `<span class="ico full"><img src="img/l/${k}.webp" alt=""></span>`;
+
+const ARIA = new Set(['festoni', 'mappa', 'stella', 'barchetta', 'gigante', 'lettera', 'tuono', 'ape', 'librino', 'tamburo', 'fata']); // il resto poggia per terra
+// ------------------------------------------------------------------ scene: sfondo, figure ritagliate, luci animate
+function scene(placeKey, o = {}) {
+  const W = 1200, H = 700, r = rng(placeKey.length * 97 + (o.seed || 1)), col = o.color ? o.color.hex : '#fff3c4', n = v => v.toFixed(0);
+  let fx = '';
+  for (let i = 0; i < 26; i++) fx += `<circle class="tw" style="animation-delay:-${(r() * 3).toFixed(1)}s" cx="${n(r() * W)}" cy="${n(r() * 260)}" r="${(1 + r() * 2).toFixed(1)}" fill="${col}"/>`;
+  if (o.sky === 'cadenti') for (let i = 0; i < 5; i++) { const x = 300 + r() * 850, y = 30 + r() * 170; fx += `<g class="shoot" style="animation-delay:${(i * 1.3).toFixed(1)}s"><path d="M${n(x)} ${n(y)}l110-60" stroke="${col}" stroke-width="3" stroke-linecap="round" opacity=".8"/><circle cx="${n(x)}" cy="${n(y)}" r="4" fill="#fff"/></g>`; }
+  if (o.sky === 'aurora') fx += ['#6ff0b8', '#a88bff', '#7fd8ff'].map((c, i) => `<path class="tw" style="animation-duration:${7 + i * 2}s;animation-delay:-${i * 2}s;filter:blur(22px)" d="M-50 ${120 + i * 45}C250 ${20 + i * 40} 500 ${230 + i * 30} 800 ${100 + i * 40}S1150 ${60 + i * 40} 1260 ${140 + i * 30}" stroke="${c}" stroke-width="60" fill="none" opacity=".5"/>`).join('');
+  if (o.sky === 'arcobaleno') fx += `<g fill="none" stroke-width="16" opacity=".34" style="filter:blur(5px)">${['#ff9a9a', '#ffcf8f', '#fff2a0', '#a6f0b8', '#9fd0ff', '#cdb0ff'].map((c, i) => `<path d="M${120 + i * 15} 560A${520 - i * 15} ${470 - i * 15} 0 0 1 ${1160 - i * 15} 560" stroke="${c}"/>`).join('')}</g>`;
+  if (o.sky === 'bolle' || placeKey === 'mare') for (let i = 0; i < 16; i++) { const x = r() * W, y = 60 + r() * 520, q = 8 + r() * 20; fx += `<g class="bob" style="animation-delay:-${(r() * 4).toFixed(1)}s"><circle cx="${n(x)}" cy="${n(y)}" r="${n(q)}" fill="#dff2ff18" stroke="#e8f7ff" stroke-width="1.5" opacity=".75"/><circle cx="${n(x - q * 0.35)}" cy="${n(y - q * 0.35)}" r="${(q * 0.18).toFixed(1)}" fill="#fff" opacity=".9"/></g>`; }
+  if (o.sky === 'lucciole' || placeKey === 'palude') for (let i = 0; i < 26; i++) { const x = n(r() * W), y = n(260 + r() * 340); fx += `<g class="ffly" style="animation-delay:-${(r() * 5).toFixed(1)}s"><circle cx="${x}" cy="${y}" r="10" fill="#ffe98a" opacity=".25"/><circle cx="${x}" cy="${y}" r="3.4" fill="#fff6c8"/></g>`; }
+  if (o.sky === 'neve' || placeKey === 'ghiaccio') for (let i = 0; i < 46; i++) fx += `<circle class="fall" style="animation-delay:-${(r() * 9).toFixed(1)}s;animation-duration:${(7 + r() * 6).toFixed(1)}s" cx="${n(r() * W)}" cy="0" r="${(1.5 + r() * 3).toFixed(1)}" fill="#fff" opacity=".85"/>`;
+  if (o.magic) for (let i = 0; i < 40; i++) { const a = r() * 6.28, d = 40 + r() * 330, x = 660 + Math.cos(a) * d, y = 300 + Math.sin(a) * d * 0.7, q = 4 + r() * 9; fx += `<path class="tw" style="animation-delay:-${(r() * 3).toFixed(1)}s" d="M${n(x)} ${n(y - q)}l${(q * 0.25).toFixed(1)} ${(q * 0.75).toFixed(1)} ${(q * 0.75).toFixed(1)} ${(q * 0.25).toFixed(1)} -${(q * 0.75).toFixed(1)} ${(q * 0.25).toFixed(1)} -${(q * 0.25).toFixed(1)} ${(q * 0.75).toFixed(1)} -${(q * 0.25).toFixed(1)} -${(q * 0.75).toFixed(1)} -${(q * 0.75).toFixed(1)} -${(q * 0.25).toFixed(1)} ${(q * 0.75).toFixed(1)} -${(q * 0.25).toFixed(1)}z" fill="${i % 3 ? col : '#fff'}"/>`; }
+  const thing = (k, cls) => `<div class="thing ${cls}" style="--c:${col}"><img class="bob" src="${art(k)}" alt=""></div>`;
+  return `<div class="lay"><img class="bg" src="img/l/${placeKey}.webp" alt=""><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${fx}</svg>${o.friend ? `<img class="friend" src="${art(o.friend.k)}" alt="">` : ''}${o.object ? thing(o.object.art, o.magic ? 'magic' : '') : ''}${o.snack ? thing(o.snack.art, '') : ''}${o.gift ? thing(o.gift.art, '') : ''}${o.prop ? `<div class="thing prop p-${o.prop}${ARIA.has(o.prop) ? '' : ' terra'}" style="--c:${col}"><img class="bob" src="img/i/${o.prop}.webp" alt=""></div>` : ''}${o.sleep ? '<i class="buio"></i>' : ''}</div>`;
+}
+
+// ------------------------------------------------------------------ musica: carillon con la ninna nanna di Brahms + suoni del luogo
+let verb = null, voiceIn = null, AC = null, master = null, musicGain = null, ambGain = null, ambNode = null, musicTimer = null;
+function audioInit() {
+  if (AC) { if (AC.state === 'suspended') AC.resume(); return; }
+  const C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+  AC = new C();
+  master = AC.createGain(); master.gain.value = 1; master.connect(AC.destination);
+  verb = AC.createConvolver();
+  const len = AC.sampleRate * 2.8, ir = AC.createBuffer(2, len, AC.sampleRate);
+  for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3); }
+  verb.buffer = ir;
+  const wet = AC.createGain(); wet.gain.value = 0.55; verb.connect(wet); wet.connect(master);
+  musicGain = AC.createGain(); musicGain.gain.value = 0.11 * +$('mvol').value; musicGain.connect(master); musicGain.connect(verb);
+  voiceIn = AC.createGain(); voiceIn.gain.value = 1.15;
+  const warm = AC.createBiquadFilter(); warm.type = 'lowshelf'; warm.frequency.value = 220; warm.gain.value = 1;
+  const soft = AC.createBiquadFilter(); soft.type = 'highshelf'; soft.frequency.value = 6500; soft.gain.value = -1;
+  const vsend = AC.createGain(); vsend.gain.value = 0.05;
+  voiceIn.connect(warm); warm.connect(soft); soft.connect(master); soft.connect(vsend); vsend.connect(verb);
+  ambGain = AC.createGain(); ambGain.gain.value = 0.05 * +$('mvol').value; ambGain.connect(master);
+}
+$('mvol').oninput = () => { if (!AC) return; musicGain.gain.value = 0.11 * +$('mvol').value; ambGain.gain.value = 0.05 * +$('mvol').value; };
+// Wiegenlied di J. Brahms (1868, pubblico dominio), in Sol maggiore
+const N = { G4: 392, A4: 440, B4: 493.9, C5: 523.3, D5: 587.3, E5: 659.3, F5: 698.5, G5: 784, Fs5: 740 };
+const MEL = [['B4', 1], ['B4', 1], ['D5', 3], ['B4', 1], ['B4', 1], ['D5', 3], ['B4', 1], ['D5', 1], ['G5', 2], ['Fs5', 2], ['E5', 2], ['E5', 2], ['D5', 2], ['A4', 1], ['B4', 1], ['C5', 2], ['A4', 2], ['A4', 1], ['B4', 1], ['C5', 3], ['A4', 1], ['C5', 1], ['Fs5', 1], ['E5', 1], ['D5', 2], ['Fs5', 2], ['G5', 4],
+  ['G4', 1], ['G4', 1], ['G5', 4], ['E5', 1], ['C5', 1], ['D5', 4], ['B4', 1], ['G4', 1], ['C5', 2], ['D5', 2], ['E5', 2], ['D5', 4], ['G4', 1], ['G4', 1], ['G5', 4], ['E5', 1], ['C5', 1], ['D5', 4], ['B4', 1], ['G4', 1], ['C5', 2], ['B4', 2], ['A4', 2], ['G4', 6]];
+function bell(t, f, dur) {
+  [1, 2.01, 3.98].forEach((m, i) => {
+    const o = AC.createOscillator(), g = AC.createGain();
+    o.type = i ? 'sine' : 'triangle'; o.frequency.value = f * m;
+    const a = [0.5, 0.12, 0.05][i];
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(a, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + dur * 2.2 + 0.6);
+    o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + dur * 2.2 + 0.7);
+  });
+}
+function pad(t, f, dur) {
+  const o = AC.createOscillator(), g = AC.createGain(); o.type = 'sine'; o.frequency.value = f / 2;
+  g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(0.18, t + 0.6); g.gain.linearRampToValueAtTime(0.0001, t + dur);
+  o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + dur + 0.1);
+}
+function startMusic() {
+  if (!AC || musicTimer) return;
+  musicGain.gain.cancelScheduledValues(AC.currentTime); musicGain.gain.setValueAtTime(0.11 * +$('mvol').value, AC.currentTime);
+  const beat = 0.42; let t = AC.currentTime + 0.2;
+  const loop = () => {
+    let total = 0;
+    MEL.forEach(([n, d], i) => { bell(t + total, N[n], d * beat); if (i % 6 === 0) pad(t + total, i % 12 ? 261.6 : 196, beat * 6); total += d * beat; });
+    t += total + beat * 4;
+    musicTimer = setTimeout(loop, (t - AC.currentTime - 2) * 1000);
+  };
+  loop();
+}
+function stopMusic() { clearTimeout(musicTimer); musicTimer = null; if (AC) musicGain.gain.setTargetAtTime(0, AC.currentTime, 0.4); }
+function noiseBuf() { const b = AC.createBuffer(1, AC.sampleRate * 2, AC.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; }
+function ambience(kind) {
+  if (!AC) return;
+  if (ambNode) { try { ambNode.stop(); } catch (e) { } clearInterval(ambNode._cr); ambNode = null; }
+  if (kind === 'sea' || kind === 'wind') {
+    const s = AC.createBufferSource(); s.buffer = noiseBuf(); s.loop = true;
+    const f = AC.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = kind === 'sea' ? 500 : 900;
+    const lfo = AC.createOscillator(), lg = AC.createGain(), g = AC.createGain();
+    lfo.frequency.value = kind === 'sea' ? 0.12 : 0.07; lg.gain.value = 0.5; g.gain.value = 0.6;
+    lfo.connect(lg); lg.connect(g.gain); s.connect(f); f.connect(g); g.connect(ambGain); s.start(); lfo.start();
+    ambNode = s;
+  } else {
+    const s = AC.createConstantSource ? AC.createConstantSource() : AC.createOscillator(); s.start(); ambNode = s;
+    ambNode._cr = setInterval(() => { if (!AC) return; const t = AC.currentTime; for (let i = 0; i < 3; i++) { const o = AC.createOscillator(), g = AC.createGain(); o.frequency.value = 4200 + Math.random() * 400; g.gain.setValueAtTime(0.0001, t + i * 0.07); g.gain.exponentialRampToValueAtTime(0.25, t + i * 0.07 + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + i * 0.07 + 0.05); o.connect(g); g.connect(ambGain); o.start(t + i * 0.07); o.stop(t + i * 0.07 + 0.06); } }, 1700);
+  }
+}
+
+
+// ------------------------------------------------------------------ domande (5 a caso tra 8)
+let viste = []; try { viste = (localStorage.getItem('prova-fiabe-viste') || '').split(',').filter(Boolean); } catch (e) { } // le ultime trame ascoltate, per proporne sempre di nuove
+const PLACE_PICK = ['castello', 'bosco', 'mare', 'nuvole', 'giardino', 'ghiaccio', 'isola', 'torre', 'deserto', 'montagne', 'palude'];
+const QOPTS = {
+  tema: p => TEMI.filter(t => trameDi(t.k, p).length).map(t => ({ v: t, name: t.name(p), art: t.art(p) })),
+  trama: p => { const l = shuffle(trameDi(answers.tema.k, p)), nuove = l.filter(t => !viste.includes(t.k)); return nuove.concat(l.filter(t => viste.includes(t.k))).slice(0, 4).map(t => ({ v: t, name: t.name, art: icon(t.art) })); },
+  persona: () => shuffle(PERSONE).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.k) })),
+  place: p => shuffle(PLACE_PICK.filter(x => x !== p.home)).slice(0, 3).concat([p.home]).map(x => ({ v: x, name: up(PLACES[x].name.replace(/^(il|la|le|l')\s?/, '')), art: placeArt(x) })),
+  friend: () => shuffle(FRIENDS).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.art) })),
+  object: () => shuffle(OBJECTS).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.art) })),
+  color: () => shuffle(COLORS).slice(0, 4).map(f => ({ v: f, name: f.name, art: star(f.hex) })),
+  problem: () => shuffle(PROBLEMS).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.art) })),
+  snack: () => shuffle(SNACKS).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.art) })),
+  sky: () => shuffle(SKIES).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.art) })),
+  gift: () => shuffle(GIFTS).slice(0, 4).map(f => ({ v: f, name: f.name, art: icon(f.art) })),
+};
+function makeStory(p, ch) {
+  const c = {
+    place: ch.place || p.home, F: ch.friend || pick(FRIENDS), O: ch.object || pick(OBJECTS), C: ch.color || pick(COLORS),
+    problem: ch.problem || pick(PROBLEMS), snack: ch.snack || pick(SNACKS), sky: ch.sky || pick(SKIES), gift: ch.gift || pick(GIFTS), persona: ch.persona,
+  };
+  const ctx = { ...c, p, pl: PLACES[c.place], away: c.place !== p.home, fem: !!c.F.fem, v: Math.random() < 0.5 ? 0 : 1 };
+  const tr = ch.trama || pick(trameDi('magia', p)), caso = n => Math.floor(Math.random() * n);
+  viste = viste.filter(k => k !== tr.k).concat(tr.k).slice(-8); try { localStorage.setItem('prova-fiabe-viste', viste.join()); } catch (e) { }
+  const pages = [APRE(caso(2)), ...tr.pag(caso, ch), NOTTE(caso(3))].map((pg, i, tutte) => ({ ...pg, bg: tr.bg && i > 1 && i < tutte.length - 1 ? tr.bg : '' })).map(pg => ({ lines: pg.l.map(k => LINES[k][1](ctx)), s: { ...pg.s, place: pg.bg || c.place, color: c.C, sky: INTERNI.has(pg.bg) ? '' : c.sky.k, p, friend: pg.s.friend && c.F, object: pg.s.object && c.O, snack: pg.s.snack && c.snack, gift: pg.s.gift && c.gift } }));
+  return { p, c, pages, title: `${p.name}, ${c.F.def} ${tr.titolo(c)}` };
+}
+
+// ------------------------------------------------------------------ voce: registrazioni naturali con riserva sulla sintesi del dispositivo
+const SY = window.speechSynthesis;
+const VOX = /*VOX*/{"mamma":{"761d5cd1":["p0",0,48065],"e0349b2a":["p0",48065,36153],"29ed75e3":["p0",84218,28212],"ab8206af":["p0",112430,26540],"33a4298c":["p0",138970,27167],"89de7302":["p0",166137,18808],"4f6cb80e":["p0",184945,31764],"2554f10b":["p0",216709,34899],"aca6fd41":["p0",251608,31346],"ae5227d5":["pl0",0,36362],"02968958":["pl0",36362,29466],"5a17f45d":["pl0",65828,41586],"8b6183cf":["pl0",107414,30093],"8db6295d":["pl0",137507,33018],"3af20384":["pl0",170525,32809],"ae062780":["pl0",203334,51408],"49698a51":["pl0",254742,44303],"b87722fe":["pl0",299045,50991],"3b463460":["pl0",350036,43676],"ff227a5d":["sky0",0,28212],"7e276435":["sky0",28212,30093],"d86d5ca9":["sky0",58305,38661],"a332767f":["sky0",96966,41377],"a28ffdb0":["sky0",138343,48483],"91fdda82":["sky0",186826,43467],"69774733":["C0",0,30928],"63a170ba":["C0",30928,27794],"dfdc984e":["C0",58722,27167],"850fc72d":["C0",85889,28003],"8cfe8ebe":["C0",113892,32600],"ee12cabe":["C0",146492,26958],"0222ed58":["C0",173450,35108],"28b2df84":["C0",208558,33227],"52f38fe9":["C0",241785,51200],"f5809009":["C0",292985,47856],"2519b3fe":["p1",0,62484],"e7ba0008":["p1",62484,35735],"352632df":["p1",98219,27376],"ed3eadab":["p1",125595,24450],"6bb1cf48":["p1",150045,30093],"cb32256c":["p1",180138,19644],"7688268a":["p1",199782,35735],"deabbd27":["p1",235517,35108],"83bfeaa1":["p1",270625,28212],"0638a982":["C1",0,28630],"ebd0fab3":["C1",28630,30302],"cb8fa65d":["C1",58932,34063],"7fb1b1fe":["C1",92995,30302],"db7f4650":["C1",123297,31764],"c8329c24":["C1",155061,31555],"3363f83e":["C1",186616,33227],"e7ca3b2a":["C1",219843,31764],"69445c7b":["C1",251607,46811],"9ef0f097":["C1",298418,44094],"3115d10f":["p2",0,44303],"b92070bf":["p2",44303,37407],"07b0eeca":["p2",81710,31555],"4e2c6a7e":["p2",113265,25913],"2cb9f887":["p2",139178,27794],"bc6133cd":["p2",166972,19435],"58d6058b":["p2",186407,36780],"3f437470":["p2",223187,31764],"a19f25f8":["p2",254951,27585],"3f30aa57":["C2",0,31137],"06ed1a6f":["C2",31137,36780],"181ecd42":["C2",67917,29884],"a6f79cfa":["C2",97801,30302],"171679c4":["C2",128103,32391],"163b8f3c":["C2",160494,32182],"01390ea6":["C2",192676,32182],"f143c696":["C2",224858,37616],"ef8a0e27":["C2",262474,49110],"6056802f":["C2",311584,45557],"a0b6662f":["p3",0,45975],"54d6b055":["p3",45975,33227],"8acf8a50":["p3",79202,23823],"695709e4":["p3",103025,29048],"abf88ab1":["p3",132073,29675],"493a6907":["p3",161748,19853],"3a4fed11":["p3",181601,34690],"4f7b0c42":["p3",216291,32391],"d6cf6486":["p3",248682,29257],"c68dc47a":["sky1",0,29257],"8fb25c40":["sky1",29257,32600],"8614c188":["sky1",61857,28212],"42b65d96":["sky1",90069,43258],"7d181a5b":["sky1",133327,46393],"7c8034b2":["sky1",179720,44721],"a5b91ab8":["p4",0,47020],"e071e1fe":["p4",47020,32391],"ac2e6787":["p4",79411,29675],"8391d9b3":["p4",109086,27794],"b1c78660":["p4",136880,27167],"4e992236":["p4",164047,18599],"d7230d92":["p4",182646,36153],"83b42c8f":["p4",218799,33854],"16270f15":["p4",252653,28212],"4a6bb354":["pl1",0,40124],"d1d1f5d8":["pl1",40124,26958],"fa8fde62":["pl1",67082,41168],"8322e6f1":["pl1",108250,28421],"12d738be":["pl1",136671,31764],"ac74f596":["pl1",168435,34063],"3f36c538":["pl1",202498,49319],"b54cb0c1":["pl1",251817,45348],"09a983ea":["pl1",297165,45348],"1578c7ea":["pl1",342513,40542],"2e902eda":["p5",0,47647],"a52bdd33":["p5",47647,38661],"8a43cf40":["p5",86308,32391],"77c184d4":["p5",118699,30720],"2ad9e301":["p5",149419,29884],"aa0cf079":["p5",179303,23196],"4582cd81":["p5",202499,36989],"39706012":["p5",239488,34272],"5a2f3ff2":["p5",273760,28212],"fe87f07d":["p6",0,48692],"d30feb71":["p6",48692,33854],"d0b779b6":["p6",82546,26331],"1180cbfa":["p6",108877,27585],"410d54a3":["p6",136462,26958],"ed3bfdd7":["p6",163420,19435],"a0193ef7":["p6",182855,35317],"c981393c":["p6",218172,34690],"de39822c":["p6",252862,27585],"b606430a":["p7",0,54961],"dcf6bb77":["p7",54961,33436],"eea7c90a":["p7",88397,31346],"ba1a92be":["p7",119743,29257],"284a52c7":["p7",149000,26958],"261a9d51":["p7",175958,20688],"3e7daacb":["p7",196646,37616],"2abbc330":["p7",234262,35735],"2769cd8c":["p7",269997,29884],"40832960":["p8",0,44094],"21b65394":["p8",44094,36362],"4e587a25":["p8",80456,23823],"087fc4e1":["p8",104279,27167],"ed7762ca":["p8",131446,29466],"11e549a8":["p8",160912,18808],"f767edb8":["p8",179720,35317],"94e0d3b9":["p8",215037,29257],"cf5202f3":["p8",244294,22778],"40fb3d5b":["pl2",0,43049],"46713110":["pl2",43049,33018],"eb816dda":["pl2",76067,41168],"1fcd12a8":["pl2",117235,33854],"6819e816":["pl2",151089,29048],"6ecb996b":["pl2",180137,31764],"c6295374":["pl2",211901,35108],"ade2e911":["pl2",247009,40542],"a3bc8fa9":["pl2",287551,38870],"6ad96c71":["pl2",326421,44094],"171e824f":["p9",0,50364],"1fef0b79":["p9",50364,34690],"7d811a12":["p9",85054,30928],"6859a066":["p9",115982,28212],"dcae07df":["p9",144194,29675],"1279eddf":["p9",173869,17345],"c9fae7d3":["p9",191214,35526],"2acb7d98":["p9",226740,33227],"c7459008":["p9",259967,26540],"96005c3b":["p10",0,43885],"35cda45a":["p10",43885,33645],"2c44f27b":["p10",77530,28003],"17889cc7":["p10",105533,26958],"398d8774":["p10",132491,28630],"70bdb08a":["p10",161121,17763],"80fddba6":["p10",178884,33227],"049d66a3":["p10",212111,31555],"34ca80e1":["p10",243666,27167],"c59b0128":["p11",0,43258],"1b4043e5":["p11",43258,34690],"796aeb86":["p11",77948,31764],"7afada4a":["p11",109712,25495],"a289ef13":["p11",135207,25286],"61b9f7ef":["p11",160493,19853],"b9705147":["p11",180346,33436],"a86cdc6c":["p11",213782,28839],"fd5dc750":["p11",242621,30093],"3988e38a":["pl3",0,40960],"c80c5904":["pl3",40960,29048],"c421d2ae":["pl3",70008,42004],"5a023989":["pl3",112012,24659],"351e47f6":["pl3",136671,30511],"382ba7b5":["pl3",167182,31764],"45623681":["pl3",198946,49319],"24976a89":["pl3",248265,44303],"5c0be9d3":["pl3",292568,41168],"a155d989":["pl3",333736,43676],"3fb49c83":["pl4",0,42840],"de015397":["pl4",42840,21315],"1244b47d":["pl4",64155,41586],"1052cc0e":["pl4",105741,29257],"c1d2cc19":["pl4",134998,33645],"519d385f":["pl4",168643,32391],"94bf6c0f":["pl4",201034,49737],"ef8183f2":["pl4",250771,36571],"7814cc7b":["pl4",287342,48065],"cc4a0428":["pl4",335407,39497],"7376c14f":["pl5",0,41795],"1222f105":["pl5",41795,28212],"1de8af87":["pl5",70007,42422],"d48d9395":["pl5",112429,29675],"f71fea5f":["pl5",142104,34272],"3c20150b":["pl5",176376,35735],"e8fc45c9":["pl5",212111,47020],"a5f06f5a":["pl5",259131,50782],"aab15af3":["pl5",309913,35526],"f01b90ca":["pl5",345439,40542],"b3640553":["pl6",0,41795],"ede45d92":["pl6",41795,31973],"b1b18ff0":["pl6",73768,42004],"1d64be5a":["pl6",115772,30720],"fb182eee":["pl6",146492,32182],"823adf89":["pl6",178674,35108],"8a49b796":["pl6",213782,50991],"7907c5e9":["pl6",264773,40333],"1c2a7db2":["pl6",305106,48065],"801d0120":["pl6",353171,32391],"f09db106":["F0",0,31973],"ec21b1ee":["F0",31973,35735],"45c45259":["F0",67708,30720],"bcfaf361":["F0",98428,27167],"7cc5ebcf":["F0",125595,28421],"7aebfc42":["F0",154016,27794],"c7cb5381":["F0",181810,37198],"7ebe5fea":["F0",219008,38452],"95516d9f":["F0",257460,22151],"47f45a90":["F0",279611,24032],"e3079ccb":["F0",303643,29466],"74170df2":["F0",333109,34063],"bbb7ed35":["F0",367172,36153],"0b1e1bc4":["F0",403325,44303],"02e8b3e7":["F1",0,31764],"7d862cce":["F1",31764,23823],"11e95f96":["F1",55587,31973],"1a2af91b":["F1",87560,30720],"e756e596":["F1",118280,31346],"1173fb29":["F1",149626,33227],"adca5d26":["F1",182853,31764],"da6f3b34":["F1",214617,41586],"b6b366dc":["F1",256203,21524],"d794b616":["F1",277727,26540],"27d6fb68":["F1",304267,42004],"a519fff7":["F1",346271,30511],"c222800b":["F1",376782,41586],"d2168cb1":["F1",418368,41168],"ae441a0e":["F2",0,31346],"5f1e7d1a":["F2",31346,26331],"14e5e349":["F2",57677,31764],"7d664e7f":["F2",89441,25495],"f7396b13":["F2",114936,27585],"ab265ca4":["F2",142521,34481],"e5e3419b":["F2",177002,37825],"9d3c41ff":["F2",214827,33645],"5b01ddad":["F2",248472,27585],"572c5879":["F2",276057,26122],"d4a55a68":["F2",302179,40124],"9785db23":["F2",342303,37407],"22a99c79":["F2",379710,43049],"f743db95":["F2",422759,41795],"912c3303":["F3",0,27585],"edab3429":["F3",27585,26122],"6aa05f60":["F3",53707,34063],"99e32c10":["F3",87770,38243],"dff19370":["F3",126013,30302],"bdb54bb9":["F3",156315,31346],"a12c2d7d":["F3",187661,33854],"8023d722":["F3",221515,36780],"4bc1da4b":["F3",258295,21106],"69000ea8":["F3",279401,28839],"076a20b8":["F3",308240,30511],"43755233":["F3",338751,33645],"f1561d55":["F3",372396,58096],"a9b907e5":["F3",430492,42631],"67b5cda8":["F4",0,34690],"d64fc16b":["F4",34690,29466],"347fef3d":["F4",64156,33436],"68d27963":["F4",97592,36571],"3e00de1d":["F4",134163,24868],"38bc4272":["F4",159031,41377],"ae6442b2":["F4",200408,33645],"1c38d93b":["problem0",0,77113],"3e2d8cdd":["problem0",77113,52871],"f80e5b44":["problem1",0,65410],"4fcef119":["problem1",65410,63947],"1705da98":["problem2",0,65619],"84be02d5":["problem2",65619,57051],"f77f4f32":["problem3",0,70844],"b27d2572":["problem3",70844,48065],"483a226f":["problem4",0,63320],"cc314419":["problem4",63320,44094],"7ef096cb":["O0",0,16718],"bd9ad60f":["O0",16718,11493],"b5f95b0c":["O0",28211,12956],"18dc86b3":["O0",41167,27585],"999910e2":["O0",68752,41377],"943da9b8":["O0",110129,34481],"5fcf0867":["O1",0,14419],"5716605c":["O1",14419,11493],"ac4b0338":["O1",25912,13583],"f5d62a9b":["O1",39495,35317],"e0bf1f91":["O1",74812,32809],"5a037495":["O1",107621,40960],"cfb89a89":["O2",0,11702],"0be50f5c":["O2",11702,14001],"d31e48e3":["O2",25703,13583],"2b298d83":["O2",39286,42213],"bc5bef4b":["O2",81499,33436],"92c9195a":["O2",114935,36153],"8c4a799b":["snack",0,40124],"b7c201c3":["snack",40124,50782],"f493c1f1":["snack",90906,41168],"a615f1c7":["snack",132074,39915],"7fa1b4ce":["snack",171989,43049],"d49025fc":["snack",215038,40542],"6f280031":["gift",0,26540],"517c0f62":["gift",26540,28003],"5f3acee5":["gift",54543,27585],"f8d1b631":["gift",82128,26749],"c94b9526":["gift",108877,22360],"8538f457":["fine",0,24241],"7ceb9527":["fine",24241,17136],"e58d6264":["fine",41377,31973],"896744f6":["fine",73350,16718],"1f263b43":["domande",0,12956],"773dbff4":["domande",12956,11493],"7c21a599":["domande",24449,14628],"7e4985dc":["domande",39077,14837],"3bd78eb5":["domande",53914,15255],"5800631c":["domande",69169,14210],"2d57b951":["domande",83379,9822],"bcde4449":["domande",93201,14419],"2bd78474":["domande",107620,15046],"0ee0edda":["domande",122666,15464],"ef9694bf":["domande",138130,10866],"300bdd36":["problem5",0,61648],"2afbacda":["problem5",61648,50364],"213d4209":["problem6",0,57469],"9ecf7a85":["problem6",57469,43049],"e19bb61e":["problem7",0,57678],"280b93fe":["problem7",57678,43258],"86d2df05":["festa",0,27167],"8594f1b9":["festa",27167,46602],"4235d4d8":["festa",73769,38034],"a711fd92":["festa",111803,55170],"4090f83b":["festa",166973,51408],"4034ce7d":["festa",218381,43676],"94f86cc0":["festa",262057,50364],"4ea4fd59":["tesoro",0,40960],"6abda79b":["tesoro",40960,36571],"6efe6725":["tesoro",77531,33436],"c3a00452":["tesoro",110967,40333],"eeaebbd9":["tesoro",151300,32391],"d2bc9a1b":["tesoro",183691,58932],"eb5c2b16":["tesoro",242623,31764],"e5b37aa2":["tesoro",274387,28212],"328ef78d":["tesoro",302599,31346],"4c1eac90":["desiderio",0,39288],"d4cabeeb":["desiderio",39288,43258],"63bdf71c":["desiderio",82546,52871],"6c73772f":["desiderio",135417,37198],"a3bf461a":["desiderio",172615,38870],"38689445":["desiderio",211485,34690],"763189eb":["desiderio",246175,35108],"7ce961d8":["desiderio",281283,44094],"90c0c73c":["desiderio",325377,34690],"8316cf3d":["buio",0,45348],"8ed06e22":["buio",45348,40124],"c3660cc2":["buio",85472,34063],"eb39e6d1":["buio",119535,60395],"660323d7":["buio",179930,40542],"cfda2edf":["buio",220472,54752],"92beb11e":["buio",275224,26122],"035a5daa":["buio",301346,43676],"27a5ad0f":["viaggio",0,52244],"1ae6f134":["viaggio",52244,46602],"7f5f2eb5":["viaggio",98846,37616],"da23dddf":["viaggio",136462,23823],"a9422301":["viaggio",160285,39915],"0b6d94a3":["viaggio",200200,56006],"47935c0d":["viaggio",256206,44303],"978eb24a":["viaggio",300509,51200],"59bb321f":["gigante",0,59768],"a61c700b":["gigante",59768,37198],"bca6bd67":["gigante",96966,59141],"23b9187f":["gigante",156107,58096],"9d66412c":["gigante",214203,33436],"98290239":["gigante",247639,44930],"e082a896":["gigante",292569,47856],"5bbedd0e":["gigante",340425,39915],"b4486bfd":["porta",0,45766],"c4fe5c6f":["porta",45766,29884],"c95c994e":["porta",75650,62902],"9315b92d":["porta",138552,49319],"e15f0dc8":["porta",187871,37616],"77aa638c":["porta",225487,46184],"eaa9a745":["porta",271671,46184],"8effb758":["porta",317855,38870],"21dd3e81":["porta",356725,50155],"13f828a1":["sera",0,30302],"2d312d2c":["sera",30302,30720],"82c0b369":["sera",61022,40960],"77a4baa8":["sera",101982,34481],"9d528716":["sera",136463,32391],"c92f1e26":["nomi",0,11911],"31ea0a40":["nomi",11911,11911],"22fc0d81":["nomi",23822,11284],"2a5b9c43":["nomi",35106,15046],"2bf1b9b2":["nomi",50152,13165],"485f3d9d":["nomi",63317,11911],"e1218e83":["nomi",75228,11284],"be03f72d":["nomi",86512,12329],"15a27334":["nomi",98841,10448],"5c40f92b":["nomi",109289,11284],"9142f9ee":["nomi",120573,10657],"b5992993":["nomi",131230,11911],"c9c02be1":["persona",0,53916],"7f919953":["persona",53916,58305],"10315117":["persona",112221,47229],"eab8c809":["persona",159450,37616],"ee35ad79":["persona",197066,45766],"043f03d5":["persona",242832,53916],"501f14ac":["persona",296748,52453],"bc1da14d":["persona",349201,47647],"7b321178":["persona",396848,41586],"080703fa":["persona",438434,46602],"fd0fa168":["persona",485036,32391],"6117e8ce":["persona",517427,60604],"964f7def":["renna",0,53080],"1cf4170f":["renna",53080,36362],"a1bd7ff6":["renna",89442,46184],"e13986fe":["renna",135626,48692],"41c73b30":["renna",184318,50573],"ae7e40c1":["renna",234891,54543],"46a680c9":["renna",289434,56215],"0d0a7b40":["renna",345649,57469],"b24d09cd":["pupazzo",0,38452],"9c181f7a":["pupazzo",38452,37825],"2866215b":["pupazzo",76277,48065],"4c544ed4":["pupazzo",124342,35108],"638a36ab":["pupazzo",159450,46393],"77712a0a":["pupazzo",205843,46602],"bfe91def":["pupazzo",252445,42213],"75fa649f":["pupazzo",294658,41586],"20a5d887":["albero",0,33854],"03ac6b1d":["albero",33854,36780],"c9106451":["albero",70634,38452],"10453fe8":["albero",109086,44512],"fbf96d67":["albero",153598,28630],"509c6677":["albero",182228,31973],"bffe28d6":["albero",214201,43049],"48682d9a":["albero",257250,54752],"3b43d1c5":["lettera",0,36780],"163c5d9c":["lettera",36780,48692],"a6d4d9e9":["lettera",85472,41586],"47798da1":["lettera",127058,45766],"8d5fb343":["lettera",172824,54752],"33295afb":["lettera",227576,43258],"3c90571e":["lettera",270834,52871],"42292989":["lettera",323705,45557],"5f1ec154":["seme",0,50573],"8039b7da":["seme",50573,38870],"2a99375f":["seme",89443,43676],"3f9aafcf":["seme",133119,44303],"ef2cb614":["seme",177422,42840],"e390fe07":["seme",220262,42213],"df7a0c9c":["seme",262475,44303],"2481ff41":["seme",306778,36153],"96b267de":["tuono",0,38034],"411f36fa":["tuono",38034,30511],"d9275db9":["tuono",68545,48692],"8d631f4c":["tuono",117237,51408],"97e5a979":["tuono",168645,39915],"4fc54933":["tuono",208560,35944],"d2f4859c":["tuono",244504,39079],"9e3448b5":["tuono",283583,43049],"e7b623c5":["ape",0,42840],"e602c319":["ape",42840,42631],"a6f9e897":["ape",85471,44721],"32ed6a42":["ape",130192,34690],"5a9c6ff2":["ape",164882,43467],"f335facb":["ape",208349,49946],"a1116fb3":["ape",258295,36571],"e308b99e":["ape",294866,40333],"a7d6cb29":["stagioni",0,42004],"c9a4f7cf":["stagioni",42004,49110],"c2029b6b":["stagioni",91114,62484],"015682d0":["stagioni",153598,35526],"4d004ab9":["stagioni",189124,54125],"2e336f7f":["stagioni",243249,48901],"2cdad9be":["stagioni",292150,48901],"605a56e6":["stagioni",341051,37198],"52aa5100":["cuoco",0,44094],"a7e8b191":["cuoco",44094,37198],"0cda1176":["cuoco",81292,59350],"87419257":["cuoco",140642,40333],"4c4c169f":["cuoco",180975,44094],"f833f29c":["cuoco",225069,43467],"cc46a090":["cuoco",268536,56006],"d4a89b8c":["cuoco",324542,38452],"28b434f1":["treno",0,43049],"65f134c0":["treno",43049,48692],"8a66a560":["treno",91741,56215],"00b62761":["treno",147956,50155],"ce11d569":["treno",198111,55588],"7dbf1212":["treno",253699,41168],"0479556b":["treno",294867,42422],"ea87937a":["treno",337289,45766],"a50727ff":["mago",0,48274],"9233dce8":["mago",48274,48065],"f5034844":["mago",96339,38452],"cda085be":["mago",134791,56215],"c8b74d0a":["mago",191006,42631],"5f48892c":["mago",233637,47020],"d378cf56":["mago",280657,37825],"4a1d6995":["mago",318482,46393],"90101d78":["calzino",0,41586],"3d359b89":["calzino",41586,35317],"6489003a":["calzino",76903,53080],"f9630147":["calzino",129983,38870],"ac74d06e":["calzino",168853,43676],"4818535d":["calzino",212529,46184],"b2e4e98f":["calzino",258713,55379],"78a3b609":["calzino",314092,44094],"aea5173b":["selene",0,55797],"8ad27cb9":["selene",55797,28421],"b436c2a4":["selene",84218,36571],"00f14bf6":["selene",120789,37616],"55061e31":["selene",158405,41168],"c4211956":["selene",199573,28630],"9ef9fa12":["selene",228203,36571],"0cfbde4e":["selene",264774,47438],"95dde4ff":["brunilde",0,45557],"34487839":["brunilde",45557,39706],"b8885825":["brunilde",85263,41377],"f33a0f46":["brunilde",126640,46602],"a1f6d25e":["brunilde",173242,40960],"1618cbd7":["brunilde",214202,35944],"a8000e16":["brunilde",250146,46811],"f36b4cc1":["brunilde",296957,42422],"1beba7f8":["zahira",0,41168],"be735cc1":["zahira",41168,42004],"1eabed48":["zahira",83172,40542],"36a362f4":["zahira",123714,54334],"e6b97954":["zahira",178048,49737],"28fe4946":["zahira",227785,48692],"7ab2a94b":["zahira",276477,56424],"178dd8a8":["zahira",332901,37616],"dec117ed":["nerina",0,47438],"2bf6f9dd":["nerina",47438,62275],"ab2ed301":["nerina",109713,48065],"00fd1d73":["nerina",157778,39706],"9ac33834":["nerina",197484,41586],"d394d632":["nerina",239070,41168],"639f63eb":["nerina",280238,40542],"e54b2885":["nerina",320780,41168],"4eb551a6":["amara",0,40124],"a0a6df0d":["amara",40124,63529],"80ac3207":["amara",103653,38452],"5f9b5d16":["amara",142105,45975],"03649762":["amara",188080,58514],"5d13401b":["amara",246594,26331],"27aafc9e":["amara",272925,44512],"b47ca3aa":["amara",317437,35735],"21c534cb":["fiammetta",0,44512],"97e4a5f5":["fiammetta",44512,50155],"4f258873":["fiammetta",94667,29257],"5b8e1874":["fiammetta",123924,50364],"98b27be8":["fiammetta",174288,42840],"092d1058":["fiammetta",217128,48065],"a70fb904":["fiammetta",265193,43676],"1b427d48":["fiammetta",308869,35317],"6c18cfd8":["mei",0,37825],"72274100":["mei",37825,42840],"326012e6":["mei",80665,40124],"6ff35b4e":["mei",120789,40960],"f98a428c":["mei",161749,26122],"3794f43f":["mei",187871,39915],"72f9c6ab":["mei",227786,50573],"1454dde8":["mei",278359,35735],"dbfaa6f7":["ofelia",0,30093],"f38ad02b":["ofelia",30093,47020],"3fc445dc":["ofelia",77113,51826],"96a1dbdd":["ofelia",128939,42631],"e3555ab7":["ofelia",171570,41586],"1024d419":["ofelia",213156,42213],"1f2e74f0":["ofelia",255369,51408],"d883d26f":["ofelia",306777,39497],"1e75b3c0":["inti",0,40333],"46f22471":["inti",40333,39497],"682242b9":["inti",79830,46811],"b9c1cb35":["inti",126641,40542],"52a7586c":["inti",167183,44721],"4567afc3":["inti",211904,48901],"43a8d266":["inti",260805,45139],"d2be9e6c":["inti",305944,38243],"b10ef99f":["livia",0,38452],"7234f37d":["livia",38452,43676],"64e586b6":["livia",82128,45139],"32659b31":["livia",127267,43676],"98106682":["livia",170943,52453],"d42fdef7":["livia",223396,29048],"81999f1a":["livia",252444,49528],"54cb1123":["livia",301972,25913],"59119e0f":["padma",0,37825],"d5fee090":["padma",37825,54752],"5e687553":["padma",92577,38661],"33dc88bf":["padma",131238,40124],"6e5fbde6":["padma",171362,39288],"3f51fa4e":["padma",210650,38243],"968ba1ae":["padma",248893,38452],"216cbcc1":["padma",287345,27794],"1ae7c081":["neve",0,50155],"c82311f6":["neve",50155,39497],"b6b44ec3":["neve",89652,47438],"0c424233":["neve",137090,47438],"7f60ddec":["neve",184528,48901],"f10f2bb0":["neve",233429,48483],"d28ee8f8":["neve",281912,52871],"9d68f909":["neve",334783,36780],"9eff0baf":["parti",0,51408]},"nonno":{"761d5cd1":["p0",0,56215],"e0349b2a":["p0",56215,34690],"29ed75e3":["p0",90905,33018],"ab8206af":["p0",123923,30511],"33a4298c":["p0",154434,35108],"89de7302":["p0",189542,20688],"4f6cb80e":["p0",210230,43258],"2554f10b":["p0",253488,39288],"aca6fd41":["p0",292776,35735],"ae5227d5":["pl0",0,44303],"02968958":["pl0",44303,35317],"5a17f45d":["pl0",79620,44721],"8b6183cf":["pl0",124341,32809],"8db6295d":["pl0",157150,40542],"3af20384":["pl0",197692,40751],"ae062780":["pl0",238443,56215],"49698a51":["pl0",294658,43885],"b87722fe":["pl0",338543,59559],"3b463460":["pl0",398102,52035],"ff227a5d":["sky0",0,33854],"7e276435":["sky0",33854,35317],"d86d5ca9":["sky0",69171,43676],"a332767f":["sky0",112847,50155],"a28ffdb0":["sky0",163002,52244],"91fdda82":["sky0",215246,50991],"69774733":["C0",0,37198],"63a170ba":["C0",37198,31137],"dfdc984e":["C0",68335,32600],"850fc72d":["C0",100935,33645],"8cfe8ebe":["C0",134580,36362],"ee12cabe":["C0",170942,37198],"0222ed58":["C0",208140,34481],"28b2df84":["C0",242621,36153],"52f38fe9":["C0",278774,52871],"f5809009":["C0",331645,56006],"2519b3fe":["p1",0,64156],"e7ba0008":["p1",64156,36571],"352632df":["p1",100727,29884],"ed3eadab":["p1",130611,33227],"6bb1cf48":["p1",163838,34690],"cb32256c":["p1",198528,20271],"7688268a":["p1",218799,44512],"deabbd27":["p1",263311,38870],"83bfeaa1":["p1",302181,34481],"0638a982":["C1",0,33227],"ebd0fab3":["C1",33227,33645],"cb8fa65d":["C1",66872,36989],"7fb1b1fe":["C1",103861,33227],"db7f4650":["C1",137088,36989],"c8329c24":["C1",174077,35735],"3363f83e":["C1",209812,36362],"e7ca3b2a":["C1",246174,37825],"69445c7b":["C1",283999,52453],"9ef0f097":["C1",336452,53080],"3115d10f":["p2",0,56633],"b92070bf":["p2",56633,38452],"07b0eeca":["p2",95085,30093],"4e2c6a7e":["p2",125178,31764],"2cb9f887":["p2",156942,35317],"bc6133cd":["p2",192259,19435],"58d6058b":["p2",211694,36362],"3f437470":["p2",248056,44303],"a19f25f8":["p2",292359,31555],"3f30aa57":["C2",0,36153],"06ed1a6f":["C2",36153,41795],"181ecd42":["C2",77948,32182],"a6f79cfa":["C2",110130,34690],"171679c4":["C2",144820,38452],"163b8f3c":["C2",183272,36153],"01390ea6":["C2",219425,39079],"f143c696":["C2",258504,36153],"ef8a0e27":["C2",294657,56633],"6056802f":["C2",351290,54752],"a0b6662f":["p3",0,48692],"54d6b055":["p3",48692,33436],"8acf8a50":["p3",82128,27794],"695709e4":["p3",109922,32809],"abf88ab1":["p3",142731,33018],"493a6907":["p3",175749,22778],"3a4fed11":["p3",198527,41168],"4f7b0c42":["p3",239695,33854],"d6cf6486":["p3",273549,33645],"c68dc47a":["sky1",0,34272],"8fb25c40":["sky1",34272,31137],"8614c188":["sky1",65409,33436],"42b65d96":["sky1",98845,53707],"7d181a5b":["sky1",152552,51617],"7c8034b2":["sky1",204169,47438],"a5b91ab8":["p4",0,49528],"e071e1fe":["p4",49528,35317],"ac2e6787":["p4",84845,36153],"8391d9b3":["p4",120998,33227],"b1c78660":["p4",154225,38870],"4e992236":["p4",193095,20688],"d7230d92":["p4",213783,39288],"83b42c8f":["p4",253071,40333],"16270f15":["p4",293404,31764],"4a6bb354":["pl1",0,46393],"d1d1f5d8":["pl1",46393,34899],"fa8fde62":["pl1",81292,46602],"8322e6f1":["pl1",127894,30720],"12d738be":["pl1",158614,36153],"ac74f596":["pl1",194767,40542],"3f36c538":["pl1",235309,56842],"b54cb0c1":["pl1",292151,44721],"09a983ea":["pl1",336872,51408],"1578c7ea":["pl1",388280,44721],"2e902eda":["p5",0,61022],"a52bdd33":["p5",61022,36989],"8a43cf40":["p5",98011,28212],"77c184d4":["p5",126223,34481],"2ad9e301":["p5",160704,33436],"aa0cf079":["p5",194140,21733],"4582cd81":["p5",215873,39079],"39706012":["p5",254952,46602],"5a2f3ff2":["p5",301554,30720],"fe87f07d":["p6",0,55588],"d30feb71":["p6",55588,37198],"d0b779b6":["p6",92786,30928],"1180cbfa":["p6",123714,27794],"410d54a3":["p6",151508,34690],"ed3bfdd7":["p6",186198,16927],"a0193ef7":["p6",203125,42631],"c981393c":["p6",245756,38452],"de39822c":["p6",284208,29675],"b606430a":["p7",0,61440],"dcf6bb77":["p7",61440,37616],"eea7c90a":["p7",99056,32809],"ba1a92be":["p7",131865,31555],"284a52c7":["p7",163420,37825],"261a9d51":["p7",201245,20688],"3e7daacb":["p7",221933,40542],"2abbc330":["p7",262475,41795],"2769cd8c":["p7",304270,37407],"40832960":["p8",0,47856],"21b65394":["p8",47856,34690],"4e587a25":["p8",82546,33645],"087fc4e1":["p8",116191,31137],"ed7762ca":["p8",147328,34690],"11e549a8":["p8",182018,19644],"f767edb8":["p8",201662,37825],"94e0d3b9":["p8",239487,38870],"cf5202f3":["p8",278357,32182],"40fb3d5b":["pl2",0,44930],"46713110":["pl2",44930,33018],"eb816dda":["pl2",77948,49110],"1fcd12a8":["pl2",127058,34481],"6819e816":["pl2",161539,31973],"6ecb996b":["pl2",193512,36780],"c6295374":["pl2",230292,47020],"ade2e911":["pl2",277312,47020],"a3bc8fa9":["pl2",324332,43676],"6ad96c71":["pl2",368008,52662],"171e824f":["p9",0,56006],"1fef0b79":["p9",56006,38452],"7d811a12":["p9",94458,33645],"6859a066":["p9",128103,33227],"dcae07df":["p9",161330,34690],"1279eddf":["p9",196020,21524],"c9fae7d3":["p9",217544,37407],"2acb7d98":["p9",254951,39915],"c7459008":["p9",294866,31764],"96005c3b":["p10",0,46811],"35cda45a":["p10",46811,40751],"2c44f27b":["p10",87562,26958],"17889cc7":["p10",114520,28839],"398d8774":["p10",143359,30720],"70bdb08a":["p10",174079,18808],"80fddba6":["p10",192887,41586],"049d66a3":["p10",234473,38452],"34ca80e1":["p10",272925,34063],"c59b0128":["p11",0,49110],"1b4043e5":["p11",49110,43258],"796aeb86":["p11",92368,36362],"7afada4a":["p11",128730,29884],"a289ef13":["p11",158614,31973],"61b9f7ef":["p11",190587,18599],"b9705147":["p11",209186,41586],"a86cdc6c":["p11",250772,38452],"fd5dc750":["p11",289224,32391],"3988e38a":["pl3",0,47856],"c80c5904":["pl3",47856,36780],"c421d2ae":["pl3",84636,43885],"5a023989":["pl3",128521,33854],"351e47f6":["pl3",162375,36571],"382ba7b5":["pl3",198946,42422],"45623681":["pl3",241368,53289],"24976a89":["pl3",294657,44721],"5c0be9d3":["pl3",339378,44721],"a155d989":["pl3",384099,47020],"3fb49c83":["pl4",0,47229],"de015397":["pl4",47229,29048],"1244b47d":["pl4",76277,46811],"1052cc0e":["pl4",123088,34063],"c1d2cc19":["pl4",157151,40542],"519d385f":["pl4",197693,40960],"94bf6c0f":["pl4",238653,57887],"ef8183f2":["pl4",296540,43676],"7814cc7b":["pl4",340216,55170],"cc4a0428":["pl4",395386,43258],"7376c14f":["pl5",0,48483],"1222f105":["pl5",48483,31973],"1de8af87":["pl5",80456,49110],"d48d9395":["pl5",129566,34272],"f71fea5f":["pl5",163838,42213],"3c20150b":["pl5",206051,38452],"e8fc45c9":["pl5",244503,55797],"a5f06f5a":["pl5",300300,58723],"aab15af3":["pl5",359023,42422],"f01b90ca":["pl5",401445,47020],"b3640553":["pl6",0,46393],"ede45d92":["pl6",46393,39288],"b1b18ff0":["pl6",85681,44721],"1d64be5a":["pl6",130402,31346],"fb182eee":["pl6",161748,36780],"823adf89":["pl6",198528,40960],"8a49b796":["pl6",239488,55588],"7907c5e9":["pl6",295076,47438],"1c2a7db2":["pl6",342514,53707],"801d0120":["pl6",396221,43467],"f09db106":["F0",0,37407],"ec21b1ee":["F0",37407,39288],"45c45259":["F0",76695,38452],"bcfaf361":["F0",115147,30511],"7cc5ebcf":["F0",145658,41586],"7aebfc42":["F0",187244,35317],"c7cb5381":["F0",222561,36989],"7ebe5fea":["F0",259550,41586],"95516d9f":["F0",301136,27585],"47f45a90":["F0",328721,31346],"e3079ccb":["F0",360067,34899],"74170df2":["F0",394966,40960],"bbb7ed35":["F0",435926,45766],"0b1e1bc4":["F0",481692,48274],"02e8b3e7":["F1",0,32809],"7d862cce":["F1",32809,28003],"11e95f96":["F1",60812,35944],"1a2af91b":["F1",96756,35317],"e756e596":["F1",132073,35526],"1173fb29":["F1",167599,33018],"adca5d26":["F1",200617,40751],"da6f3b34":["F1",241368,43676],"b6b366dc":["F1",285044,27794],"d794b616":["F1",312838,30302],"27d6fb68":["F1",343140,46602],"a519fff7":["F1",389742,42631],"c222800b":["F1",432373,53080],"d2168cb1":["F1",485453,49528],"ae441a0e":["F2",0,35317],"5f1e7d1a":["F2",35317,34690],"14e5e349":["F2",70007,40751],"7d664e7f":["F2",110758,28630],"f7396b13":["F2",139388,35735],"ab265ca4":["F2",175123,42840],"e5e3419b":["F2",217963,36362],"9d3c41ff":["F2",254325,43467],"5b01ddad":["F2",297792,29048],"572c5879":["F2",326840,30511],"d4a55a68":["F2",357351,48901],"9785db23":["F2",406252,52453],"22a99c79":["F2",458705,56633],"f743db95":["F2",515338,49319],"912c3303":["F3",0,39497],"edab3429":["F3",39497,30511],"6aa05f60":["F3",70008,37198],"99e32c10":["F3",107206,43676],"dff19370":["F3",150882,39497],"bdb54bb9":["F3",190379,32391],"a12c2d7d":["F3",222770,41168],"8023d722":["F3",263938,43885],"4bc1da4b":["F3",307823,28212],"69000ea8":["F3",336035,30302],"076a20b8":["F3",366337,36153],"43755233":["F3",402490,41168],"f1561d55":["F3",443658,57678],"a9b907e5":["F3",501336,39915],"67b5cda8":["F4",0,48483],"d64fc16b":["F4",48483,33018],"347fef3d":["F4",81501,37616],"68d27963":["F4",119117,43885],"3e00de1d":["F4",163002,31764],"38bc4272":["F4",194766,45557],"ae6442b2":["F4",240323,43049],"1c38d93b":["problem0",0,96130],"3e2d8cdd":["problem0",96130,52662],"f80e5b44":["problem1",0,80457],"4fcef119":["problem1",80457,61648],"1705da98":["problem2",0,77531],"84be02d5":["problem2",77531,67500],"f77f4f32":["problem3",0,78158],"b27d2572":["problem3",78158,60186],"483a226f":["problem4",0,76068],"cc314419":["problem4",76068,58305],"7ef096cb":["O0",0,21524],"bd9ad60f":["O0",21524,13374],"b5f95b0c":["O0",34898,14210],"18dc86b3":["O0",49108,29466],"999910e2":["O0",78574,42004],"943da9b8":["O0",120578,45348],"5fcf0867":["O1",0,14628],"5716605c":["O1",14628,12747],"ac4b0338":["O1",27375,14210],"f5d62a9b":["O1",41585,43676],"e0bf1f91":["O1",85261,45975],"5a037495":["O1",131236,46393],"cfb89a89":["O2",0,14001],"0be50f5c":["O2",14001,15255],"d31e48e3":["O2",29256,15673],"2b298d83":["O2",44929,49110],"bc5bef4b":["O2",94039,37616],"92c9195a":["O2",131655,44094],"8c4a799b":["snack",0,43258],"b7c201c3":["snack",43258,60813],"f493c1f1":["snack",104071,45766],"a615f1c7":["snack",149837,50573],"7fa1b4ce":["snack",200410,51617],"d49025fc":["snack",252027,43885],"6f280031":["gift",0,31973],"517c0f62":["gift",31973,33227],"5f3acee5":["gift",65200,29466],"f8d1b631":["gift",94666,32391],"c94b9526":["gift",127057,30720],"8538f457":["fine",0,28630],"7ceb9527":["fine",28630,23196],"e58d6264":["fine",51826,38243],"896744f6":["fine",90069,19853],"1f263b43":["domande",0,13792],"773dbff4":["domande",13792,15046],"7c21a599":["domande",28838,15882],"7e4985dc":["domande",44720,19017],"3bd78eb5":["domande",63737,16509],"5800631c":["domande",80246,17554],"2d57b951":["domande",97800,12329],"bcde4449":["domande",110129,17763],"2bd78474":["domande",127892,16927],"0ee0edda":["domande",144819,18181],"ef9694bf":["domande",163000,12329],"300bdd36":["problem5",0,69799],"2afbacda":["problem5",69799,61022],"213d4209":["problem6",0,73769],"9ecf7a85":["problem6",73769,55170],"e19bb61e":["problem7",0,66873],"280b93fe":["problem7",66873,52035],"86d2df05":["festa",0,32809],"8594f1b9":["festa",32809,45975],"4235d4d8":["festa",78784,40960],"a711fd92":["festa",119744,62902],"4090f83b":["festa",182646,60395],"4034ce7d":["festa",243041,50573],"94f86cc0":["festa",293614,62693],"4ea4fd59":["tesoro",0,43676],"6abda79b":["tesoro",43676,41586],"6efe6725":["tesoro",85262,36362],"c3a00452":["tesoro",121624,47856],"eeaebbd9":["tesoro",169480,37198],"d2bc9a1b":["tesoro",206678,69590],"eb5c2b16":["tesoro",276268,35944],"e5b37aa2":["tesoro",312212,31764],"328ef78d":["tesoro",343976,37825],"4c1eac90":["desiderio",0,47229],"d4cabeeb":["desiderio",47229,51617],"63bdf71c":["desiderio",98846,62484],"6c73772f":["desiderio",161330,42213],"a3bf461a":["desiderio",203543,42004],"38689445":["desiderio",245547,37825],"763189eb":["desiderio",283372,48274],"7ce961d8":["desiderio",331646,48065],"90c0c73c":["desiderio",379711,44512],"8316cf3d":["buio",0,56215],"8ed06e22":["buio",56215,50155],"c3660cc2":["buio",106370,41168],"eb39e6d1":["buio",147538,65410],"660323d7":["buio",212948,48274],"cfda2edf":["buio",261222,56842],"92beb11e":["buio",318064,28003],"035a5daa":["buio",346067,54752],"27a5ad0f":["viaggio",0,51826],"1ae6f134":["viaggio",51826,41168],"7f5f2eb5":["viaggio",92994,51826],"da23dddf":["viaggio",144820,25704],"a9422301":["viaggio",170524,44512],"0b6d94a3":["viaggio",215036,57051],"47935c0d":["viaggio",272087,51408],"978eb24a":["viaggio",323495,61022],"59bb321f":["gigante",0,64574],"a61c700b":["gigante",64574,44094],"bca6bd67":["gigante",108668,68336],"23b9187f":["gigante",177004,62693],"9d66412c":["gigante",239697,39288],"98290239":["gigante",278985,52453],"e082a896":["gigante",331438,52035],"5bbedd0e":["gigante",383473,46811],"b4486bfd":["porta",0,53289],"c4fe5c6f":["porta",53289,27167],"c95c994e":["porta",80456,76068],"9315b92d":["porta",156524,61231],"e15f0dc8":["porta",217755,44303],"77aa638c":["porta",262058,56424],"eaa9a745":["porta",318482,56006],"8effb758":["porta",374488,41377],"21dd3e81":["porta",415865,58723],"13f828a1":["sera",0,32600],"2d312d2c":["sera",32600,38243],"82c0b369":["sera",70843,43885],"77a4baa8":["sera",114728,47020],"9d528716":["sera",161748,40751],"c92f1e26":["nomi",0,16091],"31ea0a40":["nomi",16091,14837],"22fc0d81":["nomi",30928,12329],"2a5b9c43":["nomi",43257,12329],"2bf1b9b2":["nomi",55586,11075],"485f3d9d":["nomi",66661,14001],"e1218e83":["nomi",80662,12956],"be03f72d":["nomi",93618,14628],"15a27334":["nomi",108246,12538],"5c40f92b":["nomi",120784,12329],"9142f9ee":["nomi",133113,11911],"b5992993":["nomi",145024,13792],"c9c02be1":["persona",0,62275],"7f919953":["persona",62275,60813],"10315117":["persona",123088,50155],"eab8c809":["persona",173243,37407],"ee35ad79":["persona",210650,59559],"043f03d5":["persona",270209,57887],"501f14ac":["persona",328096,53498],"bc1da14d":["persona",381594,52035],"7b321178":["persona",433629,48065],"080703fa":["persona",481694,54961],"fd0fa168":["persona",536655,33018],"6117e8ce":["persona",569673,61440],"964f7def":["renna",0,50782],"1cf4170f":["renna",50782,53498],"a1bd7ff6":["renna",104280,49737],"e13986fe":["renna",154017,46811],"41c73b30":["renna",200828,53707],"ae7e40c1":["renna",254535,55170],"46a680c9":["renna",309705,67500],"0d0a7b40":["renna",377205,59977],"b24d09cd":["pupazzo",0,53080],"9c181f7a":["pupazzo",53080,40542],"2866215b":["pupazzo",93622,63947],"4c544ed4":["pupazzo",157569,40542],"638a36ab":["pupazzo",198111,54125],"77712a0a":["pupazzo",252236,49737],"bfe91def":["pupazzo",301973,51826],"75fa649f":["pupazzo",353799,52244],"20a5d887":["albero",0,35735],"03ac6b1d":["albero",35735,37825],"c9106451":["albero",73560,41168],"10453fe8":["albero",114728,47020],"fbf96d67":["albero",161748,32600],"509c6677":["albero",194348,38452],"bffe28d6":["albero",232800,46811],"48682d9a":["albero",279611,59141],"3b43d1c5":["lettera",0,43049],"163c5d9c":["lettera",43049,53916],"a6d4d9e9":["lettera",96965,47020],"47798da1":["lettera",143985,57260],"8d5fb343":["lettera",201245,58305],"33295afb":["lettera",259550,45348],"3c90571e":["lettera",304898,48692],"42292989":["lettera",353590,52035],"5f1ec154":["seme",0,55797],"8039b7da":["seme",55797,45139],"2a99375f":["seme",100936,43258],"3f9aafcf":["seme",144194,51617],"ef2cb614":["seme",195811,56633],"e390fe07":["seme",252444,53916],"df7a0c9c":["seme",306360,48901],"2481ff41":["seme",355261,40542],"96b267de":["tuono",0,42004],"411f36fa":["tuono",42004,32809],"d9275db9":["tuono",74813,50782],"8d631f4c":["tuono",125595,54543],"97e5a979":["tuono",180138,50573],"4fc54933":["tuono",230711,45557],"d2f4859c":["tuono",276268,46602],"9e3448b5":["tuono",322870,48901],"e7b623c5":["ape",0,43049],"e602c319":["ape",43049,47647],"a6f9e897":["ape",90696,58096],"32ed6a42":["ape",148792,44303],"5a9c6ff2":["ape",193095,49737],"f335facb":["ape",242832,57887],"a1116fb3":["ape",300719,40751],"e308b99e":["ape",341470,43467],"a7d6cb29":["stagioni",0,50991],"c9a4f7cf":["stagioni",50991,62484],"c2029b6b":["stagioni",113475,60395],"015682d0":["stagioni",173870,45766],"4d004ab9":["stagioni",219636,62693],"2e336f7f":["stagioni",282329,58514],"2cdad9be":["stagioni",340843,44303],"605a56e6":["stagioni",385146,50782],"52aa5100":["cuoco",0,56215],"a7e8b191":["cuoco",56215,49528],"0cda1176":["cuoco",105743,66037],"87419257":["cuoco",171780,44094],"4c4c169f":["cuoco",215874,47647],"f833f29c":["cuoco",263521,50573],"cc46a090":["cuoco",314094,57469],"d4a89b8c":["cuoco",371563,43049],"28b434f1":["treno",0,50155],"65f134c0":["treno",50155,57678],"8a66a560":["treno",107833,60813],"00b62761":["treno",168646,53080],"ce11d569":["treno",221726,63738],"7dbf1212":["treno",285464,47856],"0479556b":["treno",333320,44512],"ea87937a":["treno",377832,48692],"a50727ff":["mago",0,54334],"9233dce8":["mago",54334,53707],"f5034844":["mago",108041,36571],"cda085be":["mago",144612,61857],"c8b74d0a":["mago",206469,45348],"5f48892c":["mago",251817,45348],"d378cf56":["mago",297165,44930],"4a1d6995":["mago",342095,51200],"90101d78":["calzino",0,47438],"3d359b89":["calzino",47438,42422],"6489003a":["calzino",89860,57469],"f9630147":["calzino",147329,48065],"ac74d06e":["calzino",195394,45975],"4818535d":["calzino",241369,44721],"b2e4e98f":["calzino",286090,56006],"78a3b609":["calzino",342096,52453],"aea5173b":["selene",0,70008],"8ad27cb9":["selene",70008,39706],"b436c2a4":["selene",109714,48065],"00f14bf6":["selene",157779,40333],"55061e31":["selene",198112,48901],"c4211956":["selene",247013,40542],"9ef9fa12":["selene",287555,43467],"0cfbde4e":["selene",331022,56424],"95dde4ff":["brunilde",0,50782],"34487839":["brunilde",50782,40751],"b8885825":["brunilde",91533,60813],"f33a0f46":["brunilde",152346,36989],"a1f6d25e":["brunilde",189335,50782],"1618cbd7":["brunilde",240117,37825],"a8000e16":["brunilde",277942,49110],"f36b4cc1":["brunilde",327052,47020],"1beba7f8":["zahira",0,44303],"be735cc1":["zahira",44303,50155],"1eabed48":["zahira",94458,44512],"36a362f4":["zahira",138970,57887],"e6b97954":["zahira",196857,59350],"28fe4946":["zahira",256207,51617],"7ab2a94b":["zahira",307824,63529],"178dd8a8":["zahira",371353,38870],"dec117ed":["nerina",0,47856],"2bf6f9dd":["nerina",47856,61022],"ab2ed301":["nerina",108878,56424],"00fd1d73":["nerina",165302,48065],"9ac33834":["nerina",213367,49110],"d394d632":["nerina",262477,49319],"639f63eb":["nerina",311796,45766],"e54b2885":["nerina",357562,47020],"4eb551a6":["amara",0,53498],"a0a6df0d":["amara",53498,63529],"80ac3207":["amara",117027,42213],"5f9b5d16":["amara",159240,48065],"03649762":["amara",207305,55588],"5d13401b":["amara",262893,29884],"27aafc9e":["amara",292777,51200],"b47ca3aa":["amara",343977,42631],"21c534cb":["fiammetta",0,52453],"97e4a5f5":["fiammetta",52453,58305],"4f258873":["fiammetta",110758,39079],"5b8e1874":["fiammetta",149837,57051],"98b27be8":["fiammetta",206888,52453],"092d1058":["fiammetta",259341,49737],"a70fb904":["fiammetta",309078,58932],"1b427d48":["fiammetta",368010,35526],"6c18cfd8":["mei",0,42631],"72274100":["mei",42631,34481],"326012e6":["mei",77112,43467],"6ff35b4e":["mei",120579,48901],"f98a428c":["mei",169480,29257],"3794f43f":["mei",198737,45557],"72f9c6ab":["mei",244294,56842],"1454dde8":["mei",301136,43676],"dbfaa6f7":["ofelia",0,36153],"f38ad02b":["ofelia",36153,45348],"3fc445dc":["ofelia",81501,50991],"96a1dbdd":["ofelia",132492,46602],"e3555ab7":["ofelia",179094,45766],"1024d419":["ofelia",224860,44930],"1f2e74f0":["ofelia",269790,54752],"d883d26f":["ofelia",324542,42004],"1e75b3c0":["inti",0,46602],"46f22471":["inti",46602,43258],"682242b9":["inti",89860,53916],"b9c1cb35":["inti",143776,47020],"52a7586c":["inti",190796,40751],"4567afc3":["inti",231547,51200],"43a8d266":["inti",282747,54961],"d2be9e6c":["inti",337708,49528],"b10ef99f":["livia",0,43676],"7234f37d":["livia",43676,48483],"64e586b6":["livia",92159,44094],"32659b31":["livia",136253,45139],"98106682":["livia",181392,53916],"d42fdef7":["livia",235308,33854],"81999f1a":["livia",269162,59768],"54cb1123":["livia",328930,32182],"59119e0f":["padma",0,40333],"d5fee090":["padma",40333,65410],"5e687553":["padma",105743,46811],"33dc88bf":["padma",152554,46393],"6e5fbde6":["padma",198947,45139],"3f51fa4e":["padma",244086,49319],"968ba1ae":["padma",293405,48483],"216cbcc1":["padma",341888,31973],"1ae7c081":["neve",0,49110],"c82311f6":["neve",49110,42631],"b6b44ec3":["neve",91741,51200],"0c424233":["neve",142941,49528],"7f60ddec":["neve",192469,49110],"f10f2bb0":["neve",241579,55588],"d28ee8f8":["neve",297167,53080],"9d68f909":["neve",350247,38870],"9eff0baf":["parti",0,58514]},"canta":{"761d5cd1":["p0",0,50991],"e0349b2a":["p0",50991,36780],"29ed75e3":["p0",87771,32391],"ab8206af":["p0",120162,35108],"33a4298c":["p0",155270,30720],"89de7302":["p0",185990,21524],"4f6cb80e":["p0",207514,37198],"2554f10b":["p0",244712,38034],"aca6fd41":["p0",282746,32182],"ae5227d5":["pl0",0,38034],"02968958":["pl0",38034,31346],"5a17f45d":["pl0",69380,45766],"8b6183cf":["pl0",115146,30093],"8db6295d":["pl0",145239,45557],"3af20384":["pl0",190796,41168],"ae062780":["pl0",231964,52662],"49698a51":["pl0",284626,44094],"b87722fe":["pl0",328720,59350],"3b463460":["pl0",388070,49528],"ff227a5d":["sky0",0,29675],"7e276435":["sky0",29675,31764],"d86d5ca9":["sky0",61439,40333],"a332767f":["sky0",101772,45766],"a28ffdb0":["sky0",147538,50155],"91fdda82":["sky0",197693,53080],"69774733":["C0",0,34899],"63a170ba":["C0",34899,29675],"dfdc984e":["C0",64574,30511],"850fc72d":["C0",95085,35944],"8cfe8ebe":["C0",131029,37407],"ee12cabe":["C0",168436,34272],"0222ed58":["C0",202708,36153],"28b2df84":["C0",238861,38452],"52f38fe9":["C0",277313,56633],"f5809009":["C0",333946,54961],"2519b3fe":["p1",0,61648],"e7ba0008":["p1",61648,39497],"352632df":["p1",101145,33018],"ed3eadab":["p1",134163,32809],"6bb1cf48":["p1",166972,29048],"cb32256c":["p1",196020,23405],"7688268a":["p1",219425,36153],"deabbd27":["p1",255578,37825],"83bfeaa1":["p1",293403,33854],"0638a982":["C1",0,30928],"ebd0fab3":["C1",30928,33227],"cb8fa65d":["C1",64155,37616],"7fb1b1fe":["C1",101771,30928],"db7f4650":["C1",132699,35735],"c8329c24":["C1",168434,37616],"3363f83e":["C1",206050,33436],"e7ca3b2a":["C1",239486,32391],"69445c7b":["C1",271877,53707],"9ef0f097":["C1",325584,54334],"3115d10f":["p2",0,49737],"b92070bf":["p2",49737,39288],"07b0eeca":["p2",89025,32809],"4e2c6a7e":["p2",121834,33854],"2cb9f887":["p2",155688,29257],"bc6133cd":["p2",184945,19017],"58d6058b":["p2",203962,36362],"3f437470":["p2",240324,37407],"a19f25f8":["p2",277731,34899],"3f30aa57":["C2",0,37825],"06ed1a6f":["C2",37825,38661],"181ecd42":["C2",76486,31555],"a6f79cfa":["C2",108041,27585],"171679c4":["C2",135626,40124],"163b8f3c":["C2",175750,33018],"01390ea6":["C2",208768,37407],"f143c696":["C2",246175,36362],"ef8a0e27":["C2",282537,53916],"6056802f":["C2",336453,53498],"a0b6662f":["p3",0,56633],"54d6b055":["p3",56633,37198],"8acf8a50":["p3",93831,31764],"695709e4":["p3",125595,27376],"abf88ab1":["p3",152971,31346],"493a6907":["p3",184317,18808],"3a4fed11":["p3",203125,36362],"4f7b0c42":["p3",239487,37616],"d6cf6486":["p3",277103,33854],"c68dc47a":["sky1",0,28630],"8fb25c40":["sky1",28630,32809],"8614c188":["sky1",61439,31137],"42b65d96":["sky1",92576,54334],"7d181a5b":["sky1",146910,49946],"7c8034b2":["sky1",196856,41168],"a5b91ab8":["p4",0,61022],"e071e1fe":["p4",61022,40124],"ac2e6787":["p4",101146,33436],"8391d9b3":["p4",134582,31555],"b1c78660":["p4",166137,33854],"4e992236":["p4",199991,17345],"d7230d92":["p4",217336,35317],"83b42c8f":["p4",252653,36362],"16270f15":["p4",289015,34481],"4a6bb354":["pl1",0,41168],"d1d1f5d8":["pl1",41168,30093],"fa8fde62":["pl1",71261,44094],"8322e6f1":["pl1",115355,29675],"12d738be":["pl1",145030,37198],"ac74f596":["pl1",182228,39079],"3f36c538":["pl1",221307,54543],"b54cb0c1":["pl1",275850,43676],"09a983ea":["pl1",319526,54334],"1578c7ea":["pl1",373860,43676],"2e902eda":["p5",0,56633],"a52bdd33":["p5",56633,40333],"8a43cf40":["p5",96966,36780],"77c184d4":["p5",133746,34481],"2ad9e301":["p5",168227,27376],"aa0cf079":["p5",195603,22360],"4582cd81":["p5",217963,36571],"39706012":["p5",254534,35108],"5a2f3ff2":["p5",289642,29048],"fe87f07d":["p6",0,56215],"d30feb71":["p6",56215,35944],"d0b779b6":["p6",92159,33018],"1180cbfa":["p6",125177,31764],"410d54a3":["p6",156941,32391],"ed3bfdd7":["p6",189332,20271],"a0193ef7":["p6",209603,39288],"c981393c":["p6",248891,35735],"de39822c":["p6",284626,30093],"b606430a":["p7",0,61440],"dcf6bb77":["p7",61440,38243],"eea7c90a":["p7",99683,33018],"ba1a92be":["p7",132701,35944],"284a52c7":["p7",168645,35944],"261a9d51":["p7",204589,21942],"3e7daacb":["p7",226531,39288],"2abbc330":["p7",265819,37825],"2769cd8c":["p7",303644,34272],"40832960":["p8",0,56006],"21b65394":["p8",56006,34481],"4e587a25":["p8",90487,31555],"087fc4e1":["p8",122042,30302],"ed7762ca":["p8",152344,31764],"11e549a8":["p8",184108,21106],"f767edb8":["p8",205214,35317],"94e0d3b9":["p8",240531,35317],"cf5202f3":["p8",275848,35317],"40fb3d5b":["pl2",0,48692],"46713110":["pl2",48692,29675],"eb816dda":["pl2",78367,44303],"1fcd12a8":["pl2",122670,30302],"6819e816":["pl2",152972,36780],"6ecb996b":["pl2",189752,33436],"c6295374":["pl2",223188,47020],"ade2e911":["pl2",270208,45139],"a3bc8fa9":["pl2",315347,44721],"6ad96c71":["pl2",360068,49110],"171e824f":["p9",0,49946],"1fef0b79":["p9",49946,38661],"7d811a12":["p9",88607,29257],"6859a066":["p9",117864,32809],"dcae07df":["p9",150673,29466],"1279eddf":["p9",180139,20480],"c9fae7d3":["p9",200619,41795],"2acb7d98":["p9",242414,42213],"c7459008":["p9",284627,34481],"96005c3b":["p10",0,45557],"35cda45a":["p10",45557,38243],"2c44f27b":["p10",83800,31555],"17889cc7":["p10",115355,30928],"398d8774":["p10",146283,26540],"70bdb08a":["p10",172823,20480],"80fddba6":["p10",193303,38661],"049d66a3":["p10",231964,35735],"34ca80e1":["p10",267699,34690],"c59b0128":["p11",0,47856],"1b4043e5":["p11",47856,42422],"796aeb86":["p11",90278,29675],"7afada4a":["p11",119953,30302],"a289ef13":["p11",150255,30093],"61b9f7ef":["p11",180348,22151],"b9705147":["p11",202499,36989],"a86cdc6c":["p11",239488,37616],"fd5dc750":["p11",277104,33854],"3988e38a":["pl3",0,48483],"c80c5904":["pl3",48483,35735],"c421d2ae":["pl3",84218,41795],"5a023989":["pl3",126013,37825],"351e47f6":["pl3",163838,36780],"382ba7b5":["pl3",200618,41795],"45623681":["pl3",242413,51826],"24976a89":["pl3",294239,45975],"5c0be9d3":["pl3",340214,39288],"a155d989":["pl3",379502,40333],"3fb49c83":["pl4",0,44303],"de015397":["pl4",44303,25913],"1244b47d":["pl4",70216,44303],"1052cc0e":["pl4",114519,31555],"c1d2cc19":["pl4",146074,42631],"519d385f":["pl4",188705,38034],"94bf6c0f":["pl4",226739,56424],"ef8183f2":["pl4",283163,41377],"7814cc7b":["pl4",324540,53498],"cc4a0428":["pl4",378038,41586],"7376c14f":["pl5",0,46184],"1222f105":["pl5",46184,30720],"1de8af87":["pl5",76904,46811],"d48d9395":["pl5",123715,33436],"f71fea5f":["pl5",157151,38243],"3c20150b":["pl5",195394,37198],"e8fc45c9":["pl5",232592,53707],"a5f06f5a":["pl5",286299,56842],"aab15af3":["pl5",343141,38243],"f01b90ca":["pl5",381384,43885],"b3640553":["pl6",0,45766],"ede45d92":["pl6",45766,37825],"b1b18ff0":["pl6",83591,44930],"1d64be5a":["pl6",128521,31764],"fb182eee":["pl6",160285,38452],"823adf89":["pl6",198737,38243],"8a49b796":["pl6",236980,54961],"7907c5e9":["pl6",291941,49737],"1c2a7db2":["pl6",341678,52453],"801d0120":["pl6",394131,39079],"f09db106":["F0",0,34481],"ec21b1ee":["F0",34481,40333],"45c45259":["F0",74814,39706],"bcfaf361":["F0",114520,31764],"7cc5ebcf":["F0",146284,32182],"7aebfc42":["F0",178466,37825],"c7cb5381":["F0",216291,40960],"7ebe5fea":["F0",257251,40542],"95516d9f":["F0",297793,30720],"47f45a90":["F0",328513,30093],"e3079ccb":["F0",358606,32809],"74170df2":["F0",391415,36571],"bbb7ed35":["F0",427986,46811],"0b1e1bc4":["F0",474797,44303],"02e8b3e7":["F1",0,33645],"7d862cce":["F1",33645,27585],"11e95f96":["F1",61230,38452],"1a2af91b":["F1",99682,36780],"e756e596":["F1",136462,36362],"1173fb29":["F1",172824,34690],"adca5d26":["F1",207514,38243],"da6f3b34":["F1",245757,44512],"b6b366dc":["F1",290269,26540],"d794b616":["F1",316809,25913],"27d6fb68":["F1",342722,44303],"a519fff7":["F1",387025,39288],"c222800b":["F1",426313,46393],"d2168cb1":["F1",472706,45139],"ae441a0e":["F2",0,34272],"5f1e7d1a":["F2",34272,31973],"14e5e349":["F2",66245,41795],"7d664e7f":["F2",108040,28003],"f7396b13":["F2",136043,33436],"ab265ca4":["F2",169479,37407],"e5e3419b":["F2",206886,37616],"9d3c41ff":["F2",244502,38034],"5b01ddad":["F2",282536,26540],"572c5879":["F2",309076,30511],"d4a55a68":["F2",339587,46811],"9785db23":["F2",386398,47856],"22a99c79":["F2",434254,54961],"f743db95":["F2",489215,45139],"912c3303":["F3",0,29884],"edab3429":["F3",29884,29466],"6aa05f60":["F3",59350,35108],"99e32c10":["F3",94458,40960],"dff19370":["F3",135418,35526],"bdb54bb9":["F3",170944,32391],"a12c2d7d":["F3",203335,39288],"8023d722":["F3",242623,36989],"4bc1da4b":["F3",279612,25495],"69000ea8":["F3",305107,27585],"076a20b8":["F3",332692,33436],"43755233":["F3",366128,37616],"f1561d55":["F3",403744,63738],"a9b907e5":["F3",467482,43049],"67b5cda8":["F4",0,34690],"d64fc16b":["F4",34690,32391],"347fef3d":["F4",67081,37616],"68d27963":["F4",104697,42004],"3e00de1d":["F4",146701,24450],"38bc4272":["F4",171151,44303],"ae6442b2":["F4",215454,44094],"1c38d93b":["problem0",0,96130],"3e2d8cdd":["problem0",96130,56424],"f80e5b44":["problem1",0,75023],"4fcef119":["problem1",75023,64156],"1705da98":["problem2",0,85890],"84be02d5":["problem2",85890,69381],"f77f4f32":["problem3",0,80248],"b27d2572":["problem3",80248,51200],"483a226f":["problem4",0,65201],"cc314419":["problem4",65201,52871],"7ef096cb":["O0",0,19017],"bd9ad60f":["O0",19017,12956],"b5f95b0c":["O0",31973,14837],"18dc86b3":["O0",46810,28839],"999910e2":["O0",75649,45975],"943da9b8":["O0",121624,40751],"5fcf0867":["O1",0,16091],"5716605c":["O1",16091,12120],"ac4b0338":["O1",28211,15255],"f5d62a9b":["O1",43466,36571],"e0bf1f91":["O1",80037,39288],"5a037495":["O1",119325,40124],"cfb89a89":["O2",0,14001],"0be50f5c":["O2",14001,16091],"d31e48e3":["O2",30092,15673],"2b298d83":["O2",45765,44930],"bc5bef4b":["O2",90695,43049],"92c9195a":["O2",133744,43258],"8c4a799b":["snack",0,45348],"b7c201c3":["snack",45348,58096],"f493c1f1":["snack",103444,45975],"a615f1c7":["snack",149419,47229],"7fa1b4ce":["snack",196648,52035],"d49025fc":["snack",248683,45348],"6f280031":["gift",0,31346],"517c0f62":["gift",31346,27585],"5f3acee5":["gift",58931,31764],"f8d1b631":["gift",90695,29048],"c94b9526":["gift",119743,26749],"8538f457":["fine",0,26958],"7ceb9527":["fine",26958,22987],"e58d6264":["fine",49945,30720],"896744f6":["fine",80665,19853],"1f263b43":["domande",0,14837],"773dbff4":["domande",14837,14419],"7c21a599":["domande",29256,18599],"7e4985dc":["domande",47855,20480],"3bd78eb5":["domande",68335,16927],"5800631c":["domande",85262,15673],"2d57b951":["domande",100935,12538],"bcde4449":["domande",113473,15673],"2bd78474":["domande",129146,18390],"0ee0edda":["domande",147536,19017],"ef9694bf":["domande",166553,12538],"300bdd36":["problem5",0,68963],"2afbacda":["problem5",68963,54543],"213d4209":["problem6",0,58723],"9ecf7a85":["problem6",58723,53707],"e19bb61e":["problem7",0,64574],"280b93fe":["problem7",64574,48274],"86d2df05":["festa",0,29675],"8594f1b9":["festa",29675,50991],"4235d4d8":["festa",80666,40751],"a711fd92":["festa",121417,61648],"4090f83b":["festa",183065,59977],"4034ce7d":["festa",243042,48692],"94f86cc0":["festa",291734,61022],"4ea4fd59":["tesoro",0,44721],"6abda79b":["tesoro",44721,43258],"6efe6725":["tesoro",87979,43049],"c3a00452":["tesoro",131028,45139],"eeaebbd9":["tesoro",176167,36153],"d2bc9a1b":["tesoro",212320,64574],"eb5c2b16":["tesoro",276894,34063],"e5b37aa2":["tesoro",310957,32182],"328ef78d":["tesoro",343139,37825],"4c1eac90":["desiderio",0,54334],"d4cabeeb":["desiderio",54334,41377],"63bdf71c":["desiderio",95711,63947],"6c73772f":["desiderio",159658,42840],"a3bf461a":["desiderio",202498,40542],"38689445":["desiderio",243040,38870],"763189eb":["desiderio",281910,44094],"7ce961d8":["desiderio",326004,47020],"90c0c73c":["desiderio",373024,37616],"8316cf3d":["buio",0,50364],"8ed06e22":["buio",50364,40960],"c3660cc2":["buio",91324,35735],"eb39e6d1":["buio",127059,74605],"660323d7":["buio",201664,49528],"cfda2edf":["buio",251192,52035],"92beb11e":["buio",303227,30302],"035a5daa":["buio",333529,50782],"27a5ad0f":["viaggio",0,53916],"1ae6f134":["viaggio",53916,48065],"7f5f2eb5":["viaggio",101981,47647],"da23dddf":["viaggio",149628,26749],"a9422301":["viaggio",176377,45348],"0b6d94a3":["viaggio",221725,62693],"47935c0d":["viaggio",284418,44512],"978eb24a":["viaggio",328930,51826],"59bb321f":["gigante",0,67918],"a61c700b":["gigante",67918,45975],"bca6bd67":["gigante",113893,72933],"23b9187f":["gigante",186826,62066],"9d66412c":["gigante",248892,33854],"98290239":["gigante",282746,49110],"e082a896":["gigante",331856,51200],"5bbedd0e":["gigante",383056,50573],"b4486bfd":["porta",0,43258],"c4fe5c6f":["porta",43258,30720],"c95c994e":["porta",73978,57678],"9315b92d":["porta",131656,53289],"e15f0dc8":["porta",184945,39915],"77aa638c":["porta",224860,50573],"eaa9a745":["porta",275433,48483],"8effb758":["porta",323916,37198],"21dd3e81":["porta",361114,49528],"13f828a1":["sera",0,31137],"2d312d2c":["sera",31137,32600],"82c0b369":["sera",63737,40333],"77a4baa8":["sera",104070,39079],"9d528716":["sera",143149,33018],"c92f1e26":["nomi",0,11911],"31ea0a40":["nomi",11911,13374],"22fc0d81":["nomi",25285,14210],"2a5b9c43":["nomi",39495,13374],"2bf1b9b2":["nomi",52869,12956],"485f3d9d":["nomi",65825,12120],"e1218e83":["nomi",77945,12956],"be03f72d":["nomi",90901,13374],"15a27334":["nomi",104275,12329],"5c40f92b":["nomi",116604,11911],"9142f9ee":["nomi",128515,12538],"b5992993":["nomi",141053,13583],"c9c02be1":["persona",0,63947],"7f919953":["persona",63947,67082],"10315117":["persona",131029,50155],"eab8c809":["persona",181184,38870],"ee35ad79":["persona",220054,53916],"043f03d5":["persona",273970,61440],"501f14ac":["persona",335410,59768],"bc1da14d":["persona",395178,51200],"7b321178":["persona",446378,50155],"080703fa":["persona",496533,56215],"fd0fa168":["persona",552748,34272],"6117e8ce":["persona",587020,64156],"964f7def":["renna",0,48483],"1cf4170f":["renna",48483,40542],"a1bd7ff6":["renna",89025,50991],"e13986fe":["renna",140016,48483],"41c73b30":["renna",188499,49528],"ae7e40c1":["renna",238027,57051],"46a680c9":["renna",295078,51200],"0d0a7b40":["renna",346278,66246],"b24d09cd":["pupazzo",0,49737],"9c181f7a":["pupazzo",49737,37407],"2866215b":["pupazzo",87144,58305],"4c544ed4":["pupazzo",145449,40960],"638a36ab":["pupazzo",186409,53289],"77712a0a":["pupazzo",239698,50364],"bfe91def":["pupazzo",290062,50155],"75fa649f":["pupazzo",340217,51826],"20a5d887":["albero",0,33854],"03ac6b1d":["albero",33854,44721],"c9106451":["albero",78575,40542],"10453fe8":["albero",119117,49528],"fbf96d67":["albero",168645,31973],"509c6677":["albero",200618,38870],"bffe28d6":["albero",239488,50782],"48682d9a":["albero",290270,57260],"3b43d1c5":["lettera",0,42213],"163c5d9c":["lettera",42213,47020],"a6d4d9e9":["lettera",89233,44303],"47798da1":["lettera",133536,51826],"8d5fb343":["lettera",185362,55588],"33295afb":["lettera",240950,40333],"3c90571e":["lettera",281283,48692],"42292989":["lettera",329975,48065],"5f1ec154":["seme",0,46602],"8039b7da":["seme",46602,44303],"2a99375f":["seme",90905,39079],"3f9aafcf":["seme",129984,47020],"ef2cb614":["seme",177004,55797],"e390fe07":["seme",232801,49528],"df7a0c9c":["seme",282329,47229],"2481ff41":["seme",329558,40542],"96b267de":["tuono",0,44303],"411f36fa":["tuono",44303,33436],"d9275db9":["tuono",77739,58096],"8d631f4c":["tuono",135835,65828],"97e5a979":["tuono",201663,47647],"4fc54933":["tuono",249310,39497],"d2f4859c":["tuono",288807,40333],"9e3448b5":["tuono",329140,44512],"e7b623c5":["ape",0,40960],"e602c319":["ape",40960,49528],"a6f9e897":["ape",90488,51408],"32ed6a42":["ape",141896,43676],"5a9c6ff2":["ape",185572,48692],"f335facb":["ape",234264,58096],"a1116fb3":["ape",292360,45975],"e308b99e":["ape",338335,47229],"a7d6cb29":["stagioni",0,47438],"c9a4f7cf":["stagioni",47438,54752],"c2029b6b":["stagioni",102190,58932],"015682d0":["stagioni",161122,42840],"4d004ab9":["stagioni",203962,53498],"2e336f7f":["stagioni",257460,59141],"2cdad9be":["stagioni",316601,45348],"605a56e6":["stagioni",361949,40542],"52aa5100":["cuoco",0,48692],"a7e8b191":["cuoco",48692,42004],"0cda1176":["cuoco",90696,71262],"87419257":["cuoco",161958,42213],"4c4c169f":["cuoco",204171,45766],"f833f29c":["cuoco",249937,43676],"cc46a090":["cuoco",293613,50573],"d4a89b8c":["cuoco",344186,52244],"28b434f1":["treno",0,43676],"65f134c0":["treno",43676,55170],"8a66a560":["treno",98846,58514],"00b62761":["treno",157360,52453],"ce11d569":["treno",209813,54752],"7dbf1212":["treno",264565,46184],"0479556b":["treno",310749,47438],"ea87937a":["treno",358187,48065],"a50727ff":["mago",0,54125],"9233dce8":["mago",54125,56424],"f5034844":["mago",110549,39915],"cda085be":["mago",150464,60604],"c8b74d0a":["mago",211068,45975],"5f48892c":["mago",257043,47647],"d378cf56":["mago",304690,45766],"4a1d6995":["mago",350456,53498],"90101d78":["calzino",0,43885],"3d359b89":["calzino",43885,37407],"6489003a":["calzino",81292,55379],"f9630147":["calzino",136671,45348],"ac74d06e":["calzino",182019,48692],"4818535d":["calzino",230711,51617],"b2e4e98f":["calzino",282328,56842],"78a3b609":["calzino",339170,49737],"aea5173b":["selene",0,57260],"8ad27cb9":["selene",57260,37407],"b436c2a4":["selene",94667,44303],"00f14bf6":["selene",138970,36153],"55061e31":["selene",175123,42004],"c4211956":["selene",217127,40124],"9ef9fa12":["selene",257251,39079],"0cfbde4e":["selene",296330,47438],"95dde4ff":["brunilde",0,49737],"34487839":["brunilde",49737,44094],"b8885825":["brunilde",93831,53289],"f33a0f46":["brunilde",147120,33227],"a1f6d25e":["brunilde",180347,43676],"1618cbd7":["brunilde",224023,36571],"a8000e16":["brunilde",260594,47020],"f36b4cc1":["brunilde",307614,44930],"1beba7f8":["zahira",0,48901],"be735cc1":["zahira",48901,49528],"1eabed48":["zahira",98429,45557],"36a362f4":["zahira",143986,60813],"e6b97954":["zahira",204799,49946],"28fe4946":["zahira",254745,50364],"7ab2a94b":["zahira",305109,54334],"178dd8a8":["zahira",359443,39288],"dec117ed":["nerina",0,49319],"2bf6f9dd":["nerina",49319,62484],"ab2ed301":["nerina",111803,62066],"00fd1d73":["nerina",173869,43676],"9ac33834":["nerina",217545,47647],"d394d632":["nerina",265192,49737],"639f63eb":["nerina",314929,46393],"e54b2885":["nerina",361322,44721],"4eb551a6":["amara",0,44721],"a0a6df0d":["amara",44721,69590],"80ac3207":["amara",114311,36989],"5f9b5d16":["amara",151300,45348],"03649762":["amara",196648,59559],"5d13401b":["amara",256207,33854],"27aafc9e":["amara",290061,48065],"b47ca3aa":["amara",338126,39288],"21c534cb":["fiammetta",0,50155],"97e4a5f5":["fiammetta",50155,53498],"4f258873":["fiammetta",103653,38243],"5b8e1874":["fiammetta",141896,57260],"98b27be8":["fiammetta",199156,47020],"092d1058":["fiammetta",246176,44303],"a70fb904":["fiammetta",290479,50155],"1b427d48":["fiammetta",340634,33018],"6c18cfd8":["mei",0,44303],"72274100":["mei",44303,41795],"326012e6":["mei",86098,43676],"6ff35b4e":["mei",129774,45766],"f98a428c":["mei",175540,31555],"3794f43f":["mei",207095,43258],"72f9c6ab":["mei",250353,54125],"1454dde8":["mei",304478,40751],"dbfaa6f7":["ofelia",0,36571],"f38ad02b":["ofelia",36571,49110],"3fc445dc":["ofelia",85681,53289],"96a1dbdd":["ofelia",138970,48483],"e3555ab7":["ofelia",187453,47647],"1024d419":["ofelia",235100,42213],"1f2e74f0":["ofelia",277313,52871],"d883d26f":["ofelia",330184,44930],"1e75b3c0":["inti",0,42631],"46f22471":["inti",42631,46184],"682242b9":["inti",88815,51200],"b9c1cb35":["inti",140015,46184],"52a7586c":["inti",186199,46393],"4567afc3":["inti",232592,50782],"43a8d266":["inti",283374,43049],"d2be9e6c":["inti",326423,39288],"b10ef99f":["livia",0,44094],"7234f37d":["livia",44094,48901],"64e586b6":["livia",92995,54543],"32659b31":["livia",147538,45139],"98106682":["livia",192677,66037],"d42fdef7":["livia",258714,33436],"81999f1a":["livia",292150,53498],"54cb1123":["livia",345648,33436],"59119e0f":["padma",0,37825],"d5fee090":["padma",37825,61857],"5e687553":["padma",99682,45975],"33dc88bf":["padma",145657,49319],"6e5fbde6":["padma",194976,47856],"3f51fa4e":["padma",242832,47020],"968ba1ae":["padma",289852,47020],"216cbcc1":["padma",336872,31137],"1ae7c081":["neve",0,53498],"c82311f6":["neve",53498,50573],"b6b44ec3":["neve",104071,52244],"0c424233":["neve",156315,42631],"7f60ddec":["neve",198946,53498],"f10f2bb0":["neve",252444,55379],"d28ee8f8":["neve",307823,56215],"9d68f909":["neve",364038,42004],"9eff0baf":["parti",0,52662]}};
+let devVoices = [], devVoice = null, mode = 'nat', narr = 'mamma';
+const VOCI = [{ k: 'mamma', n: 'Mamma', d: 'Calda e bassa, senza fretta' }, { k: 'nonno', n: 'Nonno', d: 'Affettuoso, da racconto davanti al camino' }, { k: 'canta', n: 'Cantastorie', d: 'Espressivo, dà vita ai personaggi' }].filter(v => VOX[v.k]);
+const viso = k => `<img src="img/n/${k}.webp" alt="">`;
+try { const k = localStorage.getItem('prova-fiabe-voce'); if (VOCI.some(v => v.k === k)) narr = k; } catch (e) { }
+const FEM = /(alice|elsa|federica|paola|isabella|silvia|carla|chiara|giorgia|bianca|emma|martina|lucia|elisa|serena|valentina|google italiano|female|donna)/i;
+const MALE = /(luca|cosimo|diego|giorgio|roberto|male|uomo|riccardo|pietro|marco|matteo|paolo\b)/i;
+function loadVoices() {
+  const sel = $('voice'), all = SY ? SY.getVoices() : [];
+  devVoices = all.filter(v => /^it/i.test(v.lang));
+  const score = v => (FEM.test(v.name) ? 3 : 0) - (MALE.test(v.name) ? 5 : 0) + (/natural|neural|premium|enhanced/i.test(v.name) ? 2 : 0);
+  devVoices.sort((a, b) => score(b) - score(a));
+  devVoice = devVoices[0] || null;
+  sel.innerHTML = VOCI.map(v => `<option value="${v.k}">${v.n}</option>`).join('') + devVoices.map((v, i) => `<option value="${i}">${esc(v.name)} (dispositivo)</option>`).join('');
+  sel.value = mode === 'nat' ? narr : String(Math.max(0, devVoices.indexOf(devVoice)));
+}
+loadVoices(); if (SY) SY.onvoiceschanged = loadVoices;
+function setNarr(v) { // cambia narratrice e lo ricorda
+  mode = 'nat'; narr = v; clips.clear(); $('voice').value = v;
+  const nome = VOCI.find(x => x.k === v).n; $('voceb').innerHTML = viso(v) + '<span>Cambia voce</span>'; $('voceb').setAttribute('aria-label', `Racconta: ${nome}. Cambia voce`);
+  [...$('voci').children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
+  try { localStorage.setItem('prova-fiabe-voce', v); } catch (e) { }
+}
+const ICO = ['<path d="M8 5v14l11-7z" fill="currentColor"/>', '<path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/>'];
+$('voci').innerHTML = VOCI.map(v => `<button class="voce targa" type="button" data-v="${v.k}">${viso(v.k)}<b>${v.n}</b><small>${v.d}</small><span class="es"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[0]}</svg><span>Ascolta</span></span></button>`).join('');
+let inEs = null; const esempi = new Map();
+function segnaEs(k) { inEs = k; for (const b of $('voci').children) { const on = b.dataset.v === k; b.querySelector('svg').innerHTML = ICO[+on]; b.querySelector('.es span').textContent = on ? 'Ferma' : 'Ascolta'; } }
+async function esempio(k) { // fa sentire la voce mentre legge un pezzo di fiaba
+  hush(); const my = tok; segnaEs(k); audioInit();
+  if (!esempi.has(k)) esempi.set(k, fetch(`voce/esempi/${k}.mp3`).then(r => r.ok ? r.arrayBuffer() : null).then(b => b && AC.decodeAudioData(b)).catch(() => null));
+  const buf = await esempi.get(k); if (my !== tok) return;
+  if (!buf) { esempi.delete(k); segnaEs(null); return; }
+  const src = AC.createBufferSource(); src.buffer = buf; src.connect(voiceIn);
+  src.onended = () => { if (curSrc === src) { curSrc = null; segnaEs(null); } };
+  curSrc = src; src.start();
+}
+$('voci').onclick = e => { const b = e.target.closest('.voce'); if (!b) return; const k = b.dataset.v, ferma = inEs === k; setNarr(k); if (ferma) { hush(); segnaEs(null); } else esempio(k); };
+$('entra').onclick = () => { audioInit(); hush(); segnaEs(null); show('home'); scegli(sel); sipario(false); };
+$('voceb').onclick = () => { hush(); sipario(true); show('chi'); };
+$('voice').onchange = e => { if (VOCI.some(v => v.k === e.target.value)) setNarr(e.target.value); else { mode = 'dev'; devVoice = devVoices[+e.target.value] || devVoice; } };
+
+const packs = new Map(), clips = new Map();
+function clipBytes(h) { // ogni pacchetto contiene le frasi di una principessa, di un amico, di un oggetto...
+  const x = VOX[narr] && VOX[narr][h]; if (!x) return Promise.resolve(null);
+  const f = narr + '/' + x[0];
+  if (!packs.has(f)) packs.set(f, fetch('voce/' + f + '.mp3').then(r => r.ok ? r.arrayBuffer() : null).catch(() => null));
+  return packs.get(f).then(b => b && b.slice(x[1], x[1] + x[2]));
+}
+function fetchClip(t) {
+  const h = hashT(t);
+  if (!clips.has(h)) clips.set(h, { ab: clipBytes(h), buf: null });
+  return clips.get(h);
+}
+async function clipBuf(t) {
+  const c = fetchClip(t);
+  if (c.buf) return c.buf;
+  const ab = await c.ab; if (!ab || !AC) return null;
+  try { c.buf = await AC.decodeAudioData(ab.slice(0)); } catch (e) { c.buf = null; }
+  return c.buf;
+}
+let tok = 0, curSrc = null;
+function hush() { tok++; if (curSrc) { try { curSrc.stop(); } catch (e) { } curSrc = null; } if (SY) SY.cancel(); duck(false); }
+function duck(on) { if (AC && musicGain) musicGain.gain.setTargetAtTime((on ? 0.06 : 0.11) * +$('mvol').value, AC.currentTime, 0.6); }
+// pronuncia una frase; chiama done() alla fine (solo se nessuno l'ha interrotta)
+async function speak(t, done) {
+  hush(); const my = tok;
+  const fin = () => { if (my !== tok) return; duck(false); done && done(); };
+  if (mode === 'nat') {
+    audioInit();
+    const b = await clipBuf(t);
+    if (my !== tok) return;
+    if (b) {
+      const s = AC.createBufferSource(); s.buffer = b; s.playbackRate.value = +$('rate').value / 0.86;
+      s.connect(voiceIn); s.onended = () => { if (curSrc === s) curSrc = null; fin(); };
+      curSrc = s; duck(true); s.start(); return;
+    }
+  }
+  if (!SY) { setTimeout(fin, Math.max(2200, t.length * 65)); return; }
+  const u = new SpeechSynthesisUtterance(t.replace(/[«»]/g, ''));
+  u.lang = 'it-IT'; if (devVoice) u.voice = devVoice; u.rate = +$('rate').value; u.pitch = 1.05;
+  u.onend = fin; u.onerror = fin; duck(true); SY.speak(u);
+}
+
+// ------------------------------------------------------------------ flusso del gioco
+let cur = null, answers = {}, qlist = [], qi = 0, story = null, page = 0, playing = false, li = 0, timer = null;
+const show = id => { for (const s of ['chi', 'home', 'ask', 'wait', 'story']) $(s).hidden = s !== id; window.scrollTo(0, 0); };
+function kidName() { const v = $('kid').value.trim().replace(/[^\p{L}\s'-]/gu, ''); return v ? up(v) : ''; }
+try { $('kid').value = localStorage.getItem('prova-fiabe-nome') || ''; } catch (e) { }
+$('kid').oninput = () => { try { localStorage.setItem('prova-fiabe-nome', $('kid').value); } catch (e) { } };
+const narrow = () => innerWidth / innerHeight < 0.9;
+
+setNarr(narr);
+let sel = 0;
+const sipario = chiuso => $('sipario').classList.toggle('aperto', !chiuso);
+let dilloT = 0;
+function scegli(i) { // porta una principessa al centro del palco
+  sel = (i + P.length) % P.length;
+  const l = P[(sel + P.length - 1) % P.length], r = P[(sel + 1) % P.length], p = P[sel];
+  $('attrici').innerHTML = `<img class="l" src="${taglio(l)}" alt=""><img class="r" src="${taglio(r)}" alt=""><img class="c" src="${taglio(p)}" alt="${esc(p.name)}">`;
+  $('nome').innerHTML = `<h2>${esc(p.name)}</h2><p>${esc(SOTTO[p.id])}</p>`;
+  [...$('tondi').children].forEach((b, k) => b.setAttribute('aria-pressed', String(k === sel)));
+  clearTimeout(dilloT); if (AC && !$('home').hidden) { hush(); dilloT = setTimeout(() => { if (!$('home').hidden && P[sel] === p) speak(LINES.nome[1]({ p })); }, 260); }
+  const t = $('tondi'), b = t.children[sel]; t.scrollLeft = b.offsetLeft - t.offsetLeft - (t.clientWidth - b.offsetWidth) / 2;
+}
+const SOTTO = { selene: 'conta le stelle dalla sua finestra', brunilde: 'cavalca tra le montagne', zahira: 'studia le costellazioni', nerina: 'raccoglie conchiglie sulla riva', amara: 'saluta il tramonto con il tamburo', fiammetta: 'spegne le candele della biblioteca', mei: 'cura i fiori che si aprono di notte', ofelia: 'prepara tisane nel bosco', inti: 'tesse coperte con i colori della sera', livia: 'scrive lettere alla luna', padma: 'ascolta le rane tra le ninfee', neve: 'pattina sul lago ghiacciato' };
+$('tondi').innerHTML = P.map((p, i) => `<button class="tondino" type="button" data-i="${i}" aria-label="${esc(p.name)}"><img src="${pic(p)}" alt=""></button>`).join('');
+$('tondi').onclick = e => { const b = e.target.closest('.tondino'); if (b) scegli(+b.dataset.i); };
+$('home').addEventListener('pointerdown', audioInit, true);
+$('pr').onclick = () => { audioInit(); scegli(sel - 1); };
+$('su').onclick = () => { audioInit(); scegli(sel + 1); };
+let tx = null;
+$('attrici').onpointerdown = e => { tx = e.clientX; };
+$('attrici').onpointerup = e => { if (tx === null) return; const d = e.clientX - tx; tx = null; if (Math.abs(d) > 40) scegli(sel + (d < 0 ? 1 : -1)); else if (e.target.className === 'l') scegli(sel - 1); else if (e.target.className === 'r') scegli(sel + 1); };
+$('nameform').onsubmit = e => { e.preventDefault(); audioInit(); $('kid').blur(); choose(P[sel]); };
+scegli(0);
+
+function choose(p) {
+  cur = p; answers = {}; qi = 0;
+  qlist = ['tema', 'trama', '', '', '']; fetchClip(QTEXT.tema); fetchClip(QTEXT.trama);
+  $('askp').innerHTML = `<img src="${taglio(p)}" alt="">`;
+  show('ask'); renderQ(false);
+  speak(LINES.greet[1]({ p }), () => speak(QTEXT[qlist[0]]));
+}
+function renderQ(say = true) {
+  const k = qlist[qi];
+  $('q').textContent = QTEXT[k];
+  $('steps').innerHTML = qlist.map((_, i) => `<svg class="${i <= qi ? 'on' : ''}" viewBox="0 0 24 24"><path d="m12 1.500 3.100 6.900 7.500.8-5.600 5.100 1.600 7.400L12 17.900 5.400 21.700 7 14.300 1.400 9.200l7.500-.8z" fill="currentColor"/></svg>`).join('');
+  $('steps').setAttribute('aria-label', `Domanda ${qi + 1} di 5`);
+  renderQ.fatto = false; renderQ.opts = QOPTS[k](cur);
+  $('opts').className = renderQ.opts.length > 4 ? 'sei' : ''; $('opts').innerHTML = renderQ.opts.map((o, i) => `<button class="opt" type="button" data-i="${i}"><span class="tk">${o.art}<b>${esc(o.name)}</b></span></button>`).join('');
+  if (say) speak(QTEXT[k]);
+}
+$('opts').onclick = e => {
+  const b = e.target.closest('.opt'); if (!b || renderQ.fatto) return;
+  renderQ.fatto = true; b.classList.add('scelta'); // la figura si illumina, poi arriva la domanda successiva
+  const giro = cur, v = renderQ.opts[+b.dataset.i].v; answers[qlist[qi]] = v;
+  if (qi === 0) { // con la fiaba personale la storia e gia decisa
+    if (v.k === 'princ') { answers.trama = trameDi('princ', cur)[0]; qlist = ['tema', ...shuffle(['friend', 'persona', pick(['snack', 'gift']), pick(['sky', 'color'])])]; } else qlist = ['tema', 'trama', '', '', ''];
+  } else if (qlist[qi] === 'trama') { // le altre domande dipendono dalla storia
+    const primo = v.k === 'aiuto' ? ['problem'] : [], altre = shuffle(v.usa.filter(k => !primo.includes(k)));
+    qlist = ['tema', 'trama', ...shuffle(v.tema === 'natale' || v.tema === 'natura' || v.tema === 'buffe' ? ['friend', 'persona', pick(['snack', 'gift'])] : ['place', 'friend', ...primo.concat(altre).slice(0, 1)])];
+  }
+  qlist.forEach(k => k && fetchClip(QTEXT[k]));
+  setTimeout(() => { if ($('ask').hidden || cur !== giro) return; if (++qi < 5) renderQ(); else prepare(); }, 380);
+};
+$('backbtn').onclick = () => { hush(); show('home'); };
+
+async function prepare() {
+  hush(); const t0 = performance.now();
+  $('waitart').innerHTML = `<img src="${pic(cur, true)}" alt="">`; sipario(true); $('barra').firstChild.style.width = '4%';
+  $('waitp').textContent = 'Mettiti comodo sotto le coperte.';
+  show('wait');
+  story = makeStory(cur, answers);
+  const all = story.pages.flatMap(p => p.lines);
+  let n = 0;
+  const jobs = all.map(t => fetchClip(t).ab.then(() => { n++; $('barra').firstChild.style.width = n / all.length * 100 + '%'; $('waitp').textContent = `Preparo la voce… ${Math.round(n / all.length * 100)}%`; }));
+  await Promise.race([Promise.all(jobs), new Promise(r => setTimeout(r, 12000))]);
+  await new Promise(r => setTimeout(r, Math.max(300, 2700 - (performance.now() - t0))));
+  openStory();
+}
+function openStory() {
+  show('story');
+  $('stitle').textContent = story.title;
+  $('end').hidden = true;
+  audioInit(); startMusic(); ambience(PLACES[story.c.place].amb);
+  page = 0; li = 0; renderPage(); setTimeout(() => sipario(false), 250); play();
+}
+function renderPage() {
+  const pg = story.pages[page];
+  $('scene').innerHTML = scene(pg.s.place, { ...pg.s, seed: page + 2, narrow: narrow() }) + hero(story.p, pg.s.sleepy);
+  $('scene').firstChild.classList.add('fade');
+  $('txt').innerHTML = pg.lines.map((s, i) => `<span data-i="${i}">${esc(s)} </span>`).join('');
+  $('pg').textContent = `Pagina ${page + 1} di ${story.pages.length}`;
+  $('prev').disabled = page === 0;
+}
+let lastNarrow = narrow();
+addEventListener('resize', () => { if (!story || $('story').hidden || narrow() === lastNarrow) return; lastNarrow = narrow(); const pg = story.pages[page]; $('scene').innerHTML = scene(pg.s.place, { ...pg.s, seed: page + 2, narrow: lastNarrow }) + hero(story.p, pg.s.sleepy); });
+function mark(i) { [...$('txt').children].forEach((el, k) => { el.className = k < i ? 'done' : k === i ? 'now' : ''; }); const el = $('txt').children[i]; if (el) el.scrollIntoView({ block: 'nearest' }); }
+function setPlay(on) {
+  playing = on;
+  $('playlbl').textContent = on ? 'Pausa' : 'Ascolta';
+  $('playico').innerHTML = on ? '<path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/>' : '<path d="M8 5v14l11-7z" fill="currentColor"/>';
+}
+function readFrom(i) {
+  clearTimeout(timer); li = i;
+  const lines = story.pages[page].lines;
+  if (i >= lines.length) { timer = setTimeout(() => { if (!playing) return; if (page < story.pages.length - 1) { page++; renderPage(); readFrom(0); } else finish(); }, 1700); return; }
+  mark(i);
+  speak(lines[i], () => { if (playing) timer = setTimeout(() => readFrom(i + 1), 450); });
+  const nx = story.pages[page + 1]; if (nx) nx.lines.forEach(t => clipBuf(t));
+}
+function finish() {
+  setPlay(false); li = 0;
+  const k = kidName();
+  $('endtxt').textContent = `${story.p.name} dorme serena. ${k ? 'Buonanotte, ' + k + '.' : 'Buonanotte.'}`;
+  $('endart').innerHTML = `<img src="${pic(story.p, true)}" alt="">`;
+  $('end').hidden = false; $('sets').hidden = true; $('setbtn').setAttribute('aria-expanded', 'false'); sipario(true);
+  if (musicGain && AC) musicGain.gain.setTargetAtTime(0.04 * +$('mvol').value, AC.currentTime, 4);
+}
+function play() { setPlay(true); readFrom(li >= story.pages[page].lines.length ? 0 : li); }
+function pause() { setPlay(false); clearTimeout(timer); hush(); }
+function go(d) { const n = page + d; if (n < 0 || n >= story.pages.length) return; const was = playing; pause(); page = n; li = 0; renderPage(); if (was) play(); }
+
+$('play').onclick = () => { audioInit(); startMusic(); playing ? pause() : play(); };
+$('next').onclick = () => go(1);
+$('prev').onclick = () => go(-1);
+const home = () => { pause(); stopMusic(); ambience(null); $('end').hidden = true; $('sets').hidden = true; $('setbtn').setAttribute('aria-expanded', 'false'); show('home'); scegli(sel); sipario(false); };
+$('newst').onclick = home;
+$('again').onclick = home;
+$('reread').onclick = () => { $('end').hidden = true; sipario(false); page = 0; li = 0; renderPage(); if (musicGain && AC) musicGain.gain.value = 0.11 * +$('mvol').value; play(); };
+for (const i of [$('rate'), $('mvol')]) { const v = () => i.style.setProperty('--v', (i.value - i.min) / (i.max - i.min) * 100 + '%'); i.addEventListener('input', v); v(); }
+$('setbtn').onclick = () => { const s = $('sets'); s.hidden = !s.hidden; $('setbtn').setAttribute('aria-expanded', String(!s.hidden)); };
+document.addEventListener('keydown', e => { if (!$('home').hidden && e.target.tagName !== 'INPUT') { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { audioInit(); scegli(sel + (e.key === 'ArrowRight' ? 1 : -1)); } return; } if ($('story').hidden || !$('end').hidden || /INPUT|SELECT|BUTTON/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); if (e.key === ' ' && e.target.tagName !== 'INPUT') { e.preventDefault(); $('play').click(); } });
+document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
+}
+</script>
